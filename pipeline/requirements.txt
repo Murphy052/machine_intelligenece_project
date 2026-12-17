@@ -1,0 +1,10 @@
+# Python 3.13 (tested with 3.13.5). Only packages the code imports or needs at run time.
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1        # parquet engine for pandas (data/features.parquet, data/run_table.parquet)
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+matplotlib==3.11.2
+pytest==9.2.0
+pypdfium2==5.15.2     # report/build_report.py: measures the effective font size in the rendered PDF
