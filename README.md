@@ -1,4 +1,4 @@
-Video: <PASTE LINK HERE>
+Video: https://youtu.be/gxATDtcoE54
 
 # Workload-type classification across servers (SWEAT) — ECE 6210 Final Project, Group 8
 
@@ -11,7 +11,7 @@ works on a server it has never seen. We therefore evaluate mainly with **leave-o
 and report the usual random split only as an optimistic upper bound.
 
 - Report: [report/ECE6210_Final_Azammadova_Fataliyev_Guliyev.pdf](report/ECE6210_Final_Azammadova_Fataliyev_Guliyev.pdf)
-- Slides: [slides/slides.pdf](slides/slides.pdf)
+- Slides: [slides/ECE6210_Final_Presentation_Group8.pptx](slides/ECE6210_Final_Presentation_Group8.pptx)
 - Detailed working notes behind every number: [DATA_REPORT.md](DATA_REPORT.md), [PIPELINE_REPORT.md](PIPELINE_REPORT.md),
   [RESULTS_REPORT.md](RESULTS_REPORT.md) (v1), [RESULTS_V2_REPORT.md](RESULTS_V2_REPORT.md) (v2), [RESULTS_V3_REPORT.md](RESULTS_V3_REPORT.md) (v3)
 
@@ -130,7 +130,7 @@ results_timing/            end-to-end latency (features + prediction per run)
 reports/                   console logs and intermediate tables of every step
 figures/, report_assets/   figures and final tables used in the report and slides
 report/                    report source (HTML) + build script + PDF
-slides/                    slides source (HTML) + build script + PDF, speaker notes, video script
+slides/                    final presentation (PPTX), earlier HTML draft + build script, speaker notes, video script
 *_REPORT.md                working notes for each stage (data, pipeline, v1, v2, v3)
 ```
 
