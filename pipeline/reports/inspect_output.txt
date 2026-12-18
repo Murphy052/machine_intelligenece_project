@@ -1,0 +1,254 @@
+
+======== RAW: counts
+total files: 4770  total MB: 2233.8
+cls
+cpu       2790
+disk      1260
+memory     720
+cls       cpu  disk  memory   All
+infra                            
+Infra-A   600   300     150  1050
+Infra-B   600   300     150  1050
+Infra-C   600   300     150  1050
+Infra-D   510    60     120   690
+Infra-E   480   300     150   930
+All      2790  1260     720  4770
+configs per infra: {'Infra-A': 35, 'Infra-B': 35, 'Infra-C': 35, 'Infra-D': 23, 'Infra-E': 31}
+runs/config value counts: {30: 159}
+run ids per config always 1..30? True
+file prefix == dir name everywhere: True
+
+======== PREPROCESSED: counts
+total files: 4759  total MB: 213.2
+cls
+cpu       2790
+disk      1260
+memory     709
+cls       cpu  disk  memory   All
+infra                            
+Infra-A   600   300     150  1050
+Infra-B   600   300     139  1039
+Infra-C   600   300     150  1050
+Infra-D   510    60     120   690
+Infra-E   480   300     150   930
+All      2790  1260     709  4759
+configs per infra: {'Infra-A': 35, 'Infra-B': 35, 'Infra-C': 35, 'Infra-D': 23, 'Infra-E': 31}
+runs/config value counts: {30: 158, 19: 1}
+run ids per config always 1..30? True
+file prefix == dir name everywhere: True
+
+======== RAW: schema / sampling
+           n_cols n_cpu_cols has_psys
+infra                                
+Infra-A      [46]       [36]  [False]
+Infra-B     [139]      [128]   [True]
+Infra-C      [35]       [24]   [True]
+Infra-D  [43, 51]   [32, 40]   [True]
+Infra-E      [14]        [4]  [False]
+         dt_median  dt_min  dt_max  n_rows  duration_s
+infra                                                 
+Infra-A      0.169   0.164   0.175  1776.0     299.671
+Infra-B      0.319   0.314   0.356   933.0     299.334
+Infra-C      0.171   0.168   0.186  1761.0     299.696
+Infra-D      0.264   0.247   0.292  1169.0     300.480
+Infra-E      0.169   0.126   0.439  1966.0     301.710
+nonmonotonic timestamps (files): 0
+raw date range per infra:
+                                start                           end
+infra                                                              
+Infra-A 2025-10-10 08:23:18.827999830 2025-10-21 15:45:13.956000090
+Infra-B 2025-10-17 16:53:51.740000010 2025-10-28 15:37:23.871000051
+Infra-C 2025-10-20 08:47:15.636000156 2025-11-06 14:47:15.956000090
+Infra-D 2025-10-17 17:29:54.391999960 2026-04-09 04:25:45.950999975
+Infra-E 2025-03-31 15:33:22.588999987 2025-06-04 18:03:03.930000067
+raw duplicate files (md5): 11
+raw files with < 2 rows: 11
+raw files with unparseable Timestamp values: 1
+                                            path  n_bad_ts  n_rows
+2871  raw_data\Infra-C\disk-5\disk-5_data_22.csv         5    8362
+
+======== RAW: duration (s) by infra x class
+                   min     50%     max
+infra   cls                           
+Infra-A cpu       47.5   299.7   384.7
+        disk      27.6   299.7   534.8
+        memory     8.2   215.7  3180.7
+Infra-B cpu       22.2   299.3   300.6
+        disk      23.3   300.2  1108.3
+        memory     2.2   261.5  3063.3
+Infra-C cpu       67.5   299.7   931.7
+        disk      31.6   299.7  1615.7
+        memory    19.2   333.7  2656.7
+Infra-D cpu      299.0   300.4   662.6
+        disk    1308.2  1780.4  1934.3
+        memory     1.6   308.8   600.5
+Infra-E cpu      141.6   301.7  1383.6
+        disk      34.7   302.6  1662.6
+        memory    82.1   247.7  1309.8
+
+======== RAW: time ordering of runs within config (run_k starts after run_{k-1})
+{True: 158, False: 1}
+config time-span overlaps (interleaved scheduling) count: 0
+
+======== PREPROCESSED: integrity
+columns == 10 expected features in all files: True
+dtypes seen: [<StringDtype(storage='python', na_value=nan)>, dtype('int64'), dtype('bool')]
+files with NaN: 0  total NaN cells: 0
+files with inf: 0  files with negatives: 0
+files with >=1 constant column: 2001
+const_cols
+cpu_min                           1191
+sda_read_count_during_interval     878
+cpu_frequency_ghz                  454
+cpu_median                         435
+cpu_max                            414
+cpu_mean                            49
+cpu_std                             47
+constant-col files by infra x class:
+cls      cpu  disk  memory
+infra                     
+Infra-A  322    98      26
+Infra-B  441   149      34
+Infra-C  246    22      17
+Infra-D  478    58     109
+Infra-E    0     1       0
+duplicate files (md5): 0  duplicate value matrices: 0
+files with duplicated rows inside: 208  total dup rows: 47363
+global per-feature: n_unique over all rows / std
+                                   nunique           std
+cpu_mean                          929251.0     28.160488
+cpu_max                           142661.0     26.591102
+cpu_min                           137254.0     29.069906
+cpu_std                           988908.0      3.471561
+cpu_median                        177006.0     28.553704
+cpu_frequency_ghz                 167268.0      0.791979
+memory_util_gb                   1523851.0     22.664293
+energy_util_during_interval_j    1549919.0   2008.896742
+sda_write_count_during_interval   180318.0  16580.749313
+sda_read_count_during_interval    145368.0  13448.975337
+distinct row vectors appearing in >1 run: 6  rows involved: 13
+
+======== PREPROCESSED: run length (rows = seconds)
+count    4759.0
+mean      402.8
+std       345.8
+min        60.0
+25%       300.0
+50%       300.0
+75%       360.0
+max      3240.0
+all same length: False  #distinct lengths: 76
+                count     min     50%     max
+infra   cls                                  
+Infra-A cpu     600.0    60.0   300.0   420.0
+        disk    300.0    60.0   300.0   570.0
+        memory  150.0    60.0   270.0  3240.0
+Infra-B cpu     600.0    60.0   300.0   360.0
+        disk    300.0    60.0   360.0  1140.0
+        memory  139.0    60.0   300.0  3120.0
+Infra-C cpu     600.0   120.0   300.0   990.0
+        disk    300.0    60.0   300.0  1650.0
+        memory  150.0    60.0   390.0  2700.0
+Infra-D cpu     510.0   300.0   360.0   720.0
+        disk     60.0  1320.0  1815.0  1980.0
+        memory  120.0    60.0   330.0   660.0
+Infra-E cpu     480.0   180.0   360.0  1440.0
+        disk    300.0    60.0   360.0  1710.0
+        memory  150.0   120.0   300.0  1350.0
+by class:
+         count   min    50%     max
+cls                                
+cpu     2790.0  60.0  300.0  1440.0
+disk    1260.0  60.0  360.0  1980.0
+memory   709.0  60.0  300.0  3240.0
+files with exactly 60 rows (likely padded short runs): 440
+
+======== PREPROCESSED vs RAW: estimated padded (synthetic) rows
+count    4759.0
+mean       31.2
+std        25.2
+min         0.0
+25%         0.0
+50%        39.0
+75%        57.0
+max        59.0
+files with pad_est > 0: 3054  sum padded rows: 148586  of 1917120
+raw runs shorter than 60s: 440
+infra    config  
+Infra-A  cpu-14      30
+         disk-10     30
+         disk-9      30
+         memory-1    30
+         memory-4    30
+Infra-B  cpu-14      30
+         disk-10     30
+         disk-9      30
+         memory-1    19
+         memory-4    30
+Infra-C  disk-9      30
+         memory-1    30
+         memory-4    30
+Infra-D  memory-1    30
+         memory-4    30
+Infra-E  disk-10      1
+
+======== RAW files missing from preprocessed
+                                                path  n_rows  duration_s  bytes
+1953  raw_data\Infra-B\memory-1\memory-1_data_04.csv       0         NaN   1736
+1956  raw_data\Infra-B\memory-1\memory-1_data_07.csv       0         NaN   1736
+1958  raw_data\Infra-B\memory-1\memory-1_data_09.csv       0         NaN   1736
+1962  raw_data\Infra-B\memory-1\memory-1_data_13.csv       0         NaN   1736
+1963  raw_data\Infra-B\memory-1\memory-1_data_14.csv       0         NaN   1736
+1967  raw_data\Infra-B\memory-1\memory-1_data_18.csv       0         NaN   1736
+1968  raw_data\Infra-B\memory-1\memory-1_data_19.csv       0         NaN   1736
+1970  raw_data\Infra-B\memory-1\memory-1_data_21.csv       0         NaN   1736
+1973  raw_data\Infra-B\memory-1\memory-1_data_24.csv       0         NaN   1736
+1977  raw_data\Infra-B\memory-1\memory-1_data_28.csv       0         NaN   1736
+1979  raw_data\Infra-B\memory-1\memory-1_data_30.csv       0         NaN   1736
+
+======== PREPROCESSED: per-feature stats per class (all rows)
+cls                                          cpu        disk      memory
+cpu_mean                        min        0.009       0.037       0.048
+                                mean      26.686      26.344      30.194
+                                max       95.021      90.188      87.449
+cpu_max                         min        0.050       0.160       0.150
+                                mean      39.426      30.195      42.180
+                                max       95.030      91.129      87.770
+cpu_min                         min        0.000       0.020       0.010
+                                mean      20.725      22.827      26.442
+                                max       95.015      89.759      87.160
+cpu_std                         min        0.000       0.005       0.010
+                                mean       4.319       2.361       3.121
+                                max       28.622      18.950      13.836
+cpu_median                      min        0.010       0.030       0.032
+                                mean      26.334      26.284      29.736
+                                max       95.024      90.700      87.435
+cpu_frequency_ghz               min        0.800       0.841       0.940
+                                mean       2.532       2.144       2.377
+                                max        3.730       3.734       3.721
+memory_util_gb                  min        1.256       0.908       0.758
+                                mean      11.303      17.441       8.683
+                                max       88.674      92.017      70.714
+energy_util_during_interval_j   min        0.000       0.000       0.000
+                                mean      72.460      55.469      77.670
+                                max   196738.690  196651.005  196681.658
+sda_write_count_during_interval min        0.000       0.000       0.000
+                                mean       3.669   12662.728      18.375
+                                max    22535.000  310861.000   43282.000
+sda_read_count_during_interval  min        0.000       0.000       0.000
+                                mean       0.184   10591.723      24.772
+                                max     1846.000  114160.000   29045.000
+
+mean per infra x class:
+infra                           Infra-A                  Infra-B                   Infra-C                  Infra-D                Infra-E                  
+cls                                 cpu      disk memory     cpu      disk  memory     cpu     disk  memory     cpu    disk memory     cpu      disk  memory
+cpu_mean                          10.23      5.73   4.86    3.60      1.77    9.77   15.12    10.87   20.85   24.82   36.07  62.30   69.89     64.30   73.70
+cpu_max                           18.20      6.55  16.44   30.58      4.50   27.23   37.62    18.15   41.61   33.52   40.19  65.69   71.04     67.22   74.02
+cpu_min                            5.79      4.76   1.12    1.64      0.30    8.32    5.57     4.59   15.08   13.16   29.43  50.68   68.74     62.64   73.22
+cpu_std                            3.17      0.40   3.44    3.95      0.97    2.52    7.47     4.32    5.71    5.91    3.01   4.13    1.02      2.15    0.36
+cpu_median                         9.68      5.73   4.05    2.61      1.67    9.06   13.58    10.76   19.43   25.88   36.92  63.94   69.89     63.67   73.79
+cpu_frequency_ghz                  2.92      2.44   2.95    1.67      1.42    1.81    2.59     2.25    2.55    1.63    1.45   1.07    3.66      2.82    3.14
+memory_util_gb                     1.97      3.29   2.30    3.53      5.38    4.35    1.47     4.01    1.94   38.29   78.56  45.91    7.38      6.63    7.38
+energy_util_during_interval_j     62.54     45.84  58.89  110.13    101.49  108.64  150.15    90.65  134.04   36.76   36.85  45.44   15.48      8.00   10.86
+sda_write_count_during_interval    4.63  13914.15   4.31    5.65  42604.81    5.22    2.89   420.85    2.73    1.19  252.53   0.73    4.61  11896.13   75.28
+sda_read_count_during_interval     0.02  18474.47   0.04    0.08  16960.45    0.21    0.04  3065.12    0.04    0.00    0.01   0.01    0.72  15927.74  120.44

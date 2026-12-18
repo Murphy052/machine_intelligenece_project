@@ -1,0 +1,16 @@
+runs compared (no authors padding): 1705 of 4759
+not eligible: {'authors padded': 3054}
+
+5 chosen unpadded runs:
+  infra   config  run  len_ours  max_abs_diff  n_cells_diff
+Infra-A   cpu-12   29       300  1.421085e-14         303.0
+Infra-B   disk-8   23       300  1.421085e-14         317.0
+Infra-C   disk-4   12       300  7.105427e-15         378.0
+Infra-D memory-2   22       600  7.105427e-15         123.0
+Infra-E memory-4   15       270  1.421085e-14          44.0
+
+all eligible runs: global max |diff| = 35.958343 | runs with any diff > 0: 1705 | runs with diff > 1e-9: 1
+  infra config  run  eligible reason  len_auth  len_ours  spikes  garbled  max_abs_diff  n_cells_diff
+Infra-B cpu-11   29      True    NaN       NaN       300     0.0      1.0     35.958343         355.0
+
+50 random padded runs: max |diff| of our series vs authors' first n rows (energy excl.) = 2.842170943040401e-14

@@ -1,0 +1,5 @@
+model,n_runs,repeats,median_len_s,features_ms_median,features_ms_p95,predict_ms_median,predict_ms_p95,total_ms_median,total_ms_p95,read_csv_ms_median
+logreg,200,5,300.0,2.77,3.06,1.05,1.28,3.83,4.29,43.38
+tree,200,5,300.0,2.75,3.1,0.86,1.03,3.61,4.08,43.38
+forest,200,5,300.0,3.01,3.57,14.42,17.72,17.49,20.94,43.38
+mlp,200,5,300.0,2.8,3.21,1.18,1.49,4.0,4.63,43.38

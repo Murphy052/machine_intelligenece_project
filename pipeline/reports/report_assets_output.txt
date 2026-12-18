@@ -1,0 +1,139 @@
+table_dataset_summary: Dataset summary (from data/run_table.parquet)
+                                            Item                                                                   Value
+                                          Source SWEAT, Zenodo record 20181490 (raw_data/, re-processed without padding)
+                       Servers (infrastructures)                                                                       5
+                Benchmark configurations (names)                                                                      35
+             Server x configuration combinations                                                                     159
+                                   Raw run files                                                                    4770
+                         Empty raw files skipped                                                                      11
+                                       Runs used                                                                    4759
+            Runs per class (cpu / memory / disk)                                                       2790 / 709 / 1260
+                              Per-second columns                                                                      10
+Per-run features (mean, max, std of each column)                                                                      30
+            Run duration, s (min / median / max)                                                    1.6 / 299.7 / 3180.7
+                   Runs shorter than 10 s / 60 s                                                                67 / 440
+
+table_runs_per_server: Runs per server and class (last column: configurations present on that server; All = combinations)
+ Server  cpu  memory  disk  total  server x config
+Infra-A  600     150   300   1050               35
+Infra-B  600     139   300   1039               35
+Infra-C  600     150   300   1050               35
+Infra-D  510     120    60    690               23
+Infra-E  480     150   300    930               31
+    All 2790     709  1260   4759              159
+
+table_main_results: Main results, no normalization (A). Mean ± std over 5 folds. LOSO = leave-one-server-out; LCO = leave-config-out; random split = grouped-run split, optimistic upper bound, not a result.
+              Model LOSO macro-F1 LOSO bal. acc.  LCO macro-F1 LCO bal. acc. Random split macro-F1 (upper bound, not a result) Random split bal. acc. (upper bound, not a result)
+     Majority class 0.248 ± 0.021  0.333 ± 0.000 0.246 ± 0.008 0.333 ± 0.000                                     0.246 ± 0.000                                      0.333 ± 0.000
+Logistic regression 0.452 ± 0.233  0.493 ± 0.192 0.692 ± 0.159 0.691 ± 0.133                                     0.793 ± 0.011                                      0.765 ± 0.010
+      Decision tree 0.543 ± 0.201  0.577 ± 0.153 0.731 ± 0.119 0.727 ± 0.105                                     0.975 ± 0.014                                      0.977 ± 0.010
+      Random forest 0.570 ± 0.197  0.620 ± 0.146 0.753 ± 0.113 0.745 ± 0.095                                     0.987 ± 0.020                                      0.982 ± 0.030
+                MLP 0.458 ± 0.188  0.526 ± 0.122 0.713 ± 0.104 0.715 ± 0.118                                     0.938 ± 0.022                                      0.923 ± 0.033
+
+table_normalization_C: Normalization C (needs an unlabeled calibration batch from the new server), LOSO, mean ± std over 5 folds. Reported separately from A; not comparable to single-sample deployment.
+              Model LOSO macro-F1, A (none) LOSO macro-F1, C LOSO bal. acc., A (none) LOSO bal. acc., C
+     Majority class           0.248 ± 0.021    0.248 ± 0.021            0.333 ± 0.000     0.333 ± 0.000
+Logistic regression           0.452 ± 0.233    0.636 ± 0.092            0.493 ± 0.192     0.658 ± 0.074
+      Decision tree           0.543 ± 0.201    0.573 ± 0.186            0.577 ± 0.153     0.593 ± 0.156
+      Random forest           0.570 ± 0.197    0.612 ± 0.241            0.620 ± 0.146     0.670 ± 0.110
+                MLP           0.458 ± 0.188    0.667 ± 0.064            0.526 ± 0.122     0.706 ± 0.079
+
+table_loso_per_fold: LOSO macro-F1 per held-out server (seed 0; A = none, C = transductive, needs unlabeled batch)
+Held-out server  majority acc.  Majority macro-F1  Logistic regression (A)  Logistic regression (C)  Decision tree (A)  Decision tree (C)  Random forest (A)  Random forest (C)  MLP (A)  MLP (C)
+        Infra-A          0.571              0.242                    0.509                    0.687              0.821              0.750              0.718              0.812    0.647    0.739
+        Infra-B          0.577              0.244                    0.710                    0.587              0.498              0.744              0.748              0.757    0.464    0.587
+        Infra-C          0.571              0.242                    0.319                    0.774              0.663              0.533              0.666              0.667    0.549    0.724
+        Infra-D          0.739              0.283                    0.124                    0.558              0.415              0.298              0.330              0.201    0.148    0.651
+        Infra-E          0.516              0.227                    0.599                    0.574              0.316              0.541              0.385              0.624    0.482    0.633
+
+table_seed_noise: Seed noise, LOSO, seeds 0-4 (results_v3/seed_metrics.csv)
+Norm         Model macro-F1, mean of 5 seeds (± fold std)  within-fold seed std (mean)
+   A Random forest                          0.586 ± 0.188                        0.059
+   A           MLP                          0.452 ± 0.220                        0.056
+   C Random forest                          0.624 ± 0.217                        0.027
+   C           MLP                          0.646 ± 0.081                        0.034
+
+table_paired: Paired per-fold differences, LOSO macro-F1 (descriptive; smallest possible sign-flip p with 5 folds = 0.0625)
+ scores            comparison  Infra-A  Infra-B  Infra-C  Infra-D  Infra-E  mean_d folds_won  sign_flip_p           t_CI95
+  seed0         logreg: C − A    0.177   -0.123    0.455    0.434   -0.026   0.184       3/5        0.250 [-0.141, +0.509]
+  seed0           tree: C − A   -0.071    0.246   -0.130   -0.118    0.225   0.030       2/5        0.750 [-0.204, +0.265]
+  seed0         forest: C − A    0.093    0.008    0.001   -0.130    0.240   0.043       4/5        0.562 [-0.126, +0.212]
+  seed0            mlp: C − A    0.092    0.123    0.176    0.503    0.151   0.209       5/5        0.062 [+0.001, +0.417]
+seedavg            mlp: C − A    0.075   -0.058    0.150    0.547    0.256   0.194       4/5        0.125 [-0.089, +0.477]
+seedavg         forest: C − A    0.066    0.027   -0.003   -0.079    0.179   0.038       3/5        0.500 [-0.080, +0.156]
+seedavg mlp − forest (norm A)   -0.091   -0.157   -0.109   -0.223   -0.088  -0.134       0/5        0.062 [-0.205, -0.063]
+seedavg mlp − forest (norm C)   -0.081   -0.243    0.044    0.402   -0.012   0.022       2/5        0.875 [-0.274, +0.318]
+
+table_recall_per_class: Per-class recall, LOSO, no normalization, mean over 5 folds
+              Model  rec_cpu  rec_memory  rec_disk
+     Majority class    1.000       0.000     0.000
+Logistic regression    0.668       0.253     0.557
+      Decision tree    0.758       0.372     0.600
+      Random forest    0.554       0.564     0.743
+                MLP    0.501       0.591     0.487
+
+table_cost: Cost, LOSO, no normalization, mean over 5 folds (results_v2/cost.csv). Training time = final refit; size = joblib dump of the whole pipeline; latency = mean of 1,000 single-row predict() calls.
+              Model Parameters Tree nodes  Size on disk (KB)  Training time (s)  ms per single prediction (model)  ms per single prediction (pipeline)
+     Majority class                                      0.9              0.003                             0.017                                 0.64
+Logistic regression         93                           2.9              0.049                             0.149                                 1.05
+      Decision tree                    16                3.0              0.033                             0.131                                 0.77
+      Random forest                 21598             1937.5              3.137                            13.763                                14.76
+                MLP       2320                          89.7              4.783                             0.268                                 1.14
+
+table_calibration_k: Normalization C vs calibration batch size k (fold-averaged)
+              Model                    k  macro-F1 (fold-avg) std over 10 draws
+                MLP                   10                0.617              0.05
+                MLP                   30                0.662             0.019
+                MLP                  100                0.661             0.014
+                MLP                  all                0.667                 0
+                MLP no normalization (A)                0.458                  
+Logistic regression                   10                0.580             0.031
+Logistic regression                   30                0.643             0.038
+Logistic regression                  100                0.640             0.013
+Logistic regression                  all                0.636                 0
+Logistic regression no normalization (A)                0.452                  
+      Random forest                   10                0.578             0.061
+      Random forest                   30                0.632              0.03
+      Random forest                  100                0.620             0.012
+      Random forest                  all                0.612                 0
+      Random forest no normalization (A)                0.570                  
+      Decision tree                   10                0.523             0.059
+      Decision tree                   30                0.542             0.053
+      Decision tree                  100                0.540             0.056
+      Decision tree                  all                0.573                 0
+      Decision tree no normalization (A)                0.543                  
+
+table_confusion_loso: Confusion matrices summed over the 5 LOSO folds (seed 0)
+              Model Norm True class  pred cpu  pred memory  pred disk  recall
+      Random forest    A        cpu      1642          502        646   0.589
+      Random forest    A     memory       276          389         44   0.549
+      Random forest    A       disk        84           62       1114   0.884
+      Random forest    C        cpu      1893          412        485   0.678
+      Random forest    C     memory       296          263        150   0.371
+      Random forest    C       disk        28            0       1232   0.978
+Logistic regression    A        cpu      1945          455        390   0.697
+Logistic regression    A     memory       388          171        150   0.241
+Logistic regression    A       disk       430           43        787   0.625
+Logistic regression    C        cpu      2461          192        137   0.882
+Logistic regression    C     memory       433          177         99   0.250
+Logistic regression    C       disk       117          107       1036   0.822
+     Majority class    A        cpu      2790            0          0   1.000
+     Majority class    A     memory       709            0          0   0.000
+     Majority class    A       disk      1260            0          0   0.000
+     Majority class    C        cpu      2790            0          0   1.000
+     Majority class    C     memory       709            0          0   0.000
+     Majority class    C       disk      1260            0          0   0.000
+                MLP    A        cpu      1388          987        415   0.497
+                MLP    A     memory       290          405         14   0.571
+                MLP    A       disk       405          124        731   0.580
+                MLP    C        cpu      1977          578        235   0.709
+                MLP    C     memory       257          375         77   0.529
+                MLP    C       disk        97           89       1074   0.852
+      Decision tree    A        cpu      2185          176        429   0.783
+      Decision tree    A     memory       346          264         99   0.372
+      Decision tree    A       disk        88          272        900   0.714
+      Decision tree    C        cpu      2324          253        213   0.833
+      Decision tree    C     memory       462           97        150   0.137
+      Decision tree    C       disk       118           33       1109   0.880
+
+wrote 39 files to E:\Fagan\projects\mi_project\report_assets

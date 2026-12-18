@@ -1,0 +1,59 @@
+feature dtypes: {'float64': 4759}
+files with energy > 2000 J/s: 203 rows: 214
+         files  rows
+infra               
+Infra-C    200   209
+Infra-D      3     5
+[('preprocessed_data\\Infra-D\\disk-1\\disk-1_data_04.csv', 1, 1980, np.float64(2048.0)), ('preprocessed_data\\Infra-D\\disk-1\\disk-1_data_09.csv', 2, 1710, np.float64(2072.2)), ('preprocessed_data\\Infra-D\\disk-1\\disk-1_data_11.csv', 2, 1590, np.float64(2051.7)), ('preprocessed_data\\Infra-C\\cpu-1\\cpu-1_data_02.csv', 1, 570, np.float64(196653.6)), ('preprocessed_data\\Infra-C\\cpu-1\\cpu-1_data_05.csv', 1, 570, np.float64(196653.6))]
+out-of-order: Infra-B memory-1       run       t_start                             t
+1950    1  1.761040e+09 2025-10-21 09:40:09.592999935
+1951    2  1.761040e+09 2025-10-21 09:41:14.337999821
+1952    3  1.761040e+09 2025-10-21 09:42:18.537000179
+1953    4           NaN                           NaT
+1954    5  1.761040e+09 2025-10-21 09:44:27.397000074
+1955    6  1.761040e+09 2025-10-21 09:45:31.552999973
+1956    7           NaN                           NaT
+1957    8  1.761040e+09 2025-10-21 09:47:40.596999884
+1958    9           NaN                           NaT
+1959   10  1.761040e+09 2025-10-21 09:49:49.638999939
+1960   11  1.761040e+09 2025-10-21 09:50:53.357000113
+1961   12  1.761040e+09 2025-10-21 09:51:57.607999802
+1962   13           NaN                           NaT
+1963   14           NaN                           NaT
+1964   15  1.761041e+09 2025-10-21 09:55:10.378999949
+1965   16  1.761041e+09 2025-10-21 09:56:15.456000090
+1966   17  1.761041e+09 2025-10-21 09:57:19.488999844
+1967   18           NaN                           NaT
+1968   19           NaN                           NaT
+1969   20  1.761041e+09 2025-10-21 10:00:32.474999905
+1970   21           NaN                           NaT
+1971   22  1.761041e+09 2025-10-21 10:02:43.688999891
+1972   23  1.761041e+09 2025-10-21 10:03:46.375000000
+1973   24           NaN                           NaT
+1974   25  1.761041e+09 2025-10-21 10:05:55.637999773
+1975   26  1.761041e+09 2025-10-21 10:07:00.347999811
+1976   27  1.761041e+09 2025-10-21 10:08:04.382999897
+1977   28           NaN                           NaT
+1978   29  1.761041e+09 2025-10-21 10:10:13.317999840
+1979   30           NaN                           NaT
+median gap between consecutive runs (s) per infra: {'Infra-A': 61.3, 'Infra-B': 61.7, 'Infra-C': 61.4, 'Infra-D': 63.5, 'Infra-E': 60.2}
+          n                                                                                                                                                             configs                         start                           end
+n_cols                                                                                                                                                                                                                                     
+43      600  [cpu-1, cpu-10, cpu-11, cpu-12, cpu-13, cpu-17, cpu-18, cpu-19, cpu-20, cpu-5, cpu-6, cpu-7, cpu-8, cpu-9, disk-1, disk-5, memory-1, memory-2, memory-3, memory-4] 2025-10-20 08:56:55.947999954 2026-04-09 04:25:45.950999975
+51       90                                                                                                                                               [cpu-2, cpu-3, cpu-4] 2025-10-17 17:29:54.391999960 2025-10-18 02:45:11.716000080
+                                                path  bytes  n_rows
+1953  raw_data\Infra-B\memory-1\memory-1_data_04.csv   1736       0
+1956  raw_data\Infra-B\memory-1\memory-1_data_07.csv   1736       0
+1958  raw_data\Infra-B\memory-1\memory-1_data_09.csv   1736       0
+1962  raw_data\Infra-B\memory-1\memory-1_data_13.csv   1736       0
+1963  raw_data\Infra-B\memory-1\memory-1_data_14.csv   1736       0
+1967  raw_data\Infra-B\memory-1\memory-1_data_18.csv   1736       0
+1968  raw_data\Infra-B\memory-1\memory-1_data_19.csv   1736       0
+1970  raw_data\Infra-B\memory-1\memory-1_data_21.csv   1736       0
+1973  raw_data\Infra-B\memory-1\memory-1_data_24.csv   1736       0
+1977  raw_data\Infra-B\memory-1\memory-1_data_28.csv   1736       0
+1979  raw_data\Infra-B\memory-1\memory-1_data_30.csv   1736       0
+bad ts rows idx: [4703, 4704, 4705, 4706, 4707] of 8367
+['176\x1220°288.91)', '1762200289.09\x11', '1762200289.2¿29998', '1762200\x1289.43%', '!762240289.605<5.11']
+Timestamp,CpuALL_usage,Cpu0_usage,Cpu1_usage,Cpu2_usage,Cpu3_usage,Cpu4_usage,Cpu5_usage,Cpu6_usage,Cpu7_usage,Cpu8_usage,Cpu9_usage,Cpu10_usage,Cpu11_usage,Cpu12_usage,Cpu13_usage,Cpu14_usage,Cpu15_usage,Cpu16_usage,Cpu17_usage,Cpu18_usage,Cpu19_usage,Cpu20_usage,Cpu21_usage,Cpu22_usage,Cpu23_usage
+run-length std within config (median over configs): 10.954451150103317

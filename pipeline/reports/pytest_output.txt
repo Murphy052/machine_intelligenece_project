@@ -1,0 +1,23 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- E:\Fagan\projects\mi_project\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\Fagan\projects\mi_project
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 13 items
+
+tests/test_splits.py::test_no_run_key_overlap_and_all_classes_in_train[leave_one_server_out] PASSED [  7%]
+tests/test_splits.py::test_no_run_key_overlap_and_all_classes_in_train[leave_config_out] PASSED [ 15%]
+tests/test_splits.py::test_no_run_key_overlap_and_all_classes_in_train[leave_one_config_out] PASSED [ 23%]
+tests/test_splits.py::test_no_run_key_overlap_and_all_classes_in_train[grouped_run_split] PASSED [ 30%]
+tests/test_splits.py::test_folds_cover_every_row_at_most_once_in_test[leave_one_server_out] PASSED [ 38%]
+tests/test_splits.py::test_folds_cover_every_row_at_most_once_in_test[leave_config_out] PASSED [ 46%]
+tests/test_splits.py::test_folds_cover_every_row_at_most_once_in_test[leave_one_config_out] PASSED [ 53%]
+tests/test_splits.py::test_folds_cover_every_row_at_most_once_in_test[grouped_run_split] PASSED [ 61%]
+tests/test_splits.py::test_leave_one_server_out_no_infra_overlap PASSED  [ 69%]
+tests/test_splits.py::test_leave_config_out_no_config_overlap[leave_config_out] PASSED [ 76%]
+tests/test_splits.py::test_leave_config_out_no_config_overlap[leave_one_config_out] PASSED [ 84%]
+tests/test_splits.py::test_leave_config_out_stratified PASSED            [ 92%]
+tests/test_splits.py::test_splits_deterministic PASSED                   [100%]
+
+============================= 13 passed in 9.62s ==============================

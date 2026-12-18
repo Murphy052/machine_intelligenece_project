@@ -1,0 +1,206 @@
+loso f0 A majority F1=0.242 inner=0.249 {'norm__mode': 'none'}
+loso f0 A logreg   F1=0.509 inner=0.430 {'clf__C': 0.01}
+loso f0 A logreg   BAL F1=0.717 inner=0.287
+loso f0 A tree     F1=0.821 inner=0.651 {'clf__max_depth': 3, 'clf__min_samples_leaf': 5}
+loso f0 A tree     BAL F1=0.821 inner=0.676
+loso f0 A forest   F1=0.718 inner=0.694 {'clf__max_depth': None, 'clf__max_features': 'sqrt'}
+loso f0 A forest   BAL F1=0.726 inner=0.707
+loso f0 A mlp      F1=0.647 inner=0.384 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}
+loso f0 B majority F1=0.242 inner=0.249 {'norm__mode': 'per_server'}
+loso f0 B logreg   F1=0.636 inner=0.381 {'clf__C': 10.0}
+loso f0 B logreg   BAL F1=0.613 inner=0.373
+loso f0 B tree     F1=0.345 inner=0.346 {'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+loso f0 B tree     BAL F1=0.345 inner=0.341
+loso f0 B forest   F1=0.658 inner=0.404 {'clf__max_depth': None, 'clf__max_features': 'sqrt'}
+loso f0 B forest   BAL F1=0.717 inner=0.369
+loso f0 B mlp      F1=0.588 inner=0.360 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}
+loso f0 C majority F1=0.242 inner=0.249 {'norm__mode': 'self'}
+loso f0 C logreg   F1=0.687 inner=0.639 {'clf__C': 0.1}
+loso f0 C logreg   BAL F1=0.692 inner=0.635
+loso f0 C tree     F1=0.750 inner=0.497 {'clf__max_depth': 3, 'clf__min_samples_leaf': 1}
+loso f0 C tree     BAL F1=0.750 inner=0.507
+loso f0 C forest   F1=0.812 inner=0.632 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+loso f0 C forest   BAL F1=0.832 inner=0.593
+loso f0 C mlp      F1=0.739 inner=0.724 {'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}
+loso f0 A diag_no_mem F1=0.764
+loso f1 A majority F1=0.244 inner=0.249 {'norm__mode': 'none'}
+loso f1 A logreg   F1=0.710 inner=0.469 {'clf__C': 0.01}
+loso f1 A logreg   BAL F1=0.422 inner=0.477
+loso f1 A tree     F1=0.498 inner=0.596 {'clf__max_depth': 3, 'clf__min_samples_leaf': 1}
+loso f1 A tree     BAL F1=0.775 inner=0.626
+loso f1 A forest   F1=0.748 inner=0.555 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+loso f1 A forest   BAL F1=0.770 inner=0.626
+loso f1 A mlp      F1=0.464 inner=0.434 {'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (64, 32)}
+loso f1 B majority F1=0.244 inner=0.249 {'norm__mode': 'per_server'}
+loso f1 B logreg   F1=0.608 inner=0.446 {'clf__C': 0.1}
+loso f1 B logreg   BAL F1=0.443 inner=0.451
+loso f1 B tree     F1=0.276 inner=0.307 {'clf__max_depth': 5, 'clf__min_samples_leaf': 1}
+loso f1 B tree     BAL F1=0.263 inner=0.221
+loso f1 B forest   F1=0.231 inner=0.453 {'clf__max_depth': None, 'clf__max_features': 0.5}
+loso f1 B forest   BAL F1=0.336 inner=0.453
+loso f1 B mlp      F1=0.521 inner=0.466 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}
+loso f1 C majority F1=0.244 inner=0.249 {'norm__mode': 'self'}
+loso f1 C logreg   F1=0.587 inner=0.618 {'clf__C': 0.01}
+loso f1 C logreg   BAL F1=0.647 inner=0.646
+loso f1 C tree     F1=0.744 inner=0.571 {'clf__max_depth': 5, 'clf__min_samples_leaf': 1}
+loso f1 C tree     BAL F1=0.744 inner=0.522
+loso f1 C forest   F1=0.757 inner=0.601 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+loso f1 C forest   BAL F1=0.804 inner=0.578
+loso f1 C mlp      F1=0.587 inner=0.608 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}
+loso f1 A diag_no_mem F1=0.709
+loso f2 A majority F1=0.242 inner=0.249 {'norm__mode': 'none'}
+loso f2 A logreg   F1=0.319 inner=0.511 {'clf__C': 0.01}
+loso f2 A logreg   BAL F1=0.702 inner=0.411
+loso f2 A tree     F1=0.663 inner=0.625 {'clf__max_depth': 3, 'clf__min_samples_leaf': 5}
+loso f2 A tree     BAL F1=0.742 inner=0.647
+loso f2 A forest   F1=0.666 inner=0.679 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+loso f2 A forest   BAL F1=0.766 inner=0.709
+loso f2 A mlp      F1=0.549 inner=0.436 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}
+loso f2 B majority F1=0.242 inner=0.249 {'norm__mode': 'per_server'}
+loso f2 B logreg   F1=0.309 inner=0.508 {'clf__C': 0.01}
+loso f2 B logreg   BAL F1=0.473 inner=0.402
+loso f2 B tree     F1=0.525 inner=0.481 {'clf__max_depth': 3, 'clf__min_samples_leaf': 1}
+loso f2 B tree     BAL F1=0.363 inner=0.461
+loso f2 B forest   F1=0.503 inner=0.400 {'clf__max_depth': None, 'clf__max_features': 'sqrt'}
+loso f2 B forest   BAL F1=0.523 inner=0.473
+loso f2 B mlp      F1=0.361 inner=0.440 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}
+loso f2 C majority F1=0.242 inner=0.249 {'norm__mode': 'self'}
+loso f2 C logreg   F1=0.774 inner=0.609 {'clf__C': 1.0}
+loso f2 C logreg   BAL F1=0.712 inner=0.562
+loso f2 C tree     F1=0.533 inner=0.577 {'clf__max_depth': 3, 'clf__min_samples_leaf': 1}
+loso f2 C tree     BAL F1=0.709 inner=0.573
+loso f2 C forest   F1=0.667 inner=0.585 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+loso f2 C forest   BAL F1=0.642 inner=0.588
+loso f2 C mlp      F1=0.724 inner=0.594 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}
+loso f2 A diag_no_mem F1=0.354
+loso f3 A majority F1=0.283 inner=0.239 {'norm__mode': 'none'}
+loso f3 A logreg   F1=0.124 inner=0.505 {'clf__C': 0.1}
+loso f3 A logreg   BAL F1=0.093 inner=0.534
+loso f3 A tree     F1=0.415 inner=0.663 {'clf__max_depth': 3, 'clf__min_samples_leaf': 5}
+loso f3 A tree     BAL F1=0.415 inner=0.731
+loso f3 A forest   F1=0.330 inner=0.579 {'clf__max_depth': 10, 'clf__max_features': 0.5}
+loso f3 A forest   BAL F1=0.375 inner=0.564
+loso f3 A mlp      F1=0.148 inner=0.524 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}
+loso f3 B majority F1=0.283 inner=0.239 {'norm__mode': 'per_server'}
+loso f3 B logreg   F1=0.061 inner=0.525 {'clf__C': 10.0}
+loso f3 B logreg   BAL F1=0.111 inner=0.531
+loso f3 B tree     F1=0.000 inner=0.361 {'clf__max_depth': 5, 'clf__min_samples_leaf': 1}
+loso f3 B tree     BAL F1=0.000 inner=0.378
+loso f3 B forest   F1=0.093 inner=0.513 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+loso f3 B forest   BAL F1=0.280 inner=0.545
+loso f3 B mlp      F1=0.178 inner=0.463 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}
+loso f3 C majority F1=0.283 inner=0.239 {'norm__mode': 'self'}
+loso f3 C logreg   F1=0.558 inner=0.678 {'clf__C': 0.1}
+loso f3 C logreg   BAL F1=0.500 inner=0.638
+loso f3 C tree     F1=0.298 inner=0.460 {'clf__max_depth': 5, 'clf__min_samples_leaf': 1}
+loso f3 C tree     BAL F1=0.228 inner=0.369
+loso f3 C forest   F1=0.201 inner=0.601 {'clf__max_depth': None, 'clf__max_features': 'sqrt'}
+loso f3 C forest   BAL F1=0.192 inner=0.650
+loso f3 C mlp      F1=0.651 inner=0.616 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}
+loso f3 A diag_no_mem F1=0.242
+loso f4 A majority F1=0.227 inner=0.253 {'norm__mode': 'none'}
+loso f4 A logreg   F1=0.599 inner=0.494 {'clf__C': 0.1}
+loso f4 A logreg   BAL F1=0.385 inner=0.508
+loso f4 A tree     F1=0.316 inner=0.671 {'clf__max_depth': 5, 'clf__min_samples_leaf': 5}
+loso f4 A tree     BAL F1=0.704 inner=0.692
+loso f4 A forest   F1=0.385 inner=0.701 {'clf__max_depth': 10, 'clf__max_features': 0.5}
+loso f4 A forest   BAL F1=0.598 inner=0.610
+loso f4 A mlp      F1=0.482 inner=0.477 {'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (64, 32)}
+loso f4 B majority F1=0.227 inner=0.253 {'norm__mode': 'per_server'}
+loso f4 B logreg   F1=0.557 inner=0.506 {'clf__C': 1.0}
+loso f4 B logreg   BAL F1=0.324 inner=0.494
+loso f4 B tree     F1=0.437 inner=0.360 {'clf__max_depth': 3, 'clf__min_samples_leaf': 5}
+loso f4 B tree     BAL F1=0.476 inner=0.327
+loso f4 B forest   F1=0.709 inner=0.393 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+loso f4 B forest   BAL F1=0.578 inner=0.433
+loso f4 B mlp      F1=0.421 inner=0.432 {'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (64, 32)}
+loso f4 C majority F1=0.227 inner=0.253 {'norm__mode': 'self'}
+loso f4 C logreg   F1=0.574 inner=0.711 {'clf__C': 10.0}
+loso f4 C logreg   BAL F1=0.515 inner=0.667
+loso f4 C tree     F1=0.541 inner=0.540 {'clf__max_depth': 5, 'clf__min_samples_leaf': 1}
+loso f4 C tree     BAL F1=0.313 inner=0.488
+loso f4 C forest   F1=0.624 inner=0.679 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+loso f4 C forest   BAL F1=0.603 inner=0.699
+loso f4 C mlp      F1=0.633 inner=0.645 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}
+loso f4 A diag_no_mem F1=0.529
+lco f0 A majority F1=0.256 inner=0.274 {'norm__mode': 'none'}
+lco f0 A logreg   F1=0.599 inner=0.693 {'clf__C': 10.0}
+lco f0 A logreg   BAL F1=0.558 inner=0.674
+lco f0 A tree     F1=0.622 inner=0.707 {'clf__max_depth': 3, 'clf__min_samples_leaf': 5}
+lco f0 A tree     BAL F1=0.622 inner=0.685
+lco f0 A forest   F1=0.631 inner=0.743 {'clf__max_depth': None, 'clf__max_features': 'sqrt'}
+lco f0 A forest   BAL F1=0.641 inner=0.736
+lco f0 A mlp      F1=0.603 inner=0.728 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}
+lco f0 B majority F1=0.256 inner=0.274 {'norm__mode': 'per_server'}
+lco f0 B logreg   F1=0.635 inner=0.733 {'clf__C': 0.01}
+lco f0 B logreg   BAL F1=0.585 inner=0.675
+lco f0 B tree     F1=0.619 inner=0.718 {'clf__max_depth': None, 'clf__min_samples_leaf': 5}
+lco f0 B tree     BAL F1=0.734 inner=0.645
+lco f0 B forest   F1=0.626 inner=0.834 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+lco f0 B forest   BAL F1=0.619 inner=0.835
+lco f0 B mlp      F1=0.609 inner=0.771 {'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}
+lco f1 A majority F1=0.250 inner=0.272 {'norm__mode': 'none'}
+lco f1 A logreg   F1=0.877 inner=0.581 {'clf__C': 1.0}
+lco f1 A logreg   BAL F1=0.765 inner=0.556
+lco f1 A tree     F1=0.916 inner=0.646 {'clf__max_depth': 5, 'clf__min_samples_leaf': 5}
+lco f1 A tree     BAL F1=0.733 inner=0.582
+lco f1 A forest   F1=0.908 inner=0.641 {'clf__max_depth': None, 'clf__max_features': 'sqrt'}
+lco f1 A forest   BAL F1=0.922 inner=0.656
+lco f1 A mlp      F1=0.866 inner=0.626 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}
+lco f1 B majority F1=0.250 inner=0.272 {'norm__mode': 'per_server'}
+lco f1 B logreg   F1=0.856 inner=0.612 {'clf__C': 1.0}
+lco f1 B logreg   BAL F1=0.743 inner=0.566
+lco f1 B tree     F1=0.939 inner=0.659 {'clf__max_depth': 5, 'clf__min_samples_leaf': 5}
+lco f1 B tree     BAL F1=0.826 inner=0.563
+lco f1 B forest   F1=0.980 inner=0.705 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+lco f1 B forest   BAL F1=0.927 inner=0.651
+lco f1 B mlp      F1=0.808 inner=0.662 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}
+lco f2 A majority F1=0.236 inner=0.278 {'norm__mode': 'none'}
+lco f2 A logreg   F1=0.534 inner=0.715 {'clf__C': 10.0}
+lco f2 A logreg   BAL F1=0.502 inner=0.679
+lco f2 A tree     F1=0.638 inner=0.685 {'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+lco f2 A tree     BAL F1=0.682 inner=0.716
+lco f2 A forest   F1=0.660 inner=0.730 {'clf__max_depth': None, 'clf__max_features': 'sqrt'}
+lco f2 A forest   BAL F1=0.657 inner=0.738
+lco f2 A mlp      F1=0.634 inner=0.713 {'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}
+lco f2 B majority F1=0.236 inner=0.278 {'norm__mode': 'per_server'}
+lco f2 B logreg   F1=0.570 inner=0.708 {'clf__C': 0.1}
+lco f2 B logreg   BAL F1=0.580 inner=0.660
+lco f2 B tree     F1=0.575 inner=0.715 {'clf__max_depth': 5, 'clf__min_samples_leaf': 1}
+lco f2 B tree     BAL F1=0.586 inner=0.638
+lco f2 B forest   F1=0.620 inner=0.736 {'clf__max_depth': 10, 'clf__max_features': 0.5}
+lco f2 B forest   BAL F1=0.652 inner=0.709
+lco f2 B mlp      F1=0.724 inner=0.725 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}
+lco f3 A majority F1=0.240 inner=0.274 {'norm__mode': 'none'}
+lco f3 A logreg   F1=0.600 inner=0.678 {'clf__C': 10.0}
+lco f3 A logreg   BAL F1=0.637 inner=0.664
+lco f3 A tree     F1=0.766 inner=0.672 {'clf__max_depth': 10, 'clf__min_samples_leaf': 1}
+lco f3 A tree     BAL F1=0.732 inner=0.652
+lco f3 A forest   F1=0.812 inner=0.679 {'clf__max_depth': None, 'clf__max_features': 'sqrt'}
+lco f3 A forest   BAL F1=0.853 inner=0.686
+lco f3 A mlp      F1=0.717 inner=0.730 {'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}
+lco f3 B majority F1=0.240 inner=0.274 {'norm__mode': 'per_server'}
+lco f3 B logreg   F1=0.653 inner=0.669 {'clf__C': 0.1}
+lco f3 B logreg   BAL F1=0.581 inner=0.639
+lco f3 B tree     F1=0.768 inner=0.651 {'clf__max_depth': 10, 'clf__min_samples_leaf': 1}
+lco f3 B tree     BAL F1=0.793 inner=0.618
+lco f3 B forest   F1=0.801 inner=0.747 {'clf__max_depth': 10, 'clf__max_features': 'sqrt'}
+lco f3 B forest   BAL F1=0.862 inner=0.687
+lco f3 B mlp      F1=0.770 inner=0.704 {'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}
+lco f4 A majority F1=0.248 inner=0.275 {'norm__mode': 'none'}
+lco f4 A logreg   F1=0.849 inner=0.594 {'clf__C': 10.0}
+lco f4 A logreg   BAL F1=0.731 inner=0.605
+lco f4 A tree     F1=0.711 inner=0.700 {'clf__max_depth': 10, 'clf__min_samples_leaf': 1}
+lco f4 A tree     BAL F1=0.696 inner=0.676
+lco f4 A forest   F1=0.753 inner=0.682 {'clf__max_depth': 10, 'clf__max_features': 0.5}
+lco f4 A forest   BAL F1=0.732 inner=0.671
+lco f4 A mlp      F1=0.747 inner=0.619 {'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}
+lco f4 B majority F1=0.248 inner=0.275 {'norm__mode': 'per_server'}
+lco f4 B logreg   F1=0.852 inner=0.613 {'clf__C': 0.1}
+lco f4 B logreg   BAL F1=0.757 inner=0.585
+lco f4 B tree     F1=0.786 inner=0.663 {'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+lco f4 B tree     BAL F1=0.699 inner=0.678
+lco f4 B forest   F1=0.765 inner=0.674 {'clf__max_depth': None, 'clf__max_features': 0.5}
+lco f4 B forest   BAL F1=0.696 inner=0.703
+lco f4 B mlp      F1=0.828 inner=0.668 {'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (64, 32)}
+done

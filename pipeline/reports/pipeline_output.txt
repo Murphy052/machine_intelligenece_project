@@ -1,0 +1,140 @@
+
+======== true durations (s): raw last - first timestamp, no padding
+count    4759.00
+mean      371.16
+std       342.72
+min         1.62
+1%          6.48
+5%         27.60
+10%        82.49
+25%       299.33
+50%       299.74
+75%       302.52
+90%       599.75
+99%      1820.58
+max      3180.70
+runs <  5 s:   32
+runs < 10 s:   67
+runs < 30 s:  258
+runs < 60 s:  440
+n_seconds (rows of 1 s series): {'min': 3.0, '50%': 300.0, 'max': 3181.0}
+runs with n_seconds < 2 (std undefined): 0
+
+<60 s runs per infra x config: count, and min/median/max duration
+                  size   min  median   max
+infra   config                            
+Infra-A cpu-14      30  47.5    47.7  48.7
+        disk-10     30  27.6    27.6  28.8
+        disk-9      30  30.4    31.6  31.7
+        memory-1    30   8.2    11.7  11.8
+        memory-4    30  31.3    33.6  33.8
+Infra-B cpu-14      30  22.2    23.3  23.6
+        disk-10     30  23.3    25.3  38.3
+        disk-9      30  31.1    32.3  32.5
+        memory-1    19   2.2     3.3   4.3
+        memory-4    30   4.6    10.6  13.6
+Infra-C disk-9      30  31.6    32.6  32.8
+        memory-1    30  19.2    20.6  22.6
+        memory-4    30  53.1    56.6  58.8
+Infra-D memory-1    30   1.6     5.5   6.5
+        memory-4    30  14.6    18.2  18.6
+Infra-E disk-10      1  34.7    34.7  34.7
+
+<60 s runs per class: {'memory': 229, 'disk': 151, 'cpu': 60} | <10 s per class: {'memory': 67} | <30 s per class: {'memory': 169, 'disk': 59, 'cpu': 30}
+configs entirely < 60 s on a server: 14
+<10 s per infra x config:
+infra    config  
+Infra-A  memory-1     6
+Infra-B  memory-1    19
+         memory-4    12
+Infra-D  memory-1    30
+<30 s per infra x config:
+infra    config  
+Infra-A  disk-10     30
+         memory-1    30
+Infra-B  cpu-14      30
+         disk-10     29
+         memory-1    19
+         memory-4    30
+Infra-C  memory-1    30
+Infra-D  memory-1    30
+         memory-4    30
+
+======== cleaning log
+garbled rows dropped: [{'infra': 'Infra-B', 'config': 'cpu-11', 'run': 29, 'n_garbled_rows_dropped': 1}, {'infra': 'Infra-C', 'config': 'disk-5', 'run': 22, 'n_garbled_rows_dropped': 6}]
+energy spike rows fixed per server: {'Infra-A': 0, 'Infra-B': 0, 'Infra-C': 200, 'Infra-D': 5, 'Infra-E': 0}
+feature NaN cells: 0
+
+======== (a) leave_one_server_out
+ fold held_out  tr_cpu  tr_memory  tr_disk  te_cpu  te_memory  te_disk train_majority  majority_acc
+    0  Infra-A    2190        559      960     600        150      300            cpu        0.5714
+    1  Infra-B    2190        570      960     600        139      300            cpu        0.5775
+    2  Infra-C    2190        559      960     600        150      300            cpu        0.5714
+    3  Infra-D    2280        589     1200     510        120       60            cpu        0.7391
+    4  Infra-E    2310        559      960     480        150      300            cpu        0.5161
+mean majority-baseline accuracy: 0.5951 | pooled: 0.5862
+
+======== (b) leave_config_out (5 folds, class-stratified by config)
+ fold                                           held_out  tr_cpu  tr_memory  tr_disk  te_cpu  te_memory  te_disk train_majority  majority_acc
+    0    cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5    2190        589     1020     600        120      240            cpu        0.6250
+    1  cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1    2220        570     1020     570        139      240            cpu        0.6006
+    2  cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2    2280        559      990     510        150      270            cpu        0.5484
+    3 cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3    2250        559      990     540        150      270            cpu        0.5625
+    4    cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4    2220        559     1020     570        150      240            cpu        0.5938
+mean majority-baseline accuracy: 0.5861 | pooled: 0.5863
+
+======== (c) grouped_run_split (upper bound, 5 repeats, 20% test)
+ fold held_out  tr_cpu  tr_memory  tr_disk  te_cpu  te_memory  te_disk train_majority  majority_acc
+    0 952 runs    2232        567     1008     558        142      252            cpu        0.5861
+    1 952 runs    2232        567     1008     558        142      252            cpu        0.5861
+    2 952 runs    2232        567     1008     558        142      252            cpu        0.5861
+    3 952 runs    2232        567     1008     558        142      252            cpu        0.5861
+    4 952 runs    2232        567     1008     558        142      252            cpu        0.5861
+mean majority-baseline accuracy: 0.5861 | pooled: 0.5861
+
+======== server dependence: eta^2 (share of variance explained) by infra vs by class, per feature
+                                       eta2_infra  eta2_class  infra_dominates
+cpu_mean__mean                              0.684       0.010             True
+cpu_mean__max                               0.686       0.011             True
+cpu_mean__std                               0.033       0.005             True
+cpu_max__mean                               0.472       0.042             True
+cpu_max__max                                0.470       0.043             True
+cpu_max__std                                0.018       0.006             True
+cpu_min__mean                               0.698       0.015             True
+cpu_min__max                                0.699       0.015             True
+cpu_min__std                                0.036       0.005             True
+cpu_std__mean                               0.248       0.073             True
+cpu_std__max                                0.248       0.071             True
+cpu_std__std                                0.026       0.000             True
+cpu_median__mean                            0.679       0.010             True
+cpu_median__max                             0.680       0.010             True
+cpu_median__std                             0.033       0.004             True
+cpu_frequency_ghz__mean                     0.792       0.020             True
+cpu_frequency_ghz__max                      0.860       0.002             True
+cpu_frequency_ghz__std                      0.254       0.038             True
+memory_util_gb__mean                        0.552       0.009             True
+memory_util_gb__max                         0.542       0.009             True
+memory_util_gb__std                         0.011       0.041            False
+energy_util_during_interval_j__mean         0.712       0.036             True
+energy_util_during_interval_j__max          0.149       0.005             True
+energy_util_during_interval_j__std          0.107       0.033             True
+sda_write_count_during_interval__mean       0.065       0.212            False
+sda_write_count_during_interval__max        0.081       0.178            False
+sda_write_count_during_interval__std        0.075       0.105            False
+sda_read_count_during_interval__mean        0.032       0.202            False
+sda_read_count_during_interval__max         0.039       0.225            False
+sda_read_count_during_interval__std         0.038       0.201            False
+features where infra explains more variance than class: 23 of 30
+
+mean of selected features per infra:
+         cpu_mean__mean  cpu_min__mean  memory_util_gb__mean  energy_util_during_interval_j__mean  cpu_frequency_ghz__mean
+infra                                                                                                                     
+Infra-A           10.06           7.07                  2.51                                59.97                     2.76
+Infra-B            3.61           1.95                  4.11                               113.62                     1.66
+Infra-C           16.01           7.88                  2.04                                35.66                     2.49
+Infra-D           27.97          18.27                 44.34                                41.12                     1.55
+Infra-E           64.69          63.34                  7.13                                12.76                     3.37
+
+======== PerServerScaler smoke test (not used by default)
+train per-server mean ~0: True
+unseen='error' on held-out server raises: "server 'Infra-A' not seen in fit(); choose unseen='global' or 'self'"

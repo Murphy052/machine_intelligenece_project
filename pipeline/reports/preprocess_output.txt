@@ -1,0 +1,7 @@
+files: 4770 | status: {'ok': 4759, 'skipped_empty': 11}
+skipped: ['Infra-B\\memory-1\\memory-1_data_04.csv', 'Infra-B\\memory-1\\memory-1_data_07.csv', 'Infra-B\\memory-1\\memory-1_data_09.csv', 'Infra-B\\memory-1\\memory-1_data_13.csv', 'Infra-B\\memory-1\\memory-1_data_14.csv', 'Infra-B\\memory-1\\memory-1_data_18.csv', 'Infra-B\\memory-1\\memory-1_data_19.csv', 'Infra-B\\memory-1\\memory-1_data_21.csv', 'Infra-B\\memory-1\\memory-1_data_24.csv', 'Infra-B\\memory-1\\memory-1_data_28.csv', 'Infra-B\\memory-1\\memory-1_data_30.csv']
+files with garbled rows dropped: [{'raw_path': 'Infra-B\\cpu-11\\cpu-11_data_29.csv', 'n_garbled_rows_dropped': 1}, {'raw_path': 'Infra-C\\disk-5\\disk-5_data_22.csv', 'n_garbled_rows_dropped': 6}]
+energy spikes fixed per server (rows): {'Infra-A': 0, 'Infra-B': 0, 'Infra-C': 200, 'Infra-D': 5, 'Infra-E': 0}
+energy spikes fixed per server (files): {'Infra-C': 200, 'Infra-D': 3}
+NaN cells after processing: 0
+run table rows: 4759

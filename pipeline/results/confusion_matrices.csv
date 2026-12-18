@@ -1,0 +1,2251 @@
+split,subset,norm,model,fold,held_out,true,pred,count
+loso,all,A,majority,0,Infra-A,cpu,cpu,600
+loso,all,A,majority,0,Infra-A,cpu,memory,0
+loso,all,A,majority,0,Infra-A,cpu,disk,0
+loso,all,A,majority,0,Infra-A,memory,cpu,150
+loso,all,A,majority,0,Infra-A,memory,memory,0
+loso,all,A,majority,0,Infra-A,memory,disk,0
+loso,all,A,majority,0,Infra-A,disk,cpu,300
+loso,all,A,majority,0,Infra-A,disk,memory,0
+loso,all,A,majority,0,Infra-A,disk,disk,0
+loso,all,A,logreg,0,Infra-A,cpu,cpu,533
+loso,all,A,logreg,0,Infra-A,cpu,memory,67
+loso,all,A,logreg,0,Infra-A,cpu,disk,0
+loso,all,A,logreg,0,Infra-A,memory,cpu,93
+loso,all,A,logreg,0,Infra-A,memory,memory,57
+loso,all,A,logreg,0,Infra-A,memory,disk,0
+loso,all,A,logreg,0,Infra-A,disk,cpu,14
+loso,all,A,logreg,0,Infra-A,disk,memory,0
+loso,all,A,logreg,0,Infra-A,disk,disk,286
+loso,all,A,tree,0,Infra-A,cpu,cpu,368
+loso,all,A,tree,0,Infra-A,cpu,memory,3
+loso,all,A,tree,0,Infra-A,cpu,disk,229
+loso,all,A,tree,0,Infra-A,memory,cpu,53
+loso,all,A,tree,0,Infra-A,memory,memory,81
+loso,all,A,tree,0,Infra-A,memory,disk,16
+loso,all,A,tree,0,Infra-A,disk,cpu,19
+loso,all,A,tree,0,Infra-A,disk,memory,0
+loso,all,A,tree,0,Infra-A,disk,disk,281
+loso,all,A,forest,0,Infra-A,cpu,cpu,468
+loso,all,A,forest,0,Infra-A,cpu,memory,0
+loso,all,A,forest,0,Infra-A,cpu,disk,132
+loso,all,A,forest,0,Infra-A,memory,cpu,90
+loso,all,A,forest,0,Infra-A,memory,memory,60
+loso,all,A,forest,0,Infra-A,memory,disk,0
+loso,all,A,forest,0,Infra-A,disk,cpu,19
+loso,all,A,forest,0,Infra-A,disk,memory,0
+loso,all,A,forest,0,Infra-A,disk,disk,281
+loso,all,A,mlp,0,Infra-A,cpu,cpu,525
+loso,all,A,mlp,0,Infra-A,cpu,memory,75
+loso,all,A,mlp,0,Infra-A,cpu,disk,0
+loso,all,A,mlp,0,Infra-A,memory,cpu,92
+loso,all,A,mlp,0,Infra-A,memory,memory,58
+loso,all,A,mlp,0,Infra-A,memory,disk,0
+loso,all,A,mlp,0,Infra-A,disk,cpu,116
+loso,all,A,mlp,0,Infra-A,disk,memory,4
+loso,all,A,mlp,0,Infra-A,disk,disk,180
+loso,all,B,majority,0,Infra-A,cpu,cpu,600
+loso,all,B,majority,0,Infra-A,cpu,memory,0
+loso,all,B,majority,0,Infra-A,cpu,disk,0
+loso,all,B,majority,0,Infra-A,memory,cpu,150
+loso,all,B,majority,0,Infra-A,memory,memory,0
+loso,all,B,majority,0,Infra-A,memory,disk,0
+loso,all,B,majority,0,Infra-A,disk,cpu,300
+loso,all,B,majority,0,Infra-A,disk,memory,0
+loso,all,B,majority,0,Infra-A,disk,disk,0
+loso,all,B,logreg,0,Infra-A,cpu,cpu,558
+loso,all,B,logreg,0,Infra-A,cpu,memory,42
+loso,all,B,logreg,0,Infra-A,cpu,disk,0
+loso,all,B,logreg,0,Infra-A,memory,cpu,100
+loso,all,B,logreg,0,Infra-A,memory,memory,50
+loso,all,B,logreg,0,Infra-A,memory,disk,0
+loso,all,B,logreg,0,Infra-A,disk,cpu,150
+loso,all,B,logreg,0,Infra-A,disk,memory,0
+loso,all,B,logreg,0,Infra-A,disk,disk,150
+loso,all,B,tree,0,Infra-A,cpu,cpu,0
+loso,all,B,tree,0,Infra-A,cpu,memory,0
+loso,all,B,tree,0,Infra-A,cpu,disk,600
+loso,all,B,tree,0,Infra-A,memory,cpu,0
+loso,all,B,tree,0,Infra-A,memory,memory,0
+loso,all,B,tree,0,Infra-A,memory,disk,150
+loso,all,B,tree,0,Infra-A,disk,cpu,0
+loso,all,B,tree,0,Infra-A,disk,memory,0
+loso,all,B,tree,0,Infra-A,disk,disk,300
+loso,all,B,forest,0,Infra-A,cpu,cpu,570
+loso,all,B,forest,0,Infra-A,cpu,memory,30
+loso,all,B,forest,0,Infra-A,cpu,disk,0
+loso,all,B,forest,0,Infra-A,memory,cpu,133
+loso,all,B,forest,0,Infra-A,memory,memory,17
+loso,all,B,forest,0,Infra-A,memory,disk,0
+loso,all,B,forest,0,Infra-A,disk,cpu,30
+loso,all,B,forest,0,Infra-A,disk,memory,0
+loso,all,B,forest,0,Infra-A,disk,disk,270
+loso,all,B,mlp,0,Infra-A,cpu,cpu,570
+loso,all,B,mlp,0,Infra-A,cpu,memory,30
+loso,all,B,mlp,0,Infra-A,cpu,disk,0
+loso,all,B,mlp,0,Infra-A,memory,cpu,95
+loso,all,B,mlp,0,Infra-A,memory,memory,55
+loso,all,B,mlp,0,Infra-A,memory,disk,0
+loso,all,B,mlp,0,Infra-A,disk,cpu,114
+loso,all,B,mlp,0,Infra-A,disk,memory,62
+loso,all,B,mlp,0,Infra-A,disk,disk,124
+loso,all,A,majority,1,Infra-B,cpu,cpu,600
+loso,all,A,majority,1,Infra-B,cpu,memory,0
+loso,all,A,majority,1,Infra-B,cpu,disk,0
+loso,all,A,majority,1,Infra-B,memory,cpu,139
+loso,all,A,majority,1,Infra-B,memory,memory,0
+loso,all,A,majority,1,Infra-B,memory,disk,0
+loso,all,A,majority,1,Infra-B,disk,cpu,300
+loso,all,A,majority,1,Infra-B,disk,memory,0
+loso,all,A,majority,1,Infra-B,disk,disk,0
+loso,all,A,logreg,1,Infra-B,cpu,cpu,19
+loso,all,A,logreg,1,Infra-B,cpu,memory,507
+loso,all,A,logreg,1,Infra-B,cpu,disk,74
+loso,all,A,logreg,1,Infra-B,memory,cpu,12
+loso,all,A,logreg,1,Infra-B,memory,memory,93
+loso,all,A,logreg,1,Infra-B,memory,disk,34
+loso,all,A,logreg,1,Infra-B,disk,cpu,2
+loso,all,A,logreg,1,Infra-B,disk,memory,28
+loso,all,A,logreg,1,Infra-B,disk,disk,270
+loso,all,A,tree,1,Infra-B,cpu,cpu,320
+loso,all,A,tree,1,Infra-B,cpu,memory,98
+loso,all,A,tree,1,Infra-B,cpu,disk,182
+loso,all,A,tree,1,Infra-B,memory,cpu,59
+loso,all,A,tree,1,Infra-B,memory,memory,78
+loso,all,A,tree,1,Infra-B,memory,disk,2
+loso,all,A,tree,1,Infra-B,disk,cpu,0
+loso,all,A,tree,1,Infra-B,disk,memory,3
+loso,all,A,tree,1,Infra-B,disk,disk,297
+loso,all,A,forest,1,Infra-B,cpu,cpu,489
+loso,all,A,forest,1,Infra-B,cpu,memory,92
+loso,all,A,forest,1,Infra-B,cpu,disk,19
+loso,all,A,forest,1,Infra-B,memory,cpu,59
+loso,all,A,forest,1,Infra-B,memory,memory,79
+loso,all,A,forest,1,Infra-B,memory,disk,1
+loso,all,A,forest,1,Infra-B,disk,cpu,0
+loso,all,A,forest,1,Infra-B,disk,memory,1
+loso,all,A,forest,1,Infra-B,disk,disk,299
+loso,all,A,mlp,1,Infra-B,cpu,cpu,567
+loso,all,A,mlp,1,Infra-B,cpu,memory,10
+loso,all,A,mlp,1,Infra-B,cpu,disk,23
+loso,all,A,mlp,1,Infra-B,memory,cpu,100
+loso,all,A,mlp,1,Infra-B,memory,memory,18
+loso,all,A,mlp,1,Infra-B,memory,disk,21
+loso,all,A,mlp,1,Infra-B,disk,cpu,201
+loso,all,A,mlp,1,Infra-B,disk,memory,0
+loso,all,A,mlp,1,Infra-B,disk,disk,99
+loso,all,B,majority,1,Infra-B,cpu,cpu,600
+loso,all,B,majority,1,Infra-B,cpu,memory,0
+loso,all,B,majority,1,Infra-B,cpu,disk,0
+loso,all,B,majority,1,Infra-B,memory,cpu,139
+loso,all,B,majority,1,Infra-B,memory,memory,0
+loso,all,B,majority,1,Infra-B,memory,disk,0
+loso,all,B,majority,1,Infra-B,disk,cpu,300
+loso,all,B,majority,1,Infra-B,disk,memory,0
+loso,all,B,majority,1,Infra-B,disk,disk,0
+loso,all,B,logreg,1,Infra-B,cpu,cpu,306
+loso,all,B,logreg,1,Infra-B,cpu,memory,294
+loso,all,B,logreg,1,Infra-B,cpu,disk,0
+loso,all,B,logreg,1,Infra-B,memory,cpu,29
+loso,all,B,logreg,1,Infra-B,memory,memory,110
+loso,all,B,logreg,1,Infra-B,memory,disk,0
+loso,all,B,logreg,1,Infra-B,disk,cpu,30
+loso,all,B,logreg,1,Infra-B,disk,memory,59
+loso,all,B,logreg,1,Infra-B,disk,disk,211
+loso,all,B,tree,1,Infra-B,cpu,cpu,0
+loso,all,B,tree,1,Infra-B,cpu,memory,17
+loso,all,B,tree,1,Infra-B,cpu,disk,583
+loso,all,B,tree,1,Infra-B,memory,cpu,0
+loso,all,B,tree,1,Infra-B,memory,memory,36
+loso,all,B,tree,1,Infra-B,memory,disk,103
+loso,all,B,tree,1,Infra-B,disk,cpu,0
+loso,all,B,tree,1,Infra-B,disk,memory,4
+loso,all,B,tree,1,Infra-B,disk,disk,296
+loso,all,B,forest,1,Infra-B,cpu,cpu,30
+loso,all,B,forest,1,Infra-B,cpu,memory,30
+loso,all,B,forest,1,Infra-B,cpu,disk,540
+loso,all,B,forest,1,Infra-B,memory,cpu,0
+loso,all,B,forest,1,Infra-B,memory,memory,30
+loso,all,B,forest,1,Infra-B,memory,disk,109
+loso,all,B,forest,1,Infra-B,disk,cpu,0
+loso,all,B,forest,1,Infra-B,disk,memory,0
+loso,all,B,forest,1,Infra-B,disk,disk,300
+loso,all,B,mlp,1,Infra-B,cpu,cpu,325
+loso,all,B,mlp,1,Infra-B,cpu,memory,275
+loso,all,B,mlp,1,Infra-B,cpu,disk,0
+loso,all,B,mlp,1,Infra-B,memory,cpu,110
+loso,all,B,mlp,1,Infra-B,memory,memory,29
+loso,all,B,mlp,1,Infra-B,memory,disk,0
+loso,all,B,mlp,1,Infra-B,disk,cpu,0
+loso,all,B,mlp,1,Infra-B,disk,memory,89
+loso,all,B,mlp,1,Infra-B,disk,disk,211
+loso,all,A,majority,2,Infra-C,cpu,cpu,600
+loso,all,A,majority,2,Infra-C,cpu,memory,0
+loso,all,A,majority,2,Infra-C,cpu,disk,0
+loso,all,A,majority,2,Infra-C,memory,cpu,150
+loso,all,A,majority,2,Infra-C,memory,memory,0
+loso,all,A,majority,2,Infra-C,memory,disk,0
+loso,all,A,majority,2,Infra-C,disk,cpu,300
+loso,all,A,majority,2,Infra-C,disk,memory,0
+loso,all,A,majority,2,Infra-C,disk,disk,0
+loso,all,A,logreg,2,Infra-C,cpu,cpu,571
+loso,all,A,logreg,2,Infra-C,cpu,memory,2
+loso,all,A,logreg,2,Infra-C,cpu,disk,27
+loso,all,A,logreg,2,Infra-C,memory,cpu,148
+loso,all,A,logreg,2,Infra-C,memory,memory,0
+loso,all,A,logreg,2,Infra-C,memory,disk,2
+loso,all,A,logreg,2,Infra-C,disk,cpu,62
+loso,all,A,logreg,2,Infra-C,disk,memory,37
+loso,all,A,logreg,2,Infra-C,disk,disk,201
+loso,all,A,tree,2,Infra-C,cpu,cpu,587
+loso,all,A,tree,2,Infra-C,cpu,memory,11
+loso,all,A,tree,2,Infra-C,cpu,disk,2
+loso,all,A,tree,2,Infra-C,memory,cpu,94
+loso,all,A,tree,2,Infra-C,memory,memory,55
+loso,all,A,tree,2,Infra-C,memory,disk,1
+loso,all,A,tree,2,Infra-C,disk,cpu,24
+loso,all,A,tree,2,Infra-C,disk,memory,0
+loso,all,A,tree,2,Infra-C,disk,disk,276
+loso,all,A,forest,2,Infra-C,cpu,cpu,594
+loso,all,A,forest,2,Infra-C,cpu,memory,6
+loso,all,A,forest,2,Infra-C,cpu,disk,0
+loso,all,A,forest,2,Infra-C,memory,cpu,122
+loso,all,A,forest,2,Infra-C,memory,memory,28
+loso,all,A,forest,2,Infra-C,memory,disk,0
+loso,all,A,forest,2,Infra-C,disk,cpu,68
+loso,all,A,forest,2,Infra-C,disk,memory,0
+loso,all,A,forest,2,Infra-C,disk,disk,232
+loso,all,A,mlp,2,Infra-C,cpu,cpu,366
+loso,all,A,mlp,2,Infra-C,cpu,memory,142
+loso,all,A,mlp,2,Infra-C,cpu,disk,92
+loso,all,A,mlp,2,Infra-C,memory,cpu,66
+loso,all,A,mlp,2,Infra-C,memory,memory,80
+loso,all,A,mlp,2,Infra-C,memory,disk,4
+loso,all,A,mlp,2,Infra-C,disk,cpu,63
+loso,all,A,mlp,2,Infra-C,disk,memory,37
+loso,all,A,mlp,2,Infra-C,disk,disk,200
+loso,all,B,majority,2,Infra-C,cpu,cpu,600
+loso,all,B,majority,2,Infra-C,cpu,memory,0
+loso,all,B,majority,2,Infra-C,cpu,disk,0
+loso,all,B,majority,2,Infra-C,memory,cpu,150
+loso,all,B,majority,2,Infra-C,memory,memory,0
+loso,all,B,majority,2,Infra-C,memory,disk,0
+loso,all,B,majority,2,Infra-C,disk,cpu,300
+loso,all,B,majority,2,Infra-C,disk,memory,0
+loso,all,B,majority,2,Infra-C,disk,disk,0
+loso,all,B,logreg,2,Infra-C,cpu,cpu,565
+loso,all,B,logreg,2,Infra-C,cpu,memory,30
+loso,all,B,logreg,2,Infra-C,cpu,disk,5
+loso,all,B,logreg,2,Infra-C,memory,cpu,99
+loso,all,B,logreg,2,Infra-C,memory,memory,51
+loso,all,B,logreg,2,Infra-C,memory,disk,0
+loso,all,B,logreg,2,Infra-C,disk,cpu,164
+loso,all,B,logreg,2,Infra-C,disk,memory,48
+loso,all,B,logreg,2,Infra-C,disk,disk,88
+loso,all,B,tree,2,Infra-C,cpu,cpu,467
+loso,all,B,tree,2,Infra-C,cpu,memory,0
+loso,all,B,tree,2,Infra-C,cpu,disk,133
+loso,all,B,tree,2,Infra-C,memory,cpu,128
+loso,all,B,tree,2,Infra-C,memory,memory,0
+loso,all,B,tree,2,Infra-C,memory,disk,22
+loso,all,B,tree,2,Infra-C,disk,cpu,0
+loso,all,B,tree,2,Infra-C,disk,memory,0
+loso,all,B,tree,2,Infra-C,disk,disk,300
+loso,all,B,forest,2,Infra-C,cpu,cpu,485
+loso,all,B,forest,2,Infra-C,cpu,memory,67
+loso,all,B,forest,2,Infra-C,cpu,disk,48
+loso,all,B,forest,2,Infra-C,memory,cpu,149
+loso,all,B,forest,2,Infra-C,memory,memory,1
+loso,all,B,forest,2,Infra-C,memory,disk,0
+loso,all,B,forest,2,Infra-C,disk,cpu,82
+loso,all,B,forest,2,Infra-C,disk,memory,4
+loso,all,B,forest,2,Infra-C,disk,disk,214
+loso,all,B,mlp,2,Infra-C,cpu,cpu,379
+loso,all,B,mlp,2,Infra-C,cpu,memory,220
+loso,all,B,mlp,2,Infra-C,cpu,disk,1
+loso,all,B,mlp,2,Infra-C,memory,cpu,81
+loso,all,B,mlp,2,Infra-C,memory,memory,69
+loso,all,B,mlp,2,Infra-C,memory,disk,0
+loso,all,B,mlp,2,Infra-C,disk,cpu,147
+loso,all,B,mlp,2,Infra-C,disk,memory,118
+loso,all,B,mlp,2,Infra-C,disk,disk,35
+loso,all,A,majority,3,Infra-D,cpu,cpu,510
+loso,all,A,majority,3,Infra-D,cpu,memory,0
+loso,all,A,majority,3,Infra-D,cpu,disk,0
+loso,all,A,majority,3,Infra-D,memory,cpu,120
+loso,all,A,majority,3,Infra-D,memory,memory,0
+loso,all,A,majority,3,Infra-D,memory,disk,0
+loso,all,A,majority,3,Infra-D,disk,cpu,60
+loso,all,A,majority,3,Infra-D,disk,memory,0
+loso,all,A,majority,3,Infra-D,disk,disk,0
+loso,all,A,logreg,3,Infra-D,cpu,cpu,0
+loso,all,A,logreg,3,Infra-D,cpu,memory,150
+loso,all,A,logreg,3,Infra-D,cpu,disk,360
+loso,all,A,logreg,3,Infra-D,memory,cpu,0
+loso,all,A,logreg,3,Infra-D,memory,memory,55
+loso,all,A,logreg,3,Infra-D,memory,disk,65
+loso,all,A,logreg,3,Infra-D,disk,cpu,60
+loso,all,A,logreg,3,Infra-D,disk,memory,0
+loso,all,A,logreg,3,Infra-D,disk,disk,0
+loso,all,A,tree,3,Infra-D,cpu,cpu,509
+loso,all,A,tree,3,Infra-D,cpu,memory,1
+loso,all,A,tree,3,Infra-D,cpu,disk,0
+loso,all,A,tree,3,Infra-D,memory,cpu,85
+loso,all,A,tree,3,Infra-D,memory,memory,35
+loso,all,A,tree,3,Infra-D,memory,disk,0
+loso,all,A,tree,3,Infra-D,disk,cpu,0
+loso,all,A,tree,3,Infra-D,disk,memory,60
+loso,all,A,tree,3,Infra-D,disk,disk,0
+loso,all,A,forest,3,Infra-D,cpu,cpu,408
+loso,all,A,forest,3,Infra-D,cpu,memory,8
+loso,all,A,forest,3,Infra-D,cpu,disk,94
+loso,all,A,forest,3,Infra-D,memory,cpu,9
+loso,all,A,forest,3,Infra-D,memory,memory,61
+loso,all,A,forest,3,Infra-D,memory,disk,50
+loso,all,A,forest,3,Infra-D,disk,cpu,0
+loso,all,A,forest,3,Infra-D,disk,memory,6
+loso,all,A,forest,3,Infra-D,disk,disk,54
+loso,all,A,mlp,3,Infra-D,cpu,cpu,0
+loso,all,A,mlp,3,Infra-D,cpu,memory,240
+loso,all,A,mlp,3,Infra-D,cpu,disk,270
+loso,all,A,mlp,3,Infra-D,memory,cpu,0
+loso,all,A,mlp,3,Infra-D,memory,memory,120
+loso,all,A,mlp,3,Infra-D,memory,disk,0
+loso,all,A,mlp,3,Infra-D,disk,cpu,0
+loso,all,A,mlp,3,Infra-D,disk,memory,60
+loso,all,A,mlp,3,Infra-D,disk,disk,0
+loso,all,B,majority,3,Infra-D,cpu,cpu,510
+loso,all,B,majority,3,Infra-D,cpu,memory,0
+loso,all,B,majority,3,Infra-D,cpu,disk,0
+loso,all,B,majority,3,Infra-D,memory,cpu,120
+loso,all,B,majority,3,Infra-D,memory,memory,0
+loso,all,B,majority,3,Infra-D,memory,disk,0
+loso,all,B,majority,3,Infra-D,disk,cpu,60
+loso,all,B,majority,3,Infra-D,disk,memory,0
+loso,all,B,majority,3,Infra-D,disk,disk,0
+loso,all,B,logreg,3,Infra-D,cpu,cpu,180
+loso,all,B,logreg,3,Infra-D,cpu,memory,240
+loso,all,B,logreg,3,Infra-D,cpu,disk,90
+loso,all,B,logreg,3,Infra-D,memory,cpu,0
+loso,all,B,logreg,3,Infra-D,memory,memory,120
+loso,all,B,logreg,3,Infra-D,memory,disk,0
+loso,all,B,logreg,3,Infra-D,disk,cpu,0
+loso,all,B,logreg,3,Infra-D,disk,memory,60
+loso,all,B,logreg,3,Infra-D,disk,disk,0
+loso,all,B,tree,3,Infra-D,cpu,cpu,0
+loso,all,B,tree,3,Infra-D,cpu,memory,0
+loso,all,B,tree,3,Infra-D,cpu,disk,510
+loso,all,B,tree,3,Infra-D,memory,cpu,0
+loso,all,B,tree,3,Infra-D,memory,memory,0
+loso,all,B,tree,3,Infra-D,memory,disk,120
+loso,all,B,tree,3,Infra-D,disk,cpu,0
+loso,all,B,tree,3,Infra-D,disk,memory,60
+loso,all,B,tree,3,Infra-D,disk,disk,0
+loso,all,B,forest,3,Infra-D,cpu,cpu,0
+loso,all,B,forest,3,Infra-D,cpu,memory,0
+loso,all,B,forest,3,Infra-D,cpu,disk,510
+loso,all,B,forest,3,Infra-D,memory,cpu,0
+loso,all,B,forest,3,Infra-D,memory,memory,8
+loso,all,B,forest,3,Infra-D,memory,disk,112
+loso,all,B,forest,3,Infra-D,disk,cpu,0
+loso,all,B,forest,3,Infra-D,disk,memory,0
+loso,all,B,forest,3,Infra-D,disk,disk,60
+loso,all,B,mlp,3,Infra-D,cpu,cpu,0
+loso,all,B,mlp,3,Infra-D,cpu,memory,150
+loso,all,B,mlp,3,Infra-D,cpu,disk,360
+loso,all,B,mlp,3,Infra-D,memory,cpu,0
+loso,all,B,mlp,3,Infra-D,memory,memory,120
+loso,all,B,mlp,3,Infra-D,memory,disk,0
+loso,all,B,mlp,3,Infra-D,disk,cpu,0
+loso,all,B,mlp,3,Infra-D,disk,memory,60
+loso,all,B,mlp,3,Infra-D,disk,disk,0
+loso,all,A,majority,4,Infra-E,cpu,cpu,480
+loso,all,A,majority,4,Infra-E,cpu,memory,0
+loso,all,A,majority,4,Infra-E,cpu,disk,0
+loso,all,A,majority,4,Infra-E,memory,cpu,150
+loso,all,A,majority,4,Infra-E,memory,memory,0
+loso,all,A,majority,4,Infra-E,memory,disk,0
+loso,all,A,majority,4,Infra-E,disk,cpu,300
+loso,all,A,majority,4,Infra-E,disk,memory,0
+loso,all,A,majority,4,Infra-E,disk,disk,0
+loso,all,A,logreg,4,Infra-E,cpu,cpu,161
+loso,all,A,logreg,4,Infra-E,cpu,memory,318
+loso,all,A,logreg,4,Infra-E,cpu,disk,1
+loso,all,A,logreg,4,Infra-E,memory,cpu,0
+loso,all,A,logreg,4,Infra-E,memory,memory,66
+loso,all,A,logreg,4,Infra-E,memory,disk,84
+loso,all,A,logreg,4,Infra-E,disk,cpu,0
+loso,all,A,logreg,4,Infra-E,disk,memory,0
+loso,all,A,logreg,4,Infra-E,disk,disk,300
+loso,all,A,tree,4,Infra-E,cpu,cpu,0
+loso,all,A,tree,4,Infra-E,cpu,memory,55
+loso,all,A,tree,4,Infra-E,cpu,disk,425
+loso,all,A,tree,4,Infra-E,memory,cpu,0
+loso,all,A,tree,4,Infra-E,memory,memory,91
+loso,all,A,tree,4,Infra-E,memory,disk,59
+loso,all,A,tree,4,Infra-E,disk,cpu,62
+loso,all,A,tree,4,Infra-E,disk,memory,178
+loso,all,A,tree,4,Infra-E,disk,disk,60
+loso,all,A,forest,4,Infra-E,cpu,cpu,48
+loso,all,A,forest,4,Infra-E,cpu,memory,341
+loso,all,A,forest,4,Infra-E,cpu,disk,91
+loso,all,A,forest,4,Infra-E,memory,cpu,1
+loso,all,A,forest,4,Infra-E,memory,memory,118
+loso,all,A,forest,4,Infra-E,memory,disk,31
+loso,all,A,forest,4,Infra-E,disk,cpu,0
+loso,all,A,forest,4,Infra-E,disk,memory,1
+loso,all,A,forest,4,Infra-E,disk,disk,299
+loso,all,A,mlp,4,Infra-E,cpu,cpu,330
+loso,all,A,mlp,4,Infra-E,cpu,memory,150
+loso,all,A,mlp,4,Infra-E,cpu,disk,0
+loso,all,A,mlp,4,Infra-E,memory,cpu,128
+loso,all,A,mlp,4,Infra-E,memory,memory,22
+loso,all,A,mlp,4,Infra-E,memory,disk,0
+loso,all,A,mlp,4,Infra-E,disk,cpu,300
+loso,all,A,mlp,4,Infra-E,disk,memory,0
+loso,all,A,mlp,4,Infra-E,disk,disk,0
+loso,all,B,majority,4,Infra-E,cpu,cpu,480
+loso,all,B,majority,4,Infra-E,cpu,memory,0
+loso,all,B,majority,4,Infra-E,cpu,disk,0
+loso,all,B,majority,4,Infra-E,memory,cpu,150
+loso,all,B,majority,4,Infra-E,memory,memory,0
+loso,all,B,majority,4,Infra-E,memory,disk,0
+loso,all,B,majority,4,Infra-E,disk,cpu,300
+loso,all,B,majority,4,Infra-E,disk,memory,0
+loso,all,B,majority,4,Infra-E,disk,disk,0
+loso,all,B,logreg,4,Infra-E,cpu,cpu,110
+loso,all,B,logreg,4,Infra-E,cpu,memory,330
+loso,all,B,logreg,4,Infra-E,cpu,disk,40
+loso,all,B,logreg,4,Infra-E,memory,cpu,3
+loso,all,B,logreg,4,Infra-E,memory,memory,133
+loso,all,B,logreg,4,Infra-E,memory,disk,14
+loso,all,B,logreg,4,Infra-E,disk,cpu,3
+loso,all,B,logreg,4,Infra-E,disk,memory,65
+loso,all,B,logreg,4,Infra-E,disk,disk,232
+loso,all,B,tree,4,Infra-E,cpu,cpu,41
+loso,all,B,tree,4,Infra-E,cpu,memory,439
+loso,all,B,tree,4,Infra-E,cpu,disk,0
+loso,all,B,tree,4,Infra-E,memory,cpu,67
+loso,all,B,tree,4,Infra-E,memory,memory,83
+loso,all,B,tree,4,Infra-E,memory,disk,0
+loso,all,B,tree,4,Infra-E,disk,cpu,123
+loso,all,B,tree,4,Infra-E,disk,memory,57
+loso,all,B,tree,4,Infra-E,disk,disk,120
+loso,all,B,forest,4,Infra-E,cpu,cpu,127
+loso,all,B,forest,4,Infra-E,cpu,memory,352
+loso,all,B,forest,4,Infra-E,cpu,disk,1
+loso,all,B,forest,4,Infra-E,memory,cpu,1
+loso,all,B,forest,4,Infra-E,memory,memory,115
+loso,all,B,forest,4,Infra-E,memory,disk,34
+loso,all,B,forest,4,Infra-E,disk,cpu,0
+loso,all,B,forest,4,Infra-E,disk,memory,0
+loso,all,B,forest,4,Infra-E,disk,disk,300
+loso,all,B,mlp,4,Infra-E,cpu,cpu,459
+loso,all,B,mlp,4,Infra-E,cpu,memory,21
+loso,all,B,mlp,4,Infra-E,cpu,disk,0
+loso,all,B,mlp,4,Infra-E,memory,cpu,92
+loso,all,B,mlp,4,Infra-E,memory,memory,58
+loso,all,B,mlp,4,Infra-E,memory,disk,0
+loso,all,B,mlp,4,Infra-E,disk,cpu,117
+loso,all,B,mlp,4,Infra-E,disk,memory,183
+loso,all,B,mlp,4,Infra-E,disk,disk,0
+lco,all,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,600
+lco,all,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,0
+lco,all,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,120
+lco,all,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,all,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,all,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,240
+lco,all,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,all,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,0
+lco,all,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,594
+lco,all,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,6
+lco,all,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,118
+lco,all,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,1
+lco,all,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,1
+lco,all,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,40
+lco,all,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,2
+lco,all,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,198
+lco,all,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,549
+lco,all,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,51
+lco,all,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,120
+lco,all,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,all,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,all,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,0
+lco,all,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,all,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,240
+lco,all,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,582
+lco,all,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,18
+lco,all,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,120
+lco,all,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,all,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,all,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,0
+lco,all,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,all,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,240
+lco,all,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,552
+lco,all,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,48
+lco,all,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,108
+lco,all,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,12
+lco,all,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,all,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,64
+lco,all,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,1
+lco,all,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,175
+lco,all,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,600
+lco,all,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,0
+lco,all,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,120
+lco,all,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,all,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,all,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,240
+lco,all,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,all,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,0
+lco,all,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,600
+lco,all,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,0
+lco,all,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,120
+lco,all,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,all,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,all,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,1
+lco,all,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,all,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,239
+lco,all,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,519
+lco,all,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,81
+lco,all,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,90
+lco,all,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,30
+lco,all,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,all,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,10
+lco,all,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,68
+lco,all,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,162
+lco,all,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,600
+lco,all,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,0
+lco,all,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,97
+lco,all,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,all,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,23
+lco,all,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,0
+lco,all,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,1
+lco,all,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,239
+lco,all,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,551
+lco,all,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,49
+lco,all,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,all,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,74
+lco,all,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,2
+lco,all,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,44
+lco,all,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,0
+lco,all,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,5
+lco,all,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,235
+lco,all,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,570
+lco,all,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,0
+lco,all,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,all,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,139
+lco,all,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,0
+lco,all,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,0
+lco,all,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,240
+lco,all,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,all,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,0
+lco,all,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,563
+lco,all,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,2
+lco,all,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,5
+lco,all,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,50
+lco,all,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,78
+lco,all,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,11
+lco,all,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,all,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,all,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,240
+lco,all,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,567
+lco,all,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,2
+lco,all,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,1
+lco,all,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,41
+lco,all,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,95
+lco,all,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,3
+lco,all,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,2
+lco,all,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,1
+lco,all,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,237
+lco,all,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,565
+lco,all,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,5
+lco,all,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,all,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,48
+lco,all,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,91
+lco,all,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,0
+lco,all,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,all,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,1
+lco,all,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,239
+lco,all,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,519
+lco,all,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,51
+lco,all,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,all,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,14
+lco,all,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,124
+lco,all,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,1
+lco,all,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,all,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,29
+lco,all,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,211
+lco,all,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,570
+lco,all,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,0
+lco,all,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,all,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,139
+lco,all,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,0
+lco,all,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,0
+lco,all,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,240
+lco,all,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,all,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,0
+lco,all,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,536
+lco,all,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,33
+lco,all,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,1
+lco,all,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,42
+lco,all,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,95
+lco,all,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,2
+lco,all,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,all,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,15
+lco,all,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,225
+lco,all,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,569
+lco,all,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,0
+lco,all,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,1
+lco,all,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,0
+lco,all,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,136
+lco,all,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,3
+lco,all,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,all,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,30
+lco,all,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,210
+lco,all,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,569
+lco,all,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,1
+lco,all,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,all,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,11
+lco,all,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,127
+lco,all,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,1
+lco,all,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,all,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,all,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,240
+lco,all,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,497
+lco,all,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,73
+lco,all,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,all,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,14
+lco,all,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,99
+lco,all,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,26
+lco,all,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,27
+lco,all,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,all,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,213
+lco,all,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,510
+lco,all,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,0
+lco,all,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,0
+lco,all,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,150
+lco,all,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,0
+lco,all,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,all,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,270
+lco,all,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,all,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,0
+lco,all,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,341
+lco,all,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,135
+lco,all,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,34
+lco,all,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,150
+lco,all,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,0
+lco,all,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,all,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,all,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,11
+lco,all,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,259
+lco,all,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,317
+lco,all,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,185
+lco,all,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,8
+lco,all,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,95
+lco,all,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,54
+lco,all,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,1
+lco,all,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,3
+lco,all,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,10
+lco,all,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,257
+lco,all,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,345
+lco,all,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,156
+lco,all,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,9
+lco,all,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,101
+lco,all,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,49
+lco,all,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,all,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,all,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,all,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,270
+lco,all,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,352
+lco,all,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,134
+lco,all,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,24
+lco,all,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,112
+lco,all,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,38
+lco,all,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,all,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,all,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,6
+lco,all,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,264
+lco,all,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,510
+lco,all,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,0
+lco,all,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,0
+lco,all,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,150
+lco,all,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,0
+lco,all,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,all,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,270
+lco,all,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,all,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,0
+lco,all,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,354
+lco,all,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,146
+lco,all,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,10
+lco,all,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,146
+lco,all,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,4
+lco,all,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,all,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,all,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,all,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,270
+lco,all,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,298
+lco,all,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,212
+lco,all,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,0
+lco,all,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,124
+lco,all,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,26
+lco,all,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,all,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,all,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,22
+lco,all,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,248
+lco,all,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,330
+lco,all,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,180
+lco,all,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,0
+lco,all,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,119
+lco,all,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,31
+lco,all,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,all,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,all,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,all,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,270
+lco,all,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,406
+lco,all,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,100
+lco,all,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,4
+lco,all,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,75
+lco,all,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,75
+lco,all,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,all,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,28
+lco,all,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,7
+lco,all,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,235
+lco,all,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,540
+lco,all,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,0
+lco,all,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,0
+lco,all,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,150
+lco,all,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,0
+lco,all,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,all,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,270
+lco,all,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,all,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,0
+lco,all,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,503
+lco,all,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,7
+lco,all,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,30
+lco,all,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,149
+lco,all,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,1
+lco,all,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,all,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,all,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,2
+lco,all,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,268
+lco,all,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,446
+lco,all,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,78
+lco,all,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,16
+lco,all,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,75
+lco,all,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,74
+lco,all,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,1
+lco,all,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,all,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,1
+lco,all,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,269
+lco,all,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,493
+lco,all,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,45
+lco,all,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,2
+lco,all,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,76
+lco,all,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,74
+lco,all,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,all,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,all,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,all,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,270
+lco,all,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,479
+lco,all,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,60
+lco,all,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,1
+lco,all,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,112
+lco,all,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,38
+lco,all,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,all,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,all,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,all,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,270
+lco,all,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,540
+lco,all,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,0
+lco,all,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,0
+lco,all,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,150
+lco,all,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,0
+lco,all,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,all,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,270
+lco,all,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,all,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,0
+lco,all,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,483
+lco,all,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,56
+lco,all,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,1
+lco,all,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,127
+lco,all,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,23
+lco,all,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,all,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,29
+lco,all,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,1
+lco,all,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,240
+lco,all,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,437
+lco,all,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,80
+lco,all,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,23
+lco,all,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,71
+lco,all,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,79
+lco,all,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,all,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,all,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,all,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,270
+lco,all,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,510
+lco,all,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,30
+lco,all,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,0
+lco,all,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,89
+lco,all,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,61
+lco,all,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,all,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,all,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,all,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,270
+lco,all,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,472
+lco,all,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,68
+lco,all,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,0
+lco,all,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,71
+lco,all,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,79
+lco,all,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,all,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,29
+lco,all,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,4
+lco,all,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,237
+lco,all,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,570
+lco,all,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,0
+lco,all,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,all,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,150
+lco,all,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,0
+lco,all,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,0
+lco,all,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,240
+lco,all,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,0
+lco,all,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,0
+lco,all,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,557
+lco,all,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,10
+lco,all,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,3
+lco,all,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,45
+lco,all,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,100
+lco,all,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,5
+lco,all,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,49
+lco,all,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,1
+lco,all,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,190
+lco,all,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,513
+lco,all,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,56
+lco,all,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,1
+lco,all,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,37
+lco,all,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,83
+lco,all,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,30
+lco,all,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,88
+lco,all,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,2
+lco,all,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,150
+lco,all,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,549
+lco,all,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,20
+lco,all,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,1
+lco,all,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,35
+lco,all,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,85
+lco,all,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,30
+lco,all,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,88
+lco,all,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,2
+lco,all,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,150
+lco,all,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,481
+lco,all,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,89
+lco,all,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,all,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,48
+lco,all,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,95
+lco,all,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,7
+lco,all,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,59
+lco,all,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,1
+lco,all,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,180
+lco,all,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,570
+lco,all,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,0
+lco,all,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,all,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,150
+lco,all,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,0
+lco,all,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,0
+lco,all,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,240
+lco,all,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,0
+lco,all,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,0
+lco,all,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,569
+lco,all,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,1
+lco,all,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,all,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,8
+lco,all,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,124
+lco,all,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,18
+lco,all,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,90
+lco,all,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,0
+lco,all,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,150
+lco,all,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,526
+lco,all,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,40
+lco,all,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,4
+lco,all,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,23
+lco,all,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,116
+lco,all,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,11
+lco,all,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,25
+lco,all,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,50
+lco,all,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,165
+lco,all,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,536
+lco,all,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,34
+lco,all,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,all,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,24
+lco,all,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,107
+lco,all,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,19
+lco,all,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,52
+lco,all,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,37
+lco,all,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,151
+lco,all,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,513
+lco,all,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,57
+lco,all,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,all,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,2
+lco,all,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,125
+lco,all,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,23
+lco,all,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,49
+lco,all,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,3
+lco,all,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,188
+grs,all,A,majority,0,952 runs,cpu,cpu,558
+grs,all,A,majority,0,952 runs,cpu,memory,0
+grs,all,A,majority,0,952 runs,cpu,disk,0
+grs,all,A,majority,0,952 runs,memory,cpu,142
+grs,all,A,majority,0,952 runs,memory,memory,0
+grs,all,A,majority,0,952 runs,memory,disk,0
+grs,all,A,majority,0,952 runs,disk,cpu,252
+grs,all,A,majority,0,952 runs,disk,memory,0
+grs,all,A,majority,0,952 runs,disk,disk,0
+grs,all,A,logreg,0,952 runs,cpu,cpu,544
+grs,all,A,logreg,0,952 runs,cpu,memory,6
+grs,all,A,logreg,0,952 runs,cpu,disk,8
+grs,all,A,logreg,0,952 runs,memory,cpu,91
+grs,all,A,logreg,0,952 runs,memory,memory,49
+grs,all,A,logreg,0,952 runs,memory,disk,2
+grs,all,A,logreg,0,952 runs,disk,cpu,5
+grs,all,A,logreg,0,952 runs,disk,memory,0
+grs,all,A,logreg,0,952 runs,disk,disk,247
+grs,all,A,tree,0,952 runs,cpu,cpu,554
+grs,all,A,tree,0,952 runs,cpu,memory,4
+grs,all,A,tree,0,952 runs,cpu,disk,0
+grs,all,A,tree,0,952 runs,memory,cpu,2
+grs,all,A,tree,0,952 runs,memory,memory,139
+grs,all,A,tree,0,952 runs,memory,disk,1
+grs,all,A,tree,0,952 runs,disk,cpu,1
+grs,all,A,tree,0,952 runs,disk,memory,2
+grs,all,A,tree,0,952 runs,disk,disk,249
+grs,all,A,forest,0,952 runs,cpu,cpu,557
+grs,all,A,forest,0,952 runs,cpu,memory,0
+grs,all,A,forest,0,952 runs,cpu,disk,1
+grs,all,A,forest,0,952 runs,memory,cpu,1
+grs,all,A,forest,0,952 runs,memory,memory,141
+grs,all,A,forest,0,952 runs,memory,disk,0
+grs,all,A,forest,0,952 runs,disk,cpu,0
+grs,all,A,forest,0,952 runs,disk,memory,0
+grs,all,A,forest,0,952 runs,disk,disk,252
+grs,all,A,mlp,0,952 runs,cpu,cpu,551
+grs,all,A,mlp,0,952 runs,cpu,memory,7
+grs,all,A,mlp,0,952 runs,cpu,disk,0
+grs,all,A,mlp,0,952 runs,memory,cpu,31
+grs,all,A,mlp,0,952 runs,memory,memory,111
+grs,all,A,mlp,0,952 runs,memory,disk,0
+grs,all,A,mlp,0,952 runs,disk,cpu,0
+grs,all,A,mlp,0,952 runs,disk,memory,0
+grs,all,A,mlp,0,952 runs,disk,disk,252
+grs,all,B,majority,0,952 runs,cpu,cpu,558
+grs,all,B,majority,0,952 runs,cpu,memory,0
+grs,all,B,majority,0,952 runs,cpu,disk,0
+grs,all,B,majority,0,952 runs,memory,cpu,142
+grs,all,B,majority,0,952 runs,memory,memory,0
+grs,all,B,majority,0,952 runs,memory,disk,0
+grs,all,B,majority,0,952 runs,disk,cpu,252
+grs,all,B,majority,0,952 runs,disk,memory,0
+grs,all,B,majority,0,952 runs,disk,disk,0
+grs,all,B,logreg,0,952 runs,cpu,cpu,553
+grs,all,B,logreg,0,952 runs,cpu,memory,5
+grs,all,B,logreg,0,952 runs,cpu,disk,0
+grs,all,B,logreg,0,952 runs,memory,cpu,67
+grs,all,B,logreg,0,952 runs,memory,memory,73
+grs,all,B,logreg,0,952 runs,memory,disk,2
+grs,all,B,logreg,0,952 runs,disk,cpu,2
+grs,all,B,logreg,0,952 runs,disk,memory,0
+grs,all,B,logreg,0,952 runs,disk,disk,250
+grs,all,B,tree,0,952 runs,cpu,cpu,537
+grs,all,B,tree,0,952 runs,cpu,memory,0
+grs,all,B,tree,0,952 runs,cpu,disk,21
+grs,all,B,tree,0,952 runs,memory,cpu,59
+grs,all,B,tree,0,952 runs,memory,memory,83
+grs,all,B,tree,0,952 runs,memory,disk,0
+grs,all,B,tree,0,952 runs,disk,cpu,0
+grs,all,B,tree,0,952 runs,disk,memory,2
+grs,all,B,tree,0,952 runs,disk,disk,250
+grs,all,B,forest,0,952 runs,cpu,cpu,558
+grs,all,B,forest,0,952 runs,cpu,memory,0
+grs,all,B,forest,0,952 runs,cpu,disk,0
+grs,all,B,forest,0,952 runs,memory,cpu,1
+grs,all,B,forest,0,952 runs,memory,memory,141
+grs,all,B,forest,0,952 runs,memory,disk,0
+grs,all,B,forest,0,952 runs,disk,cpu,0
+grs,all,B,forest,0,952 runs,disk,memory,0
+grs,all,B,forest,0,952 runs,disk,disk,252
+grs,all,B,mlp,0,952 runs,cpu,cpu,557
+grs,all,B,mlp,0,952 runs,cpu,memory,1
+grs,all,B,mlp,0,952 runs,cpu,disk,0
+grs,all,B,mlp,0,952 runs,memory,cpu,0
+grs,all,B,mlp,0,952 runs,memory,memory,142
+grs,all,B,mlp,0,952 runs,memory,disk,0
+grs,all,B,mlp,0,952 runs,disk,cpu,0
+grs,all,B,mlp,0,952 runs,disk,memory,0
+grs,all,B,mlp,0,952 runs,disk,disk,252
+grs,all,A,majority,1,952 runs,cpu,cpu,558
+grs,all,A,majority,1,952 runs,cpu,memory,0
+grs,all,A,majority,1,952 runs,cpu,disk,0
+grs,all,A,majority,1,952 runs,memory,cpu,142
+grs,all,A,majority,1,952 runs,memory,memory,0
+grs,all,A,majority,1,952 runs,memory,disk,0
+grs,all,A,majority,1,952 runs,disk,cpu,252
+grs,all,A,majority,1,952 runs,disk,memory,0
+grs,all,A,majority,1,952 runs,disk,disk,0
+grs,all,A,logreg,1,952 runs,cpu,cpu,552
+grs,all,A,logreg,1,952 runs,cpu,memory,2
+grs,all,A,logreg,1,952 runs,cpu,disk,4
+grs,all,A,logreg,1,952 runs,memory,cpu,95
+grs,all,A,logreg,1,952 runs,memory,memory,43
+grs,all,A,logreg,1,952 runs,memory,disk,4
+grs,all,A,logreg,1,952 runs,disk,cpu,12
+grs,all,A,logreg,1,952 runs,disk,memory,1
+grs,all,A,logreg,1,952 runs,disk,disk,239
+grs,all,A,tree,1,952 runs,cpu,cpu,551
+grs,all,A,tree,1,952 runs,cpu,memory,6
+grs,all,A,tree,1,952 runs,cpu,disk,1
+grs,all,A,tree,1,952 runs,memory,cpu,6
+grs,all,A,tree,1,952 runs,memory,memory,136
+grs,all,A,tree,1,952 runs,memory,disk,0
+grs,all,A,tree,1,952 runs,disk,cpu,0
+grs,all,A,tree,1,952 runs,disk,memory,0
+grs,all,A,tree,1,952 runs,disk,disk,252
+grs,all,A,forest,1,952 runs,cpu,cpu,558
+grs,all,A,forest,1,952 runs,cpu,memory,0
+grs,all,A,forest,1,952 runs,cpu,disk,0
+grs,all,A,forest,1,952 runs,memory,cpu,2
+grs,all,A,forest,1,952 runs,memory,memory,140
+grs,all,A,forest,1,952 runs,memory,disk,0
+grs,all,A,forest,1,952 runs,disk,cpu,0
+grs,all,A,forest,1,952 runs,disk,memory,0
+grs,all,A,forest,1,952 runs,disk,disk,252
+grs,all,A,mlp,1,952 runs,cpu,cpu,553
+grs,all,A,mlp,1,952 runs,cpu,memory,4
+grs,all,A,mlp,1,952 runs,cpu,disk,1
+grs,all,A,mlp,1,952 runs,memory,cpu,31
+grs,all,A,mlp,1,952 runs,memory,memory,111
+grs,all,A,mlp,1,952 runs,memory,disk,0
+grs,all,A,mlp,1,952 runs,disk,cpu,0
+grs,all,A,mlp,1,952 runs,disk,memory,0
+grs,all,A,mlp,1,952 runs,disk,disk,252
+grs,all,B,majority,1,952 runs,cpu,cpu,558
+grs,all,B,majority,1,952 runs,cpu,memory,0
+grs,all,B,majority,1,952 runs,cpu,disk,0
+grs,all,B,majority,1,952 runs,memory,cpu,142
+grs,all,B,majority,1,952 runs,memory,memory,0
+grs,all,B,majority,1,952 runs,memory,disk,0
+grs,all,B,majority,1,952 runs,disk,cpu,252
+grs,all,B,majority,1,952 runs,disk,memory,0
+grs,all,B,majority,1,952 runs,disk,disk,0
+grs,all,B,logreg,1,952 runs,cpu,cpu,554
+grs,all,B,logreg,1,952 runs,cpu,memory,1
+grs,all,B,logreg,1,952 runs,cpu,disk,3
+grs,all,B,logreg,1,952 runs,memory,cpu,66
+grs,all,B,logreg,1,952 runs,memory,memory,73
+grs,all,B,logreg,1,952 runs,memory,disk,3
+grs,all,B,logreg,1,952 runs,disk,cpu,3
+grs,all,B,logreg,1,952 runs,disk,memory,1
+grs,all,B,logreg,1,952 runs,disk,disk,248
+grs,all,B,tree,1,952 runs,cpu,cpu,540
+grs,all,B,tree,1,952 runs,cpu,memory,18
+grs,all,B,tree,1,952 runs,cpu,disk,0
+grs,all,B,tree,1,952 runs,memory,cpu,17
+grs,all,B,tree,1,952 runs,memory,memory,122
+grs,all,B,tree,1,952 runs,memory,disk,3
+grs,all,B,tree,1,952 runs,disk,cpu,0
+grs,all,B,tree,1,952 runs,disk,memory,1
+grs,all,B,tree,1,952 runs,disk,disk,251
+grs,all,B,forest,1,952 runs,cpu,cpu,555
+grs,all,B,forest,1,952 runs,cpu,memory,3
+grs,all,B,forest,1,952 runs,cpu,disk,0
+grs,all,B,forest,1,952 runs,memory,cpu,4
+grs,all,B,forest,1,952 runs,memory,memory,138
+grs,all,B,forest,1,952 runs,memory,disk,0
+grs,all,B,forest,1,952 runs,disk,cpu,0
+grs,all,B,forest,1,952 runs,disk,memory,0
+grs,all,B,forest,1,952 runs,disk,disk,252
+grs,all,B,mlp,1,952 runs,cpu,cpu,553
+grs,all,B,mlp,1,952 runs,cpu,memory,5
+grs,all,B,mlp,1,952 runs,cpu,disk,0
+grs,all,B,mlp,1,952 runs,memory,cpu,4
+grs,all,B,mlp,1,952 runs,memory,memory,136
+grs,all,B,mlp,1,952 runs,memory,disk,2
+grs,all,B,mlp,1,952 runs,disk,cpu,0
+grs,all,B,mlp,1,952 runs,disk,memory,1
+grs,all,B,mlp,1,952 runs,disk,disk,251
+grs,all,A,majority,2,952 runs,cpu,cpu,558
+grs,all,A,majority,2,952 runs,cpu,memory,0
+grs,all,A,majority,2,952 runs,cpu,disk,0
+grs,all,A,majority,2,952 runs,memory,cpu,142
+grs,all,A,majority,2,952 runs,memory,memory,0
+grs,all,A,majority,2,952 runs,memory,disk,0
+grs,all,A,majority,2,952 runs,disk,cpu,252
+grs,all,A,majority,2,952 runs,disk,memory,0
+grs,all,A,majority,2,952 runs,disk,disk,0
+grs,all,A,logreg,2,952 runs,cpu,cpu,553
+grs,all,A,logreg,2,952 runs,cpu,memory,0
+grs,all,A,logreg,2,952 runs,cpu,disk,5
+grs,all,A,logreg,2,952 runs,memory,cpu,89
+grs,all,A,logreg,2,952 runs,memory,memory,48
+grs,all,A,logreg,2,952 runs,memory,disk,5
+grs,all,A,logreg,2,952 runs,disk,cpu,4
+grs,all,A,logreg,2,952 runs,disk,memory,1
+grs,all,A,logreg,2,952 runs,disk,disk,247
+grs,all,A,tree,2,952 runs,cpu,cpu,537
+grs,all,A,tree,2,952 runs,cpu,memory,21
+grs,all,A,tree,2,952 runs,cpu,disk,0
+grs,all,A,tree,2,952 runs,memory,cpu,9
+grs,all,A,tree,2,952 runs,memory,memory,133
+grs,all,A,tree,2,952 runs,memory,disk,0
+grs,all,A,tree,2,952 runs,disk,cpu,1
+grs,all,A,tree,2,952 runs,disk,memory,2
+grs,all,A,tree,2,952 runs,disk,disk,249
+grs,all,A,forest,2,952 runs,cpu,cpu,556
+grs,all,A,forest,2,952 runs,cpu,memory,2
+grs,all,A,forest,2,952 runs,cpu,disk,0
+grs,all,A,forest,2,952 runs,memory,cpu,3
+grs,all,A,forest,2,952 runs,memory,memory,139
+grs,all,A,forest,2,952 runs,memory,disk,0
+grs,all,A,forest,2,952 runs,disk,cpu,0
+grs,all,A,forest,2,952 runs,disk,memory,0
+grs,all,A,forest,2,952 runs,disk,disk,252
+grs,all,A,mlp,2,952 runs,cpu,cpu,544
+grs,all,A,mlp,2,952 runs,cpu,memory,14
+grs,all,A,mlp,2,952 runs,cpu,disk,0
+grs,all,A,mlp,2,952 runs,memory,cpu,18
+grs,all,A,mlp,2,952 runs,memory,memory,124
+grs,all,A,mlp,2,952 runs,memory,disk,0
+grs,all,A,mlp,2,952 runs,disk,cpu,0
+grs,all,A,mlp,2,952 runs,disk,memory,0
+grs,all,A,mlp,2,952 runs,disk,disk,252
+grs,all,B,majority,2,952 runs,cpu,cpu,558
+grs,all,B,majority,2,952 runs,cpu,memory,0
+grs,all,B,majority,2,952 runs,cpu,disk,0
+grs,all,B,majority,2,952 runs,memory,cpu,142
+grs,all,B,majority,2,952 runs,memory,memory,0
+grs,all,B,majority,2,952 runs,memory,disk,0
+grs,all,B,majority,2,952 runs,disk,cpu,252
+grs,all,B,majority,2,952 runs,disk,memory,0
+grs,all,B,majority,2,952 runs,disk,disk,0
+grs,all,B,logreg,2,952 runs,cpu,cpu,550
+grs,all,B,logreg,2,952 runs,cpu,memory,8
+grs,all,B,logreg,2,952 runs,cpu,disk,0
+grs,all,B,logreg,2,952 runs,memory,cpu,60
+grs,all,B,logreg,2,952 runs,memory,memory,81
+grs,all,B,logreg,2,952 runs,memory,disk,1
+grs,all,B,logreg,2,952 runs,disk,cpu,0
+grs,all,B,logreg,2,952 runs,disk,memory,1
+grs,all,B,logreg,2,952 runs,disk,disk,251
+grs,all,B,tree,2,952 runs,cpu,cpu,552
+grs,all,B,tree,2,952 runs,cpu,memory,6
+grs,all,B,tree,2,952 runs,cpu,disk,0
+grs,all,B,tree,2,952 runs,memory,cpu,9
+grs,all,B,tree,2,952 runs,memory,memory,132
+grs,all,B,tree,2,952 runs,memory,disk,1
+grs,all,B,tree,2,952 runs,disk,cpu,0
+grs,all,B,tree,2,952 runs,disk,memory,0
+grs,all,B,tree,2,952 runs,disk,disk,252
+grs,all,B,forest,2,952 runs,cpu,cpu,557
+grs,all,B,forest,2,952 runs,cpu,memory,1
+grs,all,B,forest,2,952 runs,cpu,disk,0
+grs,all,B,forest,2,952 runs,memory,cpu,4
+grs,all,B,forest,2,952 runs,memory,memory,137
+grs,all,B,forest,2,952 runs,memory,disk,1
+grs,all,B,forest,2,952 runs,disk,cpu,0
+grs,all,B,forest,2,952 runs,disk,memory,0
+grs,all,B,forest,2,952 runs,disk,disk,252
+grs,all,B,mlp,2,952 runs,cpu,cpu,556
+grs,all,B,mlp,2,952 runs,cpu,memory,2
+grs,all,B,mlp,2,952 runs,cpu,disk,0
+grs,all,B,mlp,2,952 runs,memory,cpu,3
+grs,all,B,mlp,2,952 runs,memory,memory,139
+grs,all,B,mlp,2,952 runs,memory,disk,0
+grs,all,B,mlp,2,952 runs,disk,cpu,0
+grs,all,B,mlp,2,952 runs,disk,memory,2
+grs,all,B,mlp,2,952 runs,disk,disk,250
+grs,all,A,majority,3,952 runs,cpu,cpu,558
+grs,all,A,majority,3,952 runs,cpu,memory,0
+grs,all,A,majority,3,952 runs,cpu,disk,0
+grs,all,A,majority,3,952 runs,memory,cpu,142
+grs,all,A,majority,3,952 runs,memory,memory,0
+grs,all,A,majority,3,952 runs,memory,disk,0
+grs,all,A,majority,3,952 runs,disk,cpu,252
+grs,all,A,majority,3,952 runs,disk,memory,0
+grs,all,A,majority,3,952 runs,disk,disk,0
+grs,all,A,logreg,3,952 runs,cpu,cpu,554
+grs,all,A,logreg,3,952 runs,cpu,memory,3
+grs,all,A,logreg,3,952 runs,cpu,disk,1
+grs,all,A,logreg,3,952 runs,memory,cpu,90
+grs,all,A,logreg,3,952 runs,memory,memory,52
+grs,all,A,logreg,3,952 runs,memory,disk,0
+grs,all,A,logreg,3,952 runs,disk,cpu,10
+grs,all,A,logreg,3,952 runs,disk,memory,4
+grs,all,A,logreg,3,952 runs,disk,disk,238
+grs,all,A,tree,3,952 runs,cpu,cpu,547
+grs,all,A,tree,3,952 runs,cpu,memory,11
+grs,all,A,tree,3,952 runs,cpu,disk,0
+grs,all,A,tree,3,952 runs,memory,cpu,9
+grs,all,A,tree,3,952 runs,memory,memory,133
+grs,all,A,tree,3,952 runs,memory,disk,0
+grs,all,A,tree,3,952 runs,disk,cpu,1
+grs,all,A,tree,3,952 runs,disk,memory,0
+grs,all,A,tree,3,952 runs,disk,disk,251
+grs,all,A,forest,3,952 runs,cpu,cpu,558
+grs,all,A,forest,3,952 runs,cpu,memory,0
+grs,all,A,forest,3,952 runs,cpu,disk,0
+grs,all,A,forest,3,952 runs,memory,cpu,2
+grs,all,A,forest,3,952 runs,memory,memory,140
+grs,all,A,forest,3,952 runs,memory,disk,0
+grs,all,A,forest,3,952 runs,disk,cpu,0
+grs,all,A,forest,3,952 runs,disk,memory,0
+grs,all,A,forest,3,952 runs,disk,disk,252
+grs,all,A,mlp,3,952 runs,cpu,cpu,549
+grs,all,A,mlp,3,952 runs,cpu,memory,9
+grs,all,A,mlp,3,952 runs,cpu,disk,0
+grs,all,A,mlp,3,952 runs,memory,cpu,17
+grs,all,A,mlp,3,952 runs,memory,memory,124
+grs,all,A,mlp,3,952 runs,memory,disk,1
+grs,all,A,mlp,3,952 runs,disk,cpu,2
+grs,all,A,mlp,3,952 runs,disk,memory,1
+grs,all,A,mlp,3,952 runs,disk,disk,249
+grs,all,B,majority,3,952 runs,cpu,cpu,558
+grs,all,B,majority,3,952 runs,cpu,memory,0
+grs,all,B,majority,3,952 runs,cpu,disk,0
+grs,all,B,majority,3,952 runs,memory,cpu,142
+grs,all,B,majority,3,952 runs,memory,memory,0
+grs,all,B,majority,3,952 runs,memory,disk,0
+grs,all,B,majority,3,952 runs,disk,cpu,252
+grs,all,B,majority,3,952 runs,disk,memory,0
+grs,all,B,majority,3,952 runs,disk,disk,0
+grs,all,B,logreg,3,952 runs,cpu,cpu,550
+grs,all,B,logreg,3,952 runs,cpu,memory,8
+grs,all,B,logreg,3,952 runs,cpu,disk,0
+grs,all,B,logreg,3,952 runs,memory,cpu,61
+grs,all,B,logreg,3,952 runs,memory,memory,77
+grs,all,B,logreg,3,952 runs,memory,disk,4
+grs,all,B,logreg,3,952 runs,disk,cpu,5
+grs,all,B,logreg,3,952 runs,disk,memory,10
+grs,all,B,logreg,3,952 runs,disk,disk,237
+grs,all,B,tree,3,952 runs,cpu,cpu,532
+grs,all,B,tree,3,952 runs,cpu,memory,26
+grs,all,B,tree,3,952 runs,cpu,disk,0
+grs,all,B,tree,3,952 runs,memory,cpu,63
+grs,all,B,tree,3,952 runs,memory,memory,78
+grs,all,B,tree,3,952 runs,memory,disk,1
+grs,all,B,tree,3,952 runs,disk,cpu,9
+grs,all,B,tree,3,952 runs,disk,memory,0
+grs,all,B,tree,3,952 runs,disk,disk,243
+grs,all,B,forest,3,952 runs,cpu,cpu,558
+grs,all,B,forest,3,952 runs,cpu,memory,0
+grs,all,B,forest,3,952 runs,cpu,disk,0
+grs,all,B,forest,3,952 runs,memory,cpu,3
+grs,all,B,forest,3,952 runs,memory,memory,139
+grs,all,B,forest,3,952 runs,memory,disk,0
+grs,all,B,forest,3,952 runs,disk,cpu,0
+grs,all,B,forest,3,952 runs,disk,memory,0
+grs,all,B,forest,3,952 runs,disk,disk,252
+grs,all,B,mlp,3,952 runs,cpu,cpu,557
+grs,all,B,mlp,3,952 runs,cpu,memory,1
+grs,all,B,mlp,3,952 runs,cpu,disk,0
+grs,all,B,mlp,3,952 runs,memory,cpu,4
+grs,all,B,mlp,3,952 runs,memory,memory,138
+grs,all,B,mlp,3,952 runs,memory,disk,0
+grs,all,B,mlp,3,952 runs,disk,cpu,2
+grs,all,B,mlp,3,952 runs,disk,memory,3
+grs,all,B,mlp,3,952 runs,disk,disk,247
+grs,all,A,majority,4,952 runs,cpu,cpu,558
+grs,all,A,majority,4,952 runs,cpu,memory,0
+grs,all,A,majority,4,952 runs,cpu,disk,0
+grs,all,A,majority,4,952 runs,memory,cpu,142
+grs,all,A,majority,4,952 runs,memory,memory,0
+grs,all,A,majority,4,952 runs,memory,disk,0
+grs,all,A,majority,4,952 runs,disk,cpu,252
+grs,all,A,majority,4,952 runs,disk,memory,0
+grs,all,A,majority,4,952 runs,disk,disk,0
+grs,all,A,logreg,4,952 runs,cpu,cpu,553
+grs,all,A,logreg,4,952 runs,cpu,memory,2
+grs,all,A,logreg,4,952 runs,cpu,disk,3
+grs,all,A,logreg,4,952 runs,memory,cpu,91
+grs,all,A,logreg,4,952 runs,memory,memory,50
+grs,all,A,logreg,4,952 runs,memory,disk,1
+grs,all,A,logreg,4,952 runs,disk,cpu,6
+grs,all,A,logreg,4,952 runs,disk,memory,1
+grs,all,A,logreg,4,952 runs,disk,disk,245
+grs,all,A,tree,4,952 runs,cpu,cpu,556
+grs,all,A,tree,4,952 runs,cpu,memory,2
+grs,all,A,tree,4,952 runs,cpu,disk,0
+grs,all,A,tree,4,952 runs,memory,cpu,4
+grs,all,A,tree,4,952 runs,memory,memory,137
+grs,all,A,tree,4,952 runs,memory,disk,1
+grs,all,A,tree,4,952 runs,disk,cpu,4
+grs,all,A,tree,4,952 runs,disk,memory,0
+grs,all,A,tree,4,952 runs,disk,disk,248
+grs,all,A,forest,4,952 runs,cpu,cpu,557
+grs,all,A,forest,4,952 runs,cpu,memory,0
+grs,all,A,forest,4,952 runs,cpu,disk,1
+grs,all,A,forest,4,952 runs,memory,cpu,30
+grs,all,A,forest,4,952 runs,memory,memory,112
+grs,all,A,forest,4,952 runs,memory,disk,0
+grs,all,A,forest,4,952 runs,disk,cpu,0
+grs,all,A,forest,4,952 runs,disk,memory,0
+grs,all,A,forest,4,952 runs,disk,disk,252
+grs,all,A,mlp,4,952 runs,cpu,cpu,555
+grs,all,A,mlp,4,952 runs,cpu,memory,3
+grs,all,A,mlp,4,952 runs,cpu,disk,0
+grs,all,A,mlp,4,952 runs,memory,cpu,55
+grs,all,A,mlp,4,952 runs,memory,memory,87
+grs,all,A,mlp,4,952 runs,memory,disk,0
+grs,all,A,mlp,4,952 runs,disk,cpu,0
+grs,all,A,mlp,4,952 runs,disk,memory,0
+grs,all,A,mlp,4,952 runs,disk,disk,252
+grs,all,B,majority,4,952 runs,cpu,cpu,558
+grs,all,B,majority,4,952 runs,cpu,memory,0
+grs,all,B,majority,4,952 runs,cpu,disk,0
+grs,all,B,majority,4,952 runs,memory,cpu,142
+grs,all,B,majority,4,952 runs,memory,memory,0
+grs,all,B,majority,4,952 runs,memory,disk,0
+grs,all,B,majority,4,952 runs,disk,cpu,252
+grs,all,B,majority,4,952 runs,disk,memory,0
+grs,all,B,majority,4,952 runs,disk,disk,0
+grs,all,B,logreg,4,952 runs,cpu,cpu,554
+grs,all,B,logreg,4,952 runs,cpu,memory,4
+grs,all,B,logreg,4,952 runs,cpu,disk,0
+grs,all,B,logreg,4,952 runs,memory,cpu,72
+grs,all,B,logreg,4,952 runs,memory,memory,70
+grs,all,B,logreg,4,952 runs,memory,disk,0
+grs,all,B,logreg,4,952 runs,disk,cpu,7
+grs,all,B,logreg,4,952 runs,disk,memory,1
+grs,all,B,logreg,4,952 runs,disk,disk,244
+grs,all,B,tree,4,952 runs,cpu,cpu,552
+grs,all,B,tree,4,952 runs,cpu,memory,4
+grs,all,B,tree,4,952 runs,cpu,disk,2
+grs,all,B,tree,4,952 runs,memory,cpu,37
+grs,all,B,tree,4,952 runs,memory,memory,103
+grs,all,B,tree,4,952 runs,memory,disk,2
+grs,all,B,tree,4,952 runs,disk,cpu,1
+grs,all,B,tree,4,952 runs,disk,memory,0
+grs,all,B,tree,4,952 runs,disk,disk,251
+grs,all,B,forest,4,952 runs,cpu,cpu,558
+grs,all,B,forest,4,952 runs,cpu,memory,0
+grs,all,B,forest,4,952 runs,cpu,disk,0
+grs,all,B,forest,4,952 runs,memory,cpu,3
+grs,all,B,forest,4,952 runs,memory,memory,139
+grs,all,B,forest,4,952 runs,memory,disk,0
+grs,all,B,forest,4,952 runs,disk,cpu,0
+grs,all,B,forest,4,952 runs,disk,memory,0
+grs,all,B,forest,4,952 runs,disk,disk,252
+grs,all,B,mlp,4,952 runs,cpu,cpu,558
+grs,all,B,mlp,4,952 runs,cpu,memory,0
+grs,all,B,mlp,4,952 runs,cpu,disk,0
+grs,all,B,mlp,4,952 runs,memory,cpu,8
+grs,all,B,mlp,4,952 runs,memory,memory,134
+grs,all,B,mlp,4,952 runs,memory,disk,0
+grs,all,B,mlp,4,952 runs,disk,cpu,0
+grs,all,B,mlp,4,952 runs,disk,memory,1
+grs,all,B,mlp,4,952 runs,disk,disk,251
+loso,ge10s,A,majority,0,Infra-A,cpu,cpu,600
+loso,ge10s,A,majority,0,Infra-A,cpu,memory,0
+loso,ge10s,A,majority,0,Infra-A,cpu,disk,0
+loso,ge10s,A,majority,0,Infra-A,memory,cpu,144
+loso,ge10s,A,majority,0,Infra-A,memory,memory,0
+loso,ge10s,A,majority,0,Infra-A,memory,disk,0
+loso,ge10s,A,majority,0,Infra-A,disk,cpu,300
+loso,ge10s,A,majority,0,Infra-A,disk,memory,0
+loso,ge10s,A,majority,0,Infra-A,disk,disk,0
+loso,ge10s,A,logreg,0,Infra-A,cpu,cpu,541
+loso,ge10s,A,logreg,0,Infra-A,cpu,memory,59
+loso,ge10s,A,logreg,0,Infra-A,cpu,disk,0
+loso,ge10s,A,logreg,0,Infra-A,memory,cpu,94
+loso,ge10s,A,logreg,0,Infra-A,memory,memory,50
+loso,ge10s,A,logreg,0,Infra-A,memory,disk,0
+loso,ge10s,A,logreg,0,Infra-A,disk,cpu,14
+loso,ge10s,A,logreg,0,Infra-A,disk,memory,0
+loso,ge10s,A,logreg,0,Infra-A,disk,disk,286
+loso,ge10s,A,tree,0,Infra-A,cpu,cpu,368
+loso,ge10s,A,tree,0,Infra-A,cpu,memory,3
+loso,ge10s,A,tree,0,Infra-A,cpu,disk,229
+loso,ge10s,A,tree,0,Infra-A,memory,cpu,51
+loso,ge10s,A,tree,0,Infra-A,memory,memory,77
+loso,ge10s,A,tree,0,Infra-A,memory,disk,16
+loso,ge10s,A,tree,0,Infra-A,disk,cpu,19
+loso,ge10s,A,tree,0,Infra-A,disk,memory,16
+loso,ge10s,A,tree,0,Infra-A,disk,disk,265
+loso,ge10s,A,forest,0,Infra-A,cpu,cpu,494
+loso,ge10s,A,forest,0,Infra-A,cpu,memory,1
+loso,ge10s,A,forest,0,Infra-A,cpu,disk,105
+loso,ge10s,A,forest,0,Infra-A,memory,cpu,92
+loso,ge10s,A,forest,0,Infra-A,memory,memory,52
+loso,ge10s,A,forest,0,Infra-A,memory,disk,0
+loso,ge10s,A,forest,0,Infra-A,disk,cpu,19
+loso,ge10s,A,forest,0,Infra-A,disk,memory,0
+loso,ge10s,A,forest,0,Infra-A,disk,disk,281
+loso,ge10s,A,mlp,0,Infra-A,cpu,cpu,507
+loso,ge10s,A,mlp,0,Infra-A,cpu,memory,93
+loso,ge10s,A,mlp,0,Infra-A,cpu,disk,0
+loso,ge10s,A,mlp,0,Infra-A,memory,cpu,142
+loso,ge10s,A,mlp,0,Infra-A,memory,memory,2
+loso,ge10s,A,mlp,0,Infra-A,memory,disk,0
+loso,ge10s,A,mlp,0,Infra-A,disk,cpu,72
+loso,ge10s,A,mlp,0,Infra-A,disk,memory,60
+loso,ge10s,A,mlp,0,Infra-A,disk,disk,168
+loso,ge10s,B,majority,0,Infra-A,cpu,cpu,600
+loso,ge10s,B,majority,0,Infra-A,cpu,memory,0
+loso,ge10s,B,majority,0,Infra-A,cpu,disk,0
+loso,ge10s,B,majority,0,Infra-A,memory,cpu,144
+loso,ge10s,B,majority,0,Infra-A,memory,memory,0
+loso,ge10s,B,majority,0,Infra-A,memory,disk,0
+loso,ge10s,B,majority,0,Infra-A,disk,cpu,300
+loso,ge10s,B,majority,0,Infra-A,disk,memory,0
+loso,ge10s,B,majority,0,Infra-A,disk,disk,0
+loso,ge10s,B,logreg,0,Infra-A,cpu,cpu,563
+loso,ge10s,B,logreg,0,Infra-A,cpu,memory,37
+loso,ge10s,B,logreg,0,Infra-A,cpu,disk,0
+loso,ge10s,B,logreg,0,Infra-A,memory,cpu,94
+loso,ge10s,B,logreg,0,Infra-A,memory,memory,50
+loso,ge10s,B,logreg,0,Infra-A,memory,disk,0
+loso,ge10s,B,logreg,0,Infra-A,disk,cpu,150
+loso,ge10s,B,logreg,0,Infra-A,disk,memory,0
+loso,ge10s,B,logreg,0,Infra-A,disk,disk,150
+loso,ge10s,B,tree,0,Infra-A,cpu,cpu,0
+loso,ge10s,B,tree,0,Infra-A,cpu,memory,0
+loso,ge10s,B,tree,0,Infra-A,cpu,disk,600
+loso,ge10s,B,tree,0,Infra-A,memory,cpu,0
+loso,ge10s,B,tree,0,Infra-A,memory,memory,0
+loso,ge10s,B,tree,0,Infra-A,memory,disk,144
+loso,ge10s,B,tree,0,Infra-A,disk,cpu,0
+loso,ge10s,B,tree,0,Infra-A,disk,memory,0
+loso,ge10s,B,tree,0,Infra-A,disk,disk,300
+loso,ge10s,B,forest,0,Infra-A,cpu,cpu,269
+loso,ge10s,B,forest,0,Infra-A,cpu,memory,4
+loso,ge10s,B,forest,0,Infra-A,cpu,disk,327
+loso,ge10s,B,forest,0,Infra-A,memory,cpu,62
+loso,ge10s,B,forest,0,Infra-A,memory,memory,10
+loso,ge10s,B,forest,0,Infra-A,memory,disk,72
+loso,ge10s,B,forest,0,Infra-A,disk,cpu,19
+loso,ge10s,B,forest,0,Infra-A,disk,memory,0
+loso,ge10s,B,forest,0,Infra-A,disk,disk,281
+loso,ge10s,B,mlp,0,Infra-A,cpu,cpu,570
+loso,ge10s,B,mlp,0,Infra-A,cpu,memory,30
+loso,ge10s,B,mlp,0,Infra-A,cpu,disk,0
+loso,ge10s,B,mlp,0,Infra-A,memory,cpu,94
+loso,ge10s,B,mlp,0,Infra-A,memory,memory,50
+loso,ge10s,B,mlp,0,Infra-A,memory,disk,0
+loso,ge10s,B,mlp,0,Infra-A,disk,cpu,120
+loso,ge10s,B,mlp,0,Infra-A,disk,memory,60
+loso,ge10s,B,mlp,0,Infra-A,disk,disk,120
+loso,ge10s,A,majority,1,Infra-B,cpu,cpu,600
+loso,ge10s,A,majority,1,Infra-B,cpu,memory,0
+loso,ge10s,A,majority,1,Infra-B,cpu,disk,0
+loso,ge10s,A,majority,1,Infra-B,memory,cpu,108
+loso,ge10s,A,majority,1,Infra-B,memory,memory,0
+loso,ge10s,A,majority,1,Infra-B,memory,disk,0
+loso,ge10s,A,majority,1,Infra-B,disk,cpu,300
+loso,ge10s,A,majority,1,Infra-B,disk,memory,0
+loso,ge10s,A,majority,1,Infra-B,disk,disk,0
+loso,ge10s,A,logreg,1,Infra-B,cpu,cpu,30
+loso,ge10s,A,logreg,1,Infra-B,cpu,memory,507
+loso,ge10s,A,logreg,1,Infra-B,cpu,disk,63
+loso,ge10s,A,logreg,1,Infra-B,memory,cpu,4
+loso,ge10s,A,logreg,1,Infra-B,memory,memory,92
+loso,ge10s,A,logreg,1,Infra-B,memory,disk,12
+loso,ge10s,A,logreg,1,Infra-B,disk,cpu,2
+loso,ge10s,A,logreg,1,Infra-B,disk,memory,28
+loso,ge10s,A,logreg,1,Infra-B,disk,disk,270
+loso,ge10s,A,tree,1,Infra-B,cpu,cpu,320
+loso,ge10s,A,tree,1,Infra-B,cpu,memory,98
+loso,ge10s,A,tree,1,Infra-B,cpu,disk,182
+loso,ge10s,A,tree,1,Infra-B,memory,cpu,59
+loso,ge10s,A,tree,1,Infra-B,memory,memory,47
+loso,ge10s,A,tree,1,Infra-B,memory,disk,2
+loso,ge10s,A,tree,1,Infra-B,disk,cpu,0
+loso,ge10s,A,tree,1,Infra-B,disk,memory,3
+loso,ge10s,A,tree,1,Infra-B,disk,disk,297
+loso,ge10s,A,forest,1,Infra-B,cpu,cpu,389
+loso,ge10s,A,forest,1,Infra-B,cpu,memory,96
+loso,ge10s,A,forest,1,Infra-B,cpu,disk,115
+loso,ge10s,A,forest,1,Infra-B,memory,cpu,59
+loso,ge10s,A,forest,1,Infra-B,memory,memory,47
+loso,ge10s,A,forest,1,Infra-B,memory,disk,2
+loso,ge10s,A,forest,1,Infra-B,disk,cpu,0
+loso,ge10s,A,forest,1,Infra-B,disk,memory,0
+loso,ge10s,A,forest,1,Infra-B,disk,disk,300
+loso,ge10s,A,mlp,1,Infra-B,cpu,cpu,69
+loso,ge10s,A,mlp,1,Infra-B,cpu,memory,493
+loso,ge10s,A,mlp,1,Infra-B,cpu,disk,38
+loso,ge10s,A,mlp,1,Infra-B,memory,cpu,19
+loso,ge10s,A,mlp,1,Infra-B,memory,memory,89
+loso,ge10s,A,mlp,1,Infra-B,memory,disk,0
+loso,ge10s,A,mlp,1,Infra-B,disk,cpu,0
+loso,ge10s,A,mlp,1,Infra-B,disk,memory,0
+loso,ge10s,A,mlp,1,Infra-B,disk,disk,300
+loso,ge10s,B,majority,1,Infra-B,cpu,cpu,600
+loso,ge10s,B,majority,1,Infra-B,cpu,memory,0
+loso,ge10s,B,majority,1,Infra-B,cpu,disk,0
+loso,ge10s,B,majority,1,Infra-B,memory,cpu,108
+loso,ge10s,B,majority,1,Infra-B,memory,memory,0
+loso,ge10s,B,majority,1,Infra-B,memory,disk,0
+loso,ge10s,B,majority,1,Infra-B,disk,cpu,300
+loso,ge10s,B,majority,1,Infra-B,disk,memory,0
+loso,ge10s,B,majority,1,Infra-B,disk,disk,0
+loso,ge10s,B,logreg,1,Infra-B,cpu,cpu,302
+loso,ge10s,B,logreg,1,Infra-B,cpu,memory,298
+loso,ge10s,B,logreg,1,Infra-B,cpu,disk,0
+loso,ge10s,B,logreg,1,Infra-B,memory,cpu,29
+loso,ge10s,B,logreg,1,Infra-B,memory,memory,79
+loso,ge10s,B,logreg,1,Infra-B,memory,disk,0
+loso,ge10s,B,logreg,1,Infra-B,disk,cpu,30
+loso,ge10s,B,logreg,1,Infra-B,disk,memory,8
+loso,ge10s,B,logreg,1,Infra-B,disk,disk,262
+loso,ge10s,B,tree,1,Infra-B,cpu,cpu,0
+loso,ge10s,B,tree,1,Infra-B,cpu,memory,600
+loso,ge10s,B,tree,1,Infra-B,cpu,disk,0
+loso,ge10s,B,tree,1,Infra-B,memory,cpu,0
+loso,ge10s,B,tree,1,Infra-B,memory,memory,108
+loso,ge10s,B,tree,1,Infra-B,memory,disk,0
+loso,ge10s,B,tree,1,Infra-B,disk,cpu,0
+loso,ge10s,B,tree,1,Infra-B,disk,memory,300
+loso,ge10s,B,tree,1,Infra-B,disk,disk,0
+loso,ge10s,B,forest,1,Infra-B,cpu,cpu,54
+loso,ge10s,B,forest,1,Infra-B,cpu,memory,30
+loso,ge10s,B,forest,1,Infra-B,cpu,disk,516
+loso,ge10s,B,forest,1,Infra-B,memory,cpu,10
+loso,ge10s,B,forest,1,Infra-B,memory,memory,34
+loso,ge10s,B,forest,1,Infra-B,memory,disk,64
+loso,ge10s,B,forest,1,Infra-B,disk,cpu,0
+loso,ge10s,B,forest,1,Infra-B,disk,memory,0
+loso,ge10s,B,forest,1,Infra-B,disk,disk,300
+loso,ge10s,B,mlp,1,Infra-B,cpu,cpu,204
+loso,ge10s,B,mlp,1,Infra-B,cpu,memory,396
+loso,ge10s,B,mlp,1,Infra-B,cpu,disk,0
+loso,ge10s,B,mlp,1,Infra-B,memory,cpu,76
+loso,ge10s,B,mlp,1,Infra-B,memory,memory,32
+loso,ge10s,B,mlp,1,Infra-B,memory,disk,0
+loso,ge10s,B,mlp,1,Infra-B,disk,cpu,0
+loso,ge10s,B,mlp,1,Infra-B,disk,memory,30
+loso,ge10s,B,mlp,1,Infra-B,disk,disk,270
+loso,ge10s,A,majority,2,Infra-C,cpu,cpu,600
+loso,ge10s,A,majority,2,Infra-C,cpu,memory,0
+loso,ge10s,A,majority,2,Infra-C,cpu,disk,0
+loso,ge10s,A,majority,2,Infra-C,memory,cpu,150
+loso,ge10s,A,majority,2,Infra-C,memory,memory,0
+loso,ge10s,A,majority,2,Infra-C,memory,disk,0
+loso,ge10s,A,majority,2,Infra-C,disk,cpu,300
+loso,ge10s,A,majority,2,Infra-C,disk,memory,0
+loso,ge10s,A,majority,2,Infra-C,disk,disk,0
+loso,ge10s,A,logreg,2,Infra-C,cpu,cpu,475
+loso,ge10s,A,logreg,2,Infra-C,cpu,memory,64
+loso,ge10s,A,logreg,2,Infra-C,cpu,disk,61
+loso,ge10s,A,logreg,2,Infra-C,memory,cpu,109
+loso,ge10s,A,logreg,2,Infra-C,memory,memory,38
+loso,ge10s,A,logreg,2,Infra-C,memory,disk,3
+loso,ge10s,A,logreg,2,Infra-C,disk,cpu,51
+loso,ge10s,A,logreg,2,Infra-C,disk,memory,35
+loso,ge10s,A,logreg,2,Infra-C,disk,disk,214
+loso,ge10s,A,tree,2,Infra-C,cpu,cpu,363
+loso,ge10s,A,tree,2,Infra-C,cpu,memory,237
+loso,ge10s,A,tree,2,Infra-C,cpu,disk,0
+loso,ge10s,A,tree,2,Infra-C,memory,cpu,91
+loso,ge10s,A,tree,2,Infra-C,memory,memory,59
+loso,ge10s,A,tree,2,Infra-C,memory,disk,0
+loso,ge10s,A,tree,2,Infra-C,disk,cpu,22
+loso,ge10s,A,tree,2,Infra-C,disk,memory,5
+loso,ge10s,A,tree,2,Infra-C,disk,disk,273
+loso,ge10s,A,forest,2,Infra-C,cpu,cpu,482
+loso,ge10s,A,forest,2,Infra-C,cpu,memory,118
+loso,ge10s,A,forest,2,Infra-C,cpu,disk,0
+loso,ge10s,A,forest,2,Infra-C,memory,cpu,80
+loso,ge10s,A,forest,2,Infra-C,memory,memory,70
+loso,ge10s,A,forest,2,Infra-C,memory,disk,0
+loso,ge10s,A,forest,2,Infra-C,disk,cpu,25
+loso,ge10s,A,forest,2,Infra-C,disk,memory,19
+loso,ge10s,A,forest,2,Infra-C,disk,disk,256
+loso,ge10s,A,mlp,2,Infra-C,cpu,cpu,354
+loso,ge10s,A,mlp,2,Infra-C,cpu,memory,146
+loso,ge10s,A,mlp,2,Infra-C,cpu,disk,100
+loso,ge10s,A,mlp,2,Infra-C,memory,cpu,69
+loso,ge10s,A,mlp,2,Infra-C,memory,memory,72
+loso,ge10s,A,mlp,2,Infra-C,memory,disk,9
+loso,ge10s,A,mlp,2,Infra-C,disk,cpu,58
+loso,ge10s,A,mlp,2,Infra-C,disk,memory,32
+loso,ge10s,A,mlp,2,Infra-C,disk,disk,210
+loso,ge10s,B,majority,2,Infra-C,cpu,cpu,600
+loso,ge10s,B,majority,2,Infra-C,cpu,memory,0
+loso,ge10s,B,majority,2,Infra-C,cpu,disk,0
+loso,ge10s,B,majority,2,Infra-C,memory,cpu,150
+loso,ge10s,B,majority,2,Infra-C,memory,memory,0
+loso,ge10s,B,majority,2,Infra-C,memory,disk,0
+loso,ge10s,B,majority,2,Infra-C,disk,cpu,300
+loso,ge10s,B,majority,2,Infra-C,disk,memory,0
+loso,ge10s,B,majority,2,Infra-C,disk,disk,0
+loso,ge10s,B,logreg,2,Infra-C,cpu,cpu,565
+loso,ge10s,B,logreg,2,Infra-C,cpu,memory,30
+loso,ge10s,B,logreg,2,Infra-C,cpu,disk,5
+loso,ge10s,B,logreg,2,Infra-C,memory,cpu,101
+loso,ge10s,B,logreg,2,Infra-C,memory,memory,49
+loso,ge10s,B,logreg,2,Infra-C,memory,disk,0
+loso,ge10s,B,logreg,2,Infra-C,disk,cpu,154
+loso,ge10s,B,logreg,2,Infra-C,disk,memory,32
+loso,ge10s,B,logreg,2,Infra-C,disk,disk,114
+loso,ge10s,B,tree,2,Infra-C,cpu,cpu,454
+loso,ge10s,B,tree,2,Infra-C,cpu,memory,13
+loso,ge10s,B,tree,2,Infra-C,cpu,disk,133
+loso,ge10s,B,tree,2,Infra-C,memory,cpu,128
+loso,ge10s,B,tree,2,Infra-C,memory,memory,0
+loso,ge10s,B,tree,2,Infra-C,memory,disk,22
+loso,ge10s,B,tree,2,Infra-C,disk,cpu,0
+loso,ge10s,B,tree,2,Infra-C,disk,memory,60
+loso,ge10s,B,tree,2,Infra-C,disk,disk,240
+loso,ge10s,B,forest,2,Infra-C,cpu,cpu,485
+loso,ge10s,B,forest,2,Infra-C,cpu,memory,24
+loso,ge10s,B,forest,2,Infra-C,cpu,disk,91
+loso,ge10s,B,forest,2,Infra-C,memory,cpu,150
+loso,ge10s,B,forest,2,Infra-C,memory,memory,0
+loso,ge10s,B,forest,2,Infra-C,memory,disk,0
+loso,ge10s,B,forest,2,Infra-C,disk,cpu,26
+loso,ge10s,B,forest,2,Infra-C,disk,memory,1
+loso,ge10s,B,forest,2,Infra-C,disk,disk,273
+loso,ge10s,B,mlp,2,Infra-C,cpu,cpu,353
+loso,ge10s,B,mlp,2,Infra-C,cpu,memory,244
+loso,ge10s,B,mlp,2,Infra-C,cpu,disk,3
+loso,ge10s,B,mlp,2,Infra-C,memory,cpu,71
+loso,ge10s,B,mlp,2,Infra-C,memory,memory,79
+loso,ge10s,B,mlp,2,Infra-C,memory,disk,0
+loso,ge10s,B,mlp,2,Infra-C,disk,cpu,52
+loso,ge10s,B,mlp,2,Infra-C,disk,memory,206
+loso,ge10s,B,mlp,2,Infra-C,disk,disk,42
+loso,ge10s,A,majority,3,Infra-D,cpu,cpu,510
+loso,ge10s,A,majority,3,Infra-D,cpu,memory,0
+loso,ge10s,A,majority,3,Infra-D,cpu,disk,0
+loso,ge10s,A,majority,3,Infra-D,memory,cpu,90
+loso,ge10s,A,majority,3,Infra-D,memory,memory,0
+loso,ge10s,A,majority,3,Infra-D,memory,disk,0
+loso,ge10s,A,majority,3,Infra-D,disk,cpu,60
+loso,ge10s,A,majority,3,Infra-D,disk,memory,0
+loso,ge10s,A,majority,3,Infra-D,disk,disk,0
+loso,ge10s,A,logreg,3,Infra-D,cpu,cpu,240
+loso,ge10s,A,logreg,3,Infra-D,cpu,memory,0
+loso,ge10s,A,logreg,3,Infra-D,cpu,disk,270
+loso,ge10s,A,logreg,3,Infra-D,memory,cpu,14
+loso,ge10s,A,logreg,3,Infra-D,memory,memory,12
+loso,ge10s,A,logreg,3,Infra-D,memory,disk,64
+loso,ge10s,A,logreg,3,Infra-D,disk,cpu,48
+loso,ge10s,A,logreg,3,Infra-D,disk,memory,0
+loso,ge10s,A,logreg,3,Infra-D,disk,disk,12
+loso,ge10s,A,tree,3,Infra-D,cpu,cpu,435
+loso,ge10s,A,tree,3,Infra-D,cpu,memory,0
+loso,ge10s,A,tree,3,Infra-D,cpu,disk,75
+loso,ge10s,A,tree,3,Infra-D,memory,cpu,47
+loso,ge10s,A,tree,3,Infra-D,memory,memory,17
+loso,ge10s,A,tree,3,Infra-D,memory,disk,26
+loso,ge10s,A,tree,3,Infra-D,disk,cpu,0
+loso,ge10s,A,tree,3,Infra-D,disk,memory,60
+loso,ge10s,A,tree,3,Infra-D,disk,disk,0
+loso,ge10s,A,forest,3,Infra-D,cpu,cpu,418
+loso,ge10s,A,forest,3,Infra-D,cpu,memory,1
+loso,ge10s,A,forest,3,Infra-D,cpu,disk,91
+loso,ge10s,A,forest,3,Infra-D,memory,cpu,74
+loso,ge10s,A,forest,3,Infra-D,memory,memory,16
+loso,ge10s,A,forest,3,Infra-D,memory,disk,0
+loso,ge10s,A,forest,3,Infra-D,disk,cpu,0
+loso,ge10s,A,forest,3,Infra-D,disk,memory,0
+loso,ge10s,A,forest,3,Infra-D,disk,disk,60
+loso,ge10s,A,mlp,3,Infra-D,cpu,cpu,0
+loso,ge10s,A,mlp,3,Infra-D,cpu,memory,240
+loso,ge10s,A,mlp,3,Infra-D,cpu,disk,270
+loso,ge10s,A,mlp,3,Infra-D,memory,cpu,0
+loso,ge10s,A,mlp,3,Infra-D,memory,memory,90
+loso,ge10s,A,mlp,3,Infra-D,memory,disk,0
+loso,ge10s,A,mlp,3,Infra-D,disk,cpu,0
+loso,ge10s,A,mlp,3,Infra-D,disk,memory,60
+loso,ge10s,A,mlp,3,Infra-D,disk,disk,0
+loso,ge10s,B,majority,3,Infra-D,cpu,cpu,510
+loso,ge10s,B,majority,3,Infra-D,cpu,memory,0
+loso,ge10s,B,majority,3,Infra-D,cpu,disk,0
+loso,ge10s,B,majority,3,Infra-D,memory,cpu,90
+loso,ge10s,B,majority,3,Infra-D,memory,memory,0
+loso,ge10s,B,majority,3,Infra-D,memory,disk,0
+loso,ge10s,B,majority,3,Infra-D,disk,cpu,60
+loso,ge10s,B,majority,3,Infra-D,disk,memory,0
+loso,ge10s,B,majority,3,Infra-D,disk,disk,0
+loso,ge10s,B,logreg,3,Infra-D,cpu,cpu,180
+loso,ge10s,B,logreg,3,Infra-D,cpu,memory,240
+loso,ge10s,B,logreg,3,Infra-D,cpu,disk,90
+loso,ge10s,B,logreg,3,Infra-D,memory,cpu,0
+loso,ge10s,B,logreg,3,Infra-D,memory,memory,90
+loso,ge10s,B,logreg,3,Infra-D,memory,disk,0
+loso,ge10s,B,logreg,3,Infra-D,disk,cpu,0
+loso,ge10s,B,logreg,3,Infra-D,disk,memory,60
+loso,ge10s,B,logreg,3,Infra-D,disk,disk,0
+loso,ge10s,B,tree,3,Infra-D,cpu,cpu,0
+loso,ge10s,B,tree,3,Infra-D,cpu,memory,1
+loso,ge10s,B,tree,3,Infra-D,cpu,disk,509
+loso,ge10s,B,tree,3,Infra-D,memory,cpu,0
+loso,ge10s,B,tree,3,Infra-D,memory,memory,30
+loso,ge10s,B,tree,3,Infra-D,memory,disk,60
+loso,ge10s,B,tree,3,Infra-D,disk,cpu,60
+loso,ge10s,B,tree,3,Infra-D,disk,memory,0
+loso,ge10s,B,tree,3,Infra-D,disk,disk,0
+loso,ge10s,B,forest,3,Infra-D,cpu,cpu,0
+loso,ge10s,B,forest,3,Infra-D,cpu,memory,0
+loso,ge10s,B,forest,3,Infra-D,cpu,disk,510
+loso,ge10s,B,forest,3,Infra-D,memory,cpu,0
+loso,ge10s,B,forest,3,Infra-D,memory,memory,20
+loso,ge10s,B,forest,3,Infra-D,memory,disk,70
+loso,ge10s,B,forest,3,Infra-D,disk,cpu,0
+loso,ge10s,B,forest,3,Infra-D,disk,memory,0
+loso,ge10s,B,forest,3,Infra-D,disk,disk,60
+loso,ge10s,B,mlp,3,Infra-D,cpu,cpu,0
+loso,ge10s,B,mlp,3,Infra-D,cpu,memory,330
+loso,ge10s,B,mlp,3,Infra-D,cpu,disk,180
+loso,ge10s,B,mlp,3,Infra-D,memory,cpu,0
+loso,ge10s,B,mlp,3,Infra-D,memory,memory,90
+loso,ge10s,B,mlp,3,Infra-D,memory,disk,0
+loso,ge10s,B,mlp,3,Infra-D,disk,cpu,0
+loso,ge10s,B,mlp,3,Infra-D,disk,memory,60
+loso,ge10s,B,mlp,3,Infra-D,disk,disk,0
+loso,ge10s,A,majority,4,Infra-E,cpu,cpu,480
+loso,ge10s,A,majority,4,Infra-E,cpu,memory,0
+loso,ge10s,A,majority,4,Infra-E,cpu,disk,0
+loso,ge10s,A,majority,4,Infra-E,memory,cpu,150
+loso,ge10s,A,majority,4,Infra-E,memory,memory,0
+loso,ge10s,A,majority,4,Infra-E,memory,disk,0
+loso,ge10s,A,majority,4,Infra-E,disk,cpu,300
+loso,ge10s,A,majority,4,Infra-E,disk,memory,0
+loso,ge10s,A,majority,4,Infra-E,disk,disk,0
+loso,ge10s,A,logreg,4,Infra-E,cpu,cpu,154
+loso,ge10s,A,logreg,4,Infra-E,cpu,memory,325
+loso,ge10s,A,logreg,4,Infra-E,cpu,disk,1
+loso,ge10s,A,logreg,4,Infra-E,memory,cpu,1
+loso,ge10s,A,logreg,4,Infra-E,memory,memory,59
+loso,ge10s,A,logreg,4,Infra-E,memory,disk,90
+loso,ge10s,A,logreg,4,Infra-E,disk,cpu,0
+loso,ge10s,A,logreg,4,Infra-E,disk,memory,0
+loso,ge10s,A,logreg,4,Infra-E,disk,disk,300
+loso,ge10s,A,tree,4,Infra-E,cpu,cpu,42
+loso,ge10s,A,tree,4,Infra-E,cpu,memory,299
+loso,ge10s,A,tree,4,Infra-E,cpu,disk,139
+loso,ge10s,A,tree,4,Infra-E,memory,cpu,48
+loso,ge10s,A,tree,4,Infra-E,memory,memory,95
+loso,ge10s,A,tree,4,Infra-E,memory,disk,7
+loso,ge10s,A,tree,4,Infra-E,disk,cpu,62
+loso,ge10s,A,tree,4,Infra-E,disk,memory,119
+loso,ge10s,A,tree,4,Infra-E,disk,disk,119
+loso,ge10s,A,forest,4,Infra-E,cpu,cpu,136
+loso,ge10s,A,forest,4,Infra-E,cpu,memory,343
+loso,ge10s,A,forest,4,Infra-E,cpu,disk,1
+loso,ge10s,A,forest,4,Infra-E,memory,cpu,0
+loso,ge10s,A,forest,4,Infra-E,memory,memory,116
+loso,ge10s,A,forest,4,Infra-E,memory,disk,34
+loso,ge10s,A,forest,4,Infra-E,disk,cpu,0
+loso,ge10s,A,forest,4,Infra-E,disk,memory,0
+loso,ge10s,A,forest,4,Infra-E,disk,disk,300
+loso,ge10s,A,mlp,4,Infra-E,cpu,cpu,329
+loso,ge10s,A,mlp,4,Infra-E,cpu,memory,151
+loso,ge10s,A,mlp,4,Infra-E,cpu,disk,0
+loso,ge10s,A,mlp,4,Infra-E,memory,cpu,120
+loso,ge10s,A,mlp,4,Infra-E,memory,memory,30
+loso,ge10s,A,mlp,4,Infra-E,memory,disk,0
+loso,ge10s,A,mlp,4,Infra-E,disk,cpu,300
+loso,ge10s,A,mlp,4,Infra-E,disk,memory,0
+loso,ge10s,A,mlp,4,Infra-E,disk,disk,0
+loso,ge10s,B,majority,4,Infra-E,cpu,cpu,480
+loso,ge10s,B,majority,4,Infra-E,cpu,memory,0
+loso,ge10s,B,majority,4,Infra-E,cpu,disk,0
+loso,ge10s,B,majority,4,Infra-E,memory,cpu,150
+loso,ge10s,B,majority,4,Infra-E,memory,memory,0
+loso,ge10s,B,majority,4,Infra-E,memory,disk,0
+loso,ge10s,B,majority,4,Infra-E,disk,cpu,300
+loso,ge10s,B,majority,4,Infra-E,disk,memory,0
+loso,ge10s,B,majority,4,Infra-E,disk,disk,0
+loso,ge10s,B,logreg,4,Infra-E,cpu,cpu,8
+loso,ge10s,B,logreg,4,Infra-E,cpu,memory,216
+loso,ge10s,B,logreg,4,Infra-E,cpu,disk,256
+loso,ge10s,B,logreg,4,Infra-E,memory,cpu,1
+loso,ge10s,B,logreg,4,Infra-E,memory,memory,98
+loso,ge10s,B,logreg,4,Infra-E,memory,disk,51
+loso,ge10s,B,logreg,4,Infra-E,disk,cpu,3
+loso,ge10s,B,logreg,4,Infra-E,disk,memory,3
+loso,ge10s,B,logreg,4,Infra-E,disk,disk,294
+loso,ge10s,B,tree,4,Infra-E,cpu,cpu,160
+loso,ge10s,B,tree,4,Infra-E,cpu,memory,320
+loso,ge10s,B,tree,4,Infra-E,cpu,disk,0
+loso,ge10s,B,tree,4,Infra-E,memory,cpu,111
+loso,ge10s,B,tree,4,Infra-E,memory,memory,39
+loso,ge10s,B,tree,4,Infra-E,memory,disk,0
+loso,ge10s,B,tree,4,Infra-E,disk,cpu,144
+loso,ge10s,B,tree,4,Infra-E,disk,memory,36
+loso,ge10s,B,tree,4,Infra-E,disk,disk,120
+loso,ge10s,B,forest,4,Infra-E,cpu,cpu,3
+loso,ge10s,B,forest,4,Infra-E,cpu,memory,6
+loso,ge10s,B,forest,4,Infra-E,cpu,disk,471
+loso,ge10s,B,forest,4,Infra-E,memory,cpu,0
+loso,ge10s,B,forest,4,Infra-E,memory,memory,4
+loso,ge10s,B,forest,4,Infra-E,memory,disk,146
+loso,ge10s,B,forest,4,Infra-E,disk,cpu,0
+loso,ge10s,B,forest,4,Infra-E,disk,memory,0
+loso,ge10s,B,forest,4,Infra-E,disk,disk,300
+loso,ge10s,B,mlp,4,Infra-E,cpu,cpu,368
+loso,ge10s,B,mlp,4,Infra-E,cpu,memory,112
+loso,ge10s,B,mlp,4,Infra-E,cpu,disk,0
+loso,ge10s,B,mlp,4,Infra-E,memory,cpu,43
+loso,ge10s,B,mlp,4,Infra-E,memory,memory,105
+loso,ge10s,B,mlp,4,Infra-E,memory,disk,2
+loso,ge10s,B,mlp,4,Infra-E,disk,cpu,6
+loso,ge10s,B,mlp,4,Infra-E,disk,memory,147
+loso,ge10s,B,mlp,4,Infra-E,disk,disk,147
+lco,ge10s,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,600
+lco,ge10s,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,0
+lco,ge10s,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,120
+lco,ge10s,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,ge10s,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,ge10s,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,240
+lco,ge10s,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,ge10s,A,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,0
+lco,ge10s,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,594
+lco,ge10s,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,6
+lco,ge10s,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,118
+lco,ge10s,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,1
+lco,ge10s,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,1
+lco,ge10s,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,40
+lco,ge10s,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,2
+lco,ge10s,A,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,198
+lco,ge10s,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,549
+lco,ge10s,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,51
+lco,ge10s,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,119
+lco,ge10s,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,ge10s,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,1
+lco,ge10s,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,0
+lco,ge10s,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,ge10s,A,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,240
+lco,ge10s,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,590
+lco,ge10s,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,10
+lco,ge10s,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,120
+lco,ge10s,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,ge10s,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,ge10s,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,0
+lco,ge10s,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,ge10s,A,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,240
+lco,ge10s,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,577
+lco,ge10s,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,23
+lco,ge10s,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,97
+lco,ge10s,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,20
+lco,ge10s,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,3
+lco,ge10s,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,60
+lco,ge10s,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,ge10s,A,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,180
+lco,ge10s,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,600
+lco,ge10s,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,0
+lco,ge10s,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,120
+lco,ge10s,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,ge10s,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,ge10s,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,240
+lco,ge10s,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,ge10s,B,majority,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,0
+lco,ge10s,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,599
+lco,ge10s,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,1
+lco,ge10s,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,101
+lco,ge10s,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,ge10s,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,19
+lco,ge10s,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,0
+lco,ge10s,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,1
+lco,ge10s,B,logreg,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,239
+lco,ge10s,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,548
+lco,ge10s,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,52
+lco,ge10s,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,90
+lco,ge10s,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,30
+lco,ge10s,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,0
+lco,ge10s,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,0
+lco,ge10s,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,ge10s,B,tree,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,240
+lco,ge10s,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,600
+lco,ge10s,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,0
+lco,ge10s,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,97
+lco,ge10s,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,0
+lco,ge10s,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,23
+lco,ge10s,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,0
+lco,ge10s,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,1
+lco,ge10s,B,forest,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,239
+lco,ge10s,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,cpu,579
+lco,ge10s,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,memory,21
+lco,ge10s,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",cpu,disk,0
+lco,ge10s,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,cpu,81
+lco,ge10s,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,memory,2
+lco,ge10s,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",memory,disk,37
+lco,ge10s,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,cpu,3
+lco,ge10s,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,memory,0
+lco,ge10s,B,mlp,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",disk,disk,237
+lco,ge10s,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,570
+lco,ge10s,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,0
+lco,ge10s,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,ge10s,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,84
+lco,ge10s,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,0
+lco,ge10s,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,0
+lco,ge10s,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,240
+lco,ge10s,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,ge10s,A,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,0
+lco,ge10s,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,560
+lco,ge10s,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,6
+lco,ge10s,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,4
+lco,ge10s,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,25
+lco,ge10s,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,46
+lco,ge10s,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,13
+lco,ge10s,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,ge10s,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,ge10s,A,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,240
+lco,ge10s,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,513
+lco,ge10s,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,56
+lco,ge10s,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,1
+lco,ge10s,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,28
+lco,ge10s,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,54
+lco,ge10s,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,2
+lco,ge10s,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,2
+lco,ge10s,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,1
+lco,ge10s,A,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,237
+lco,ge10s,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,563
+lco,ge10s,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,7
+lco,ge10s,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,ge10s,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,41
+lco,ge10s,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,43
+lco,ge10s,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,0
+lco,ge10s,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,ge10s,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,1
+lco,ge10s,A,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,239
+lco,ge10s,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,525
+lco,ge10s,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,45
+lco,ge10s,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,ge10s,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,16
+lco,ge10s,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,67
+lco,ge10s,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,1
+lco,ge10s,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,ge10s,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,1
+lco,ge10s,A,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,239
+lco,ge10s,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,570
+lco,ge10s,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,0
+lco,ge10s,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,ge10s,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,84
+lco,ge10s,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,0
+lco,ge10s,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,0
+lco,ge10s,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,240
+lco,ge10s,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,ge10s,B,majority,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,0
+lco,ge10s,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,535
+lco,ge10s,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,34
+lco,ge10s,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,1
+lco,ge10s,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,26
+lco,ge10s,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,56
+lco,ge10s,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,2
+lco,ge10s,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,ge10s,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,ge10s,B,logreg,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,240
+lco,ge10s,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,570
+lco,ge10s,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,0
+lco,ge10s,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,ge10s,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,54
+lco,ge10s,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,29
+lco,ge10s,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,1
+lco,ge10s,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,ge10s,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,30
+lco,ge10s,B,tree,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,210
+lco,ge10s,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,533
+lco,ge10s,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,37
+lco,ge10s,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,ge10s,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,11
+lco,ge10s,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,73
+lco,ge10s,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,0
+lco,ge10s,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,0
+lco,ge10s,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,9
+lco,ge10s,B,forest,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,231
+lco,ge10s,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,cpu,487
+lco,ge10s,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,memory,83
+lco,ge10s,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",cpu,disk,0
+lco,ge10s,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,cpu,19
+lco,ge10s,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,memory,58
+lco,ge10s,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",memory,disk,7
+lco,ge10s,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,cpu,30
+lco,ge10s,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,memory,0
+lco,ge10s,B,mlp,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",disk,disk,210
+lco,ge10s,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,510
+lco,ge10s,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,0
+lco,ge10s,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,0
+lco,ge10s,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,150
+lco,ge10s,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,0
+lco,ge10s,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,270
+lco,ge10s,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,ge10s,A,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,0
+lco,ge10s,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,361
+lco,ge10s,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,126
+lco,ge10s,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,23
+lco,ge10s,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,150
+lco,ge10s,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,0
+lco,ge10s,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,ge10s,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,1
+lco,ge10s,A,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,269
+lco,ge10s,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,355
+lco,ge10s,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,152
+lco,ge10s,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,3
+lco,ge10s,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,148
+lco,ge10s,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,2
+lco,ge10s,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,ge10s,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,2
+lco,ge10s,A,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,268
+lco,ge10s,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,344
+lco,ge10s,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,157
+lco,ge10s,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,9
+lco,ge10s,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,100
+lco,ge10s,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,50
+lco,ge10s,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,ge10s,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,ge10s,A,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,270
+lco,ge10s,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,338
+lco,ge10s,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,147
+lco,ge10s,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,25
+lco,ge10s,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,117
+lco,ge10s,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,33
+lco,ge10s,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,ge10s,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,13
+lco,ge10s,A,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,257
+lco,ge10s,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,510
+lco,ge10s,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,0
+lco,ge10s,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,0
+lco,ge10s,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,150
+lco,ge10s,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,0
+lco,ge10s,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,270
+lco,ge10s,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,ge10s,B,majority,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,0
+lco,ge10s,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,325
+lco,ge10s,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,153
+lco,ge10s,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,32
+lco,ge10s,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,141
+lco,ge10s,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,9
+lco,ge10s,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,20
+lco,ge10s,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,ge10s,B,logreg,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,250
+lco,ge10s,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,361
+lco,ge10s,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,149
+lco,ge10s,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,0
+lco,ge10s,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,120
+lco,ge10s,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,30
+lco,ge10s,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,29
+lco,ge10s,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,31
+lco,ge10s,B,tree,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,210
+lco,ge10s,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,384
+lco,ge10s,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,126
+lco,ge10s,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,0
+lco,ge10s,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,119
+lco,ge10s,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,31
+lco,ge10s,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,0
+lco,ge10s,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,0
+lco,ge10s,B,forest,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,270
+lco,ge10s,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,cpu,428
+lco,ge10s,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,memory,81
+lco,ge10s,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",cpu,disk,1
+lco,ge10s,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,cpu,80
+lco,ge10s,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,memory,70
+lco,ge10s,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",memory,disk,0
+lco,ge10s,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,cpu,29
+lco,ge10s,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,memory,1
+lco,ge10s,B,mlp,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",disk,disk,240
+lco,ge10s,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,540
+lco,ge10s,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,0
+lco,ge10s,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,0
+lco,ge10s,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,150
+lco,ge10s,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,0
+lco,ge10s,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,ge10s,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,270
+lco,ge10s,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,ge10s,A,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,0
+lco,ge10s,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,528
+lco,ge10s,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,1
+lco,ge10s,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,11
+lco,ge10s,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,150
+lco,ge10s,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,0
+lco,ge10s,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,ge10s,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,ge10s,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,2
+lco,ge10s,A,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,268
+lco,ge10s,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,501
+lco,ge10s,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,26
+lco,ge10s,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,13
+lco,ge10s,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,148
+lco,ge10s,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,1
+lco,ge10s,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,1
+lco,ge10s,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,30
+lco,ge10s,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,1
+lco,ge10s,A,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,239
+lco,ge10s,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,507
+lco,ge10s,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,18
+lco,ge10s,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,15
+lco,ge10s,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,80
+lco,ge10s,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,69
+lco,ge10s,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,1
+lco,ge10s,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,ge10s,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,ge10s,A,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,270
+lco,ge10s,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,477
+lco,ge10s,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,62
+lco,ge10s,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,1
+lco,ge10s,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,113
+lco,ge10s,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,37
+lco,ge10s,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,ge10s,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,ge10s,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,1
+lco,ge10s,A,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,269
+lco,ge10s,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,540
+lco,ge10s,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,0
+lco,ge10s,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,0
+lco,ge10s,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,150
+lco,ge10s,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,0
+lco,ge10s,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,ge10s,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,270
+lco,ge10s,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,ge10s,B,majority,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,0
+lco,ge10s,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,511
+lco,ge10s,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,29
+lco,ge10s,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,0
+lco,ge10s,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,127
+lco,ge10s,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,23
+lco,ge10s,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,ge10s,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,30
+lco,ge10s,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,1
+lco,ge10s,B,logreg,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,239
+lco,ge10s,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,515
+lco,ge10s,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,0
+lco,ge10s,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,25
+lco,ge10s,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,120
+lco,ge10s,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,30
+lco,ge10s,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,ge10s,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,16
+lco,ge10s,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,1
+lco,ge10s,B,tree,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,253
+lco,ge10s,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,518
+lco,ge10s,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,22
+lco,ge10s,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,0
+lco,ge10s,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,64
+lco,ge10s,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,86
+lco,ge10s,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,ge10s,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,0
+lco,ge10s,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,ge10s,B,forest,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,270
+lco,ge10s,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,cpu,476
+lco,ge10s,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,memory,64
+lco,ge10s,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",cpu,disk,0
+lco,ge10s,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,cpu,60
+lco,ge10s,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,memory,90
+lco,ge10s,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",memory,disk,0
+lco,ge10s,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,cpu,35
+lco,ge10s,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,memory,0
+lco,ge10s,B,mlp,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",disk,disk,235
+lco,ge10s,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,570
+lco,ge10s,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,0
+lco,ge10s,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,ge10s,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,138
+lco,ge10s,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,0
+lco,ge10s,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,0
+lco,ge10s,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,240
+lco,ge10s,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,0
+lco,ge10s,A,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,0
+lco,ge10s,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,556
+lco,ge10s,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,11
+lco,ge10s,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,3
+lco,ge10s,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,44
+lco,ge10s,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,89
+lco,ge10s,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,5
+lco,ge10s,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,49
+lco,ge10s,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,1
+lco,ge10s,A,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,190
+lco,ge10s,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,513
+lco,ge10s,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,56
+lco,ge10s,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,1
+lco,ge10s,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,25
+lco,ge10s,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,83
+lco,ge10s,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,30
+lco,ge10s,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,88
+lco,ge10s,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,2
+lco,ge10s,A,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,150
+lco,ge10s,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,547
+lco,ge10s,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,22
+lco,ge10s,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,1
+lco,ge10s,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,68
+lco,ge10s,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,41
+lco,ge10s,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,29
+lco,ge10s,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,89
+lco,ge10s,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,0
+lco,ge10s,A,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,151
+lco,ge10s,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,479
+lco,ge10s,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,91
+lco,ge10s,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,ge10s,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,39
+lco,ge10s,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,61
+lco,ge10s,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,38
+lco,ge10s,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,58
+lco,ge10s,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,2
+lco,ge10s,A,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,180
+lco,ge10s,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,570
+lco,ge10s,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,0
+lco,ge10s,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,ge10s,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,138
+lco,ge10s,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,0
+lco,ge10s,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,0
+lco,ge10s,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,240
+lco,ge10s,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,0
+lco,ge10s,B,majority,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,0
+lco,ge10s,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,569
+lco,ge10s,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,1
+lco,ge10s,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,ge10s,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,43
+lco,ge10s,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,70
+lco,ge10s,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,25
+lco,ge10s,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,85
+lco,ge10s,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,5
+lco,ge10s,B,logreg,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,150
+lco,ge10s,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,540
+lco,ge10s,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,29
+lco,ge10s,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,1
+lco,ge10s,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,108
+lco,ge10s,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,16
+lco,ge10s,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,14
+lco,ge10s,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,26
+lco,ge10s,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,63
+lco,ge10s,B,tree,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,151
+lco,ge10s,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,537
+lco,ge10s,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,32
+lco,ge10s,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,1
+lco,ge10s,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,49
+lco,ge10s,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,70
+lco,ge10s,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,19
+lco,ge10s,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,61
+lco,ge10s,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,28
+lco,ge10s,B,forest,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,151
+lco,ge10s,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,cpu,503
+lco,ge10s,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,memory,67
+lco,ge10s,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",cpu,disk,0
+lco,ge10s,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,cpu,52
+lco,ge10s,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,memory,62
+lco,ge10s,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",memory,disk,24
+lco,ge10s,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,cpu,24
+lco,ge10s,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,memory,22
+lco,ge10s,B,mlp,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",disk,disk,194

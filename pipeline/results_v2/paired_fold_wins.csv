@@ -1,0 +1,53 @@
+comparison,model,metric,folds_improved_of_5
+C>A loso v2,logreg,macro_f1,3
+A v2>v1 loso,logreg,macro_f1,3
+bal>unw loso A,logreg,macro_f1,2
+bal>unw loso C,logreg,macro_f1,2
+bal>unw lco A,logreg,macro_f1,1
+bal>unw lco B,logreg,macro_f1,1
+bal>unw loso A rec_memory,logreg,rec_memory,4
+bal>=unw loso A rec_memory (ties),logreg,rec_memory,1
+C>A loso v2,logreg,balanced_acc,3
+A v2>v1 loso,logreg,balanced_acc,3
+bal>unw loso A,logreg,balanced_acc,2
+bal>unw loso C,logreg,balanced_acc,2
+bal>unw lco A,logreg,balanced_acc,1
+bal>unw lco B,logreg,balanced_acc,1
+bal>unw loso A rec_memory,logreg,rec_memory,4
+bal>=unw loso A rec_memory (ties),logreg,rec_memory,1
+C>A loso v2,tree,macro_f1,2
+A v2>v1 loso,tree,macro_f1,2
+bal>unw loso A,tree,macro_f1,3
+bal>unw loso C,tree,macro_f1,1
+bal>unw lco A,tree,macro_f1,1
+bal>unw lco B,tree,macro_f1,3
+bal>unw loso A rec_memory,tree,rec_memory,1
+bal>=unw loso A rec_memory (ties),tree,rec_memory,4
+C>A loso v2,tree,balanced_acc,2
+A v2>v1 loso,tree,balanced_acc,2
+bal>unw loso A,tree,balanced_acc,3
+bal>unw loso C,tree,balanced_acc,1
+bal>unw lco A,tree,balanced_acc,1
+bal>unw lco B,tree,balanced_acc,3
+bal>unw loso A rec_memory,tree,rec_memory,1
+bal>=unw loso A rec_memory (ties),tree,rec_memory,4
+C>A loso v2,forest,macro_f1,4
+A v2>v1 loso,forest,macro_f1,0
+bal>unw loso A,forest,macro_f1,5
+bal>unw loso C,forest,macro_f1,2
+bal>unw lco A,forest,macro_f1,3
+bal>unw lco B,forest,macro_f1,2
+bal>unw loso A rec_memory,forest,rec_memory,4
+bal>=unw loso A rec_memory (ties),forest,rec_memory,0
+C>A loso v2,forest,balanced_acc,4
+A v2>v1 loso,forest,balanced_acc,0
+bal>unw loso A,forest,balanced_acc,4
+bal>unw loso C,forest,balanced_acc,2
+bal>unw lco A,forest,balanced_acc,3
+bal>unw lco B,forest,balanced_acc,2
+bal>unw loso A rec_memory,forest,rec_memory,4
+bal>=unw loso A rec_memory (ties),forest,rec_memory,0
+C>A loso v2,mlp,macro_f1,5
+A v2>v1 loso,mlp,macro_f1,1
+C>A loso v2,mlp,balanced_acc,4
+A v2>v1 loso,mlp,balanced_acc,2

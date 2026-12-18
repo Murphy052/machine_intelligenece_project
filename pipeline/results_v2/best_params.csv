@@ -1,0 +1,206 @@
+split,norm,model,class_weight,fold,held_out,best_params
+loso,A,majority,none,0,Infra-A,{'norm__mode': 'none'}
+loso,A,logreg,none,0,Infra-A,{'clf__C': 0.01}
+loso,A,logreg,balanced,0,Infra-A,{'clf__C': 0.01} +balanced
+loso,A,tree,none,0,Infra-A,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 5}"
+loso,A,tree,balanced,0,Infra-A,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 5} +balanced"
+loso,A,forest,none,0,Infra-A,"{'clf__max_depth': None, 'clf__max_features': 'sqrt'}"
+loso,A,forest,balanced,0,Infra-A,"{'clf__max_depth': None, 'clf__max_features': 'sqrt'} +balanced"
+loso,A,mlp,none,0,Infra-A,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}"
+loso,B,majority,none,0,Infra-A,{'norm__mode': 'per_server'}
+loso,B,logreg,none,0,Infra-A,{'clf__C': 10.0}
+loso,B,logreg,balanced,0,Infra-A,{'clf__C': 10.0} +balanced
+loso,B,tree,none,0,Infra-A,"{'clf__max_depth': None, 'clf__min_samples_leaf': 1}"
+loso,B,tree,balanced,0,Infra-A,"{'clf__max_depth': None, 'clf__min_samples_leaf': 1} +balanced"
+loso,B,forest,none,0,Infra-A,"{'clf__max_depth': None, 'clf__max_features': 'sqrt'}"
+loso,B,forest,balanced,0,Infra-A,"{'clf__max_depth': None, 'clf__max_features': 'sqrt'} +balanced"
+loso,B,mlp,none,0,Infra-A,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}"
+loso,C,majority,none,0,Infra-A,{'norm__mode': 'self'}
+loso,C,logreg,none,0,Infra-A,{'clf__C': 0.1}
+loso,C,logreg,balanced,0,Infra-A,{'clf__C': 0.1} +balanced
+loso,C,tree,none,0,Infra-A,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 1}"
+loso,C,tree,balanced,0,Infra-A,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 1} +balanced"
+loso,C,forest,none,0,Infra-A,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+loso,C,forest,balanced,0,Infra-A,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+loso,C,mlp,none,0,Infra-A,"{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}"
+loso,A,diag_logreg_no_mem,none,0,Infra-A,{'clf__C': 10.0}
+loso,A,majority,none,1,Infra-B,{'norm__mode': 'none'}
+loso,A,logreg,none,1,Infra-B,{'clf__C': 0.01}
+loso,A,logreg,balanced,1,Infra-B,{'clf__C': 0.01} +balanced
+loso,A,tree,none,1,Infra-B,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 1}"
+loso,A,tree,balanced,1,Infra-B,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 1} +balanced"
+loso,A,forest,none,1,Infra-B,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+loso,A,forest,balanced,1,Infra-B,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+loso,A,mlp,none,1,Infra-B,"{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (64, 32)}"
+loso,B,majority,none,1,Infra-B,{'norm__mode': 'per_server'}
+loso,B,logreg,none,1,Infra-B,{'clf__C': 0.1}
+loso,B,logreg,balanced,1,Infra-B,{'clf__C': 0.1} +balanced
+loso,B,tree,none,1,Infra-B,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1}"
+loso,B,tree,balanced,1,Infra-B,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1} +balanced"
+loso,B,forest,none,1,Infra-B,"{'clf__max_depth': None, 'clf__max_features': 0.5}"
+loso,B,forest,balanced,1,Infra-B,"{'clf__max_depth': None, 'clf__max_features': 0.5} +balanced"
+loso,B,mlp,none,1,Infra-B,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}"
+loso,C,majority,none,1,Infra-B,{'norm__mode': 'self'}
+loso,C,logreg,none,1,Infra-B,{'clf__C': 0.01}
+loso,C,logreg,balanced,1,Infra-B,{'clf__C': 0.01} +balanced
+loso,C,tree,none,1,Infra-B,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1}"
+loso,C,tree,balanced,1,Infra-B,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1} +balanced"
+loso,C,forest,none,1,Infra-B,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+loso,C,forest,balanced,1,Infra-B,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+loso,C,mlp,none,1,Infra-B,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}"
+loso,A,diag_logreg_no_mem,none,1,Infra-B,{'clf__C': 0.01}
+loso,A,majority,none,2,Infra-C,{'norm__mode': 'none'}
+loso,A,logreg,none,2,Infra-C,{'clf__C': 0.01}
+loso,A,logreg,balanced,2,Infra-C,{'clf__C': 0.01} +balanced
+loso,A,tree,none,2,Infra-C,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 5}"
+loso,A,tree,balanced,2,Infra-C,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 5} +balanced"
+loso,A,forest,none,2,Infra-C,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+loso,A,forest,balanced,2,Infra-C,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+loso,A,mlp,none,2,Infra-C,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}"
+loso,B,majority,none,2,Infra-C,{'norm__mode': 'per_server'}
+loso,B,logreg,none,2,Infra-C,{'clf__C': 0.01}
+loso,B,logreg,balanced,2,Infra-C,{'clf__C': 0.01} +balanced
+loso,B,tree,none,2,Infra-C,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 1}"
+loso,B,tree,balanced,2,Infra-C,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 1} +balanced"
+loso,B,forest,none,2,Infra-C,"{'clf__max_depth': None, 'clf__max_features': 'sqrt'}"
+loso,B,forest,balanced,2,Infra-C,"{'clf__max_depth': None, 'clf__max_features': 'sqrt'} +balanced"
+loso,B,mlp,none,2,Infra-C,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}"
+loso,C,majority,none,2,Infra-C,{'norm__mode': 'self'}
+loso,C,logreg,none,2,Infra-C,{'clf__C': 1.0}
+loso,C,logreg,balanced,2,Infra-C,{'clf__C': 1.0} +balanced
+loso,C,tree,none,2,Infra-C,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 1}"
+loso,C,tree,balanced,2,Infra-C,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 1} +balanced"
+loso,C,forest,none,2,Infra-C,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+loso,C,forest,balanced,2,Infra-C,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+loso,C,mlp,none,2,Infra-C,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}"
+loso,A,diag_logreg_no_mem,none,2,Infra-C,{'clf__C': 0.01}
+loso,A,majority,none,3,Infra-D,{'norm__mode': 'none'}
+loso,A,logreg,none,3,Infra-D,{'clf__C': 0.1}
+loso,A,logreg,balanced,3,Infra-D,{'clf__C': 0.1} +balanced
+loso,A,tree,none,3,Infra-D,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 5}"
+loso,A,tree,balanced,3,Infra-D,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 5} +balanced"
+loso,A,forest,none,3,Infra-D,"{'clf__max_depth': 10, 'clf__max_features': 0.5}"
+loso,A,forest,balanced,3,Infra-D,"{'clf__max_depth': 10, 'clf__max_features': 0.5} +balanced"
+loso,A,mlp,none,3,Infra-D,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}"
+loso,B,majority,none,3,Infra-D,{'norm__mode': 'per_server'}
+loso,B,logreg,none,3,Infra-D,{'clf__C': 10.0}
+loso,B,logreg,balanced,3,Infra-D,{'clf__C': 10.0} +balanced
+loso,B,tree,none,3,Infra-D,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1}"
+loso,B,tree,balanced,3,Infra-D,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1} +balanced"
+loso,B,forest,none,3,Infra-D,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+loso,B,forest,balanced,3,Infra-D,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+loso,B,mlp,none,3,Infra-D,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}"
+loso,C,majority,none,3,Infra-D,{'norm__mode': 'self'}
+loso,C,logreg,none,3,Infra-D,{'clf__C': 0.1}
+loso,C,logreg,balanced,3,Infra-D,{'clf__C': 0.1} +balanced
+loso,C,tree,none,3,Infra-D,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1}"
+loso,C,tree,balanced,3,Infra-D,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1} +balanced"
+loso,C,forest,none,3,Infra-D,"{'clf__max_depth': None, 'clf__max_features': 'sqrt'}"
+loso,C,forest,balanced,3,Infra-D,"{'clf__max_depth': None, 'clf__max_features': 'sqrt'} +balanced"
+loso,C,mlp,none,3,Infra-D,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}"
+loso,A,diag_logreg_no_mem,none,3,Infra-D,{'clf__C': 0.01}
+loso,A,majority,none,4,Infra-E,{'norm__mode': 'none'}
+loso,A,logreg,none,4,Infra-E,{'clf__C': 0.1}
+loso,A,logreg,balanced,4,Infra-E,{'clf__C': 0.1} +balanced
+loso,A,tree,none,4,Infra-E,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 5}"
+loso,A,tree,balanced,4,Infra-E,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 5} +balanced"
+loso,A,forest,none,4,Infra-E,"{'clf__max_depth': 10, 'clf__max_features': 0.5}"
+loso,A,forest,balanced,4,Infra-E,"{'clf__max_depth': 10, 'clf__max_features': 0.5} +balanced"
+loso,A,mlp,none,4,Infra-E,"{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (64, 32)}"
+loso,B,majority,none,4,Infra-E,{'norm__mode': 'per_server'}
+loso,B,logreg,none,4,Infra-E,{'clf__C': 1.0}
+loso,B,logreg,balanced,4,Infra-E,{'clf__C': 1.0} +balanced
+loso,B,tree,none,4,Infra-E,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 5}"
+loso,B,tree,balanced,4,Infra-E,"{'clf__max_depth': 3, 'clf__min_samples_leaf': 5} +balanced"
+loso,B,forest,none,4,Infra-E,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+loso,B,forest,balanced,4,Infra-E,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+loso,B,mlp,none,4,Infra-E,"{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (64, 32)}"
+loso,C,majority,none,4,Infra-E,{'norm__mode': 'self'}
+loso,C,logreg,none,4,Infra-E,{'clf__C': 10.0}
+loso,C,logreg,balanced,4,Infra-E,{'clf__C': 10.0} +balanced
+loso,C,tree,none,4,Infra-E,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1}"
+loso,C,tree,balanced,4,Infra-E,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 1} +balanced"
+loso,C,forest,none,4,Infra-E,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+loso,C,forest,balanced,4,Infra-E,"{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+loso,C,mlp,none,4,Infra-E,"{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}"
+loso,A,diag_logreg_no_mem,none,4,Infra-E,{'clf__C': 10.0}
+lco,A,majority,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",{'norm__mode': 'none'}
+lco,A,logreg,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",{'clf__C': 10.0}
+lco,A,logreg,balanced,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",{'clf__C': 10.0} +balanced
+lco,A,tree,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__max_depth': 3, 'clf__min_samples_leaf': 5}"
+lco,A,tree,balanced,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__max_depth': 3, 'clf__min_samples_leaf': 5} +balanced"
+lco,A,forest,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__max_depth': None, 'clf__max_features': 'sqrt'}"
+lco,A,forest,balanced,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__max_depth': None, 'clf__max_features': 'sqrt'} +balanced"
+lco,A,mlp,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64, 32)}"
+lco,B,majority,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",{'norm__mode': 'per_server'}
+lco,B,logreg,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",{'clf__C': 0.01}
+lco,B,logreg,balanced,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5",{'clf__C': 0.01} +balanced
+lco,B,tree,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__max_depth': None, 'clf__min_samples_leaf': 5}"
+lco,B,tree,balanced,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__max_depth': None, 'clf__min_samples_leaf': 5} +balanced"
+lco,B,forest,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+lco,B,forest,balanced,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+lco,B,mlp,none,0,"cpu-1,cpu-6,cpu-7,cpu-13,disk-2,disk-4,memory-5","{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}"
+lco,A,majority,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",{'norm__mode': 'none'}
+lco,A,logreg,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",{'clf__C': 1.0}
+lco,A,logreg,balanced,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",{'clf__C': 1.0} +balanced
+lco,A,tree,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__max_depth': 5, 'clf__min_samples_leaf': 5}"
+lco,A,tree,balanced,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__max_depth': 5, 'clf__min_samples_leaf': 5} +balanced"
+lco,A,forest,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__max_depth': None, 'clf__max_features': 'sqrt'}"
+lco,A,forest,balanced,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__max_depth': None, 'clf__max_features': 'sqrt'} +balanced"
+lco,A,mlp,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}"
+lco,B,majority,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",{'norm__mode': 'per_server'}
+lco,B,logreg,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",{'clf__C': 1.0}
+lco,B,logreg,balanced,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1",{'clf__C': 1.0} +balanced
+lco,B,tree,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__max_depth': 5, 'clf__min_samples_leaf': 5}"
+lco,B,tree,balanced,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__max_depth': 5, 'clf__min_samples_leaf': 5} +balanced"
+lco,B,forest,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+lco,B,forest,balanced,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+lco,B,mlp,none,1,"cpu-4,cpu-9,cpu-12,cpu-20,disk-6,disk-10,memory-1","{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}"
+lco,A,majority,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",{'norm__mode': 'none'}
+lco,A,logreg,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",{'clf__C': 10.0}
+lco,A,logreg,balanced,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",{'clf__C': 10.0} +balanced
+lco,A,tree,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__max_depth': None, 'clf__min_samples_leaf': 1}"
+lco,A,tree,balanced,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__max_depth': None, 'clf__min_samples_leaf': 1} +balanced"
+lco,A,forest,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__max_depth': None, 'clf__max_features': 'sqrt'}"
+lco,A,forest,balanced,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__max_depth': None, 'clf__max_features': 'sqrt'} +balanced"
+lco,A,mlp,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}"
+lco,B,majority,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",{'norm__mode': 'per_server'}
+lco,B,logreg,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",{'clf__C': 0.1}
+lco,B,logreg,balanced,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2",{'clf__C': 0.1} +balanced
+lco,B,tree,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__max_depth': 5, 'clf__min_samples_leaf': 1}"
+lco,B,tree,balanced,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__max_depth': 5, 'clf__min_samples_leaf': 1} +balanced"
+lco,B,forest,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__max_depth': 10, 'clf__max_features': 0.5}"
+lco,B,forest,balanced,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__max_depth': 10, 'clf__max_features': 0.5} +balanced"
+lco,B,mlp,none,2,"cpu-2,cpu-15,cpu-16,cpu-18,disk-1,disk-3,memory-2","{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}"
+lco,A,majority,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",{'norm__mode': 'none'}
+lco,A,logreg,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",{'clf__C': 10.0}
+lco,A,logreg,balanced,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",{'clf__C': 10.0} +balanced
+lco,A,tree,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__max_depth': 10, 'clf__min_samples_leaf': 1}"
+lco,A,tree,balanced,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__max_depth': 10, 'clf__min_samples_leaf': 1} +balanced"
+lco,A,forest,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__max_depth': None, 'clf__max_features': 'sqrt'}"
+lco,A,forest,balanced,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__max_depth': None, 'clf__max_features': 'sqrt'} +balanced"
+lco,A,mlp,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}"
+lco,B,majority,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",{'norm__mode': 'per_server'}
+lco,B,logreg,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",{'clf__C': 0.1}
+lco,B,logreg,balanced,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3",{'clf__C': 0.1} +balanced
+lco,B,tree,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__max_depth': 10, 'clf__min_samples_leaf': 1}"
+lco,B,tree,balanced,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__max_depth': 10, 'clf__min_samples_leaf': 1} +balanced"
+lco,B,forest,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__max_depth': 10, 'clf__max_features': 'sqrt'}"
+lco,B,forest,balanced,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__max_depth': 10, 'clf__max_features': 'sqrt'} +balanced"
+lco,B,mlp,none,3,"cpu-10,cpu-11,cpu-14,cpu-19,disk-5,disk-8,memory-3","{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}"
+lco,A,majority,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",{'norm__mode': 'none'}
+lco,A,logreg,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",{'clf__C': 10.0}
+lco,A,logreg,balanced,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",{'clf__C': 10.0} +balanced
+lco,A,tree,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__max_depth': 10, 'clf__min_samples_leaf': 1}"
+lco,A,tree,balanced,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__max_depth': 10, 'clf__min_samples_leaf': 1} +balanced"
+lco,A,forest,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__max_depth': 10, 'clf__max_features': 0.5}"
+lco,A,forest,balanced,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__max_depth': 10, 'clf__max_features': 0.5} +balanced"
+lco,A,mlp,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (32,)}"
+lco,B,majority,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",{'norm__mode': 'per_server'}
+lco,B,logreg,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",{'clf__C': 0.1}
+lco,B,logreg,balanced,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4",{'clf__C': 0.1} +balanced
+lco,B,tree,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__max_depth': None, 'clf__min_samples_leaf': 1}"
+lco,B,tree,balanced,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__max_depth': None, 'clf__min_samples_leaf': 1} +balanced"
+lco,B,forest,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__max_depth': None, 'clf__max_features': 0.5}"
+lco,B,forest,balanced,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__max_depth': None, 'clf__max_features': 0.5} +balanced"
+lco,B,mlp,none,4,"cpu-3,cpu-5,cpu-8,cpu-17,disk-7,disk-9,memory-4","{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (64, 32)}"
