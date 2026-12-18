@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ECE6210 Final Report - Group 8 - Workload classification across servers (SWEAT)</title>
+<style>
+  /* All text in this document is >= 11 pt (checked by build_report.py). */
+  @page { size: Letter; margin: 0.6in 0.75in 0.65in 0.75in; }
+  html, body { font-family: "Cambria", "Georgia", serif; font-size: 11pt; line-height: 1.2; color: #111; }
+  body { margin: 0; }
+  h1 { font-size: 15pt; margin: 0 0 2pt 0; line-height: 1.15; }
+  .authors { font-size: 11pt; margin: 0 0 6pt 0; color: #333; }
+  h2 { font-size: 12pt; margin: 7pt 0 2pt 0; }
+  p { margin: 0 0 4pt 0; text-align: justify; hyphens: auto; }
+  ul { margin: 0 0 4pt 0; padding-left: 16pt; }
+  li { margin: 0 0 1pt 0; text-align: justify; }
+  table { border-collapse: collapse; font-size: 11pt; margin: 3pt 0 2pt 0; width: 100%; }
+  th, td { padding: 1pt 4pt; text-align: right; border-bottom: 0.5pt solid #ccc; white-space: nowrap; }
+  th { border-bottom: 1pt solid #444; font-weight: 600; white-space: normal; vertical-align: bottom; }
+  /* nothing may be wider than the text block, or Chrome shrinks the whole page below 11 pt */
+  table, figure, img { max-width: 100%; }
+  th:first-child, td:first-child { text-align: left; }
+  .cap { font-size: 11pt; margin: 2pt 0 6pt 0; color: #222; }
+  figure { margin: 4pt 0 2pt 0; }
+  figure img { width: 6.9in; display: block; }
+  .tag { font-size: 11pt; color: #9a3412; }
+  .refs p { text-align: left; }
+  .pb { break-before: page; }
+  code { font-family: "Consolas", monospace; font-size: 11pt; }
+</style>
+</head>
+<body>
+<h1>Classifying CPU-, memory- and disk-intensive workloads across servers with the SWEAT dataset</h1>
+<div class="authors">Aysu Azammadova, Fagan Fataliyev, Ismayil Guliyev &middot; ECE 6210 Final Project, Group 8 &middot; December 2026 &middot; all numbers are produced by the code in our repository (<code>run_all.py</code>)</div>
+
+<h2>1&nbsp; Problem and why it matters</h2>
+<p>Schedulers and capacity planners need to know which resource a job stresses: a CPU-bound job should not share a core with another CPU-bound job, while a disk-bound job is limited by the storage device. We classify a whole benchmark run as <b>CPU-, memory- or disk-I/O-intensive</b> from its per-second system measurements. The part that matters in practice is transfer: a classifier is trained on some machines and then used on a new one, whose core count, memory size and power draw differ. Our headline question is therefore how well a model trained on four servers classifies runs on a fifth, unseen server.</p>
+<p><b>Change from the midterm plan.</b> We planned for 5,250 runs, the number implied by the dataset description (5 servers &times; 35 configurations &times; 30 runs), and for backup runs with hardware performance counters collected by us. The published data contains 4,759 usable runs (16 server&ndash;configuration combinations are absent and 11 files are empty), and all analysis uses these runs. Because SWEAT already provides labeled runs for all three classes, the planned perf-counter backup runs were not needed and were not collected.</p>
+
+<h2>2&nbsp; Data</h2>
+<p><b>Source and size.</b> SWEAT [1, 2] records system metrics while standard benchmarks (sysbench, stress-ng, fio, iozone, Phoronix, STREAM) run on five infrastructures. According to the dataset description these are four Intel Xeon servers with 24&ndash;128 hardware threads and 32&ndash;512 GiB of RAM (Infra-A&ndash;D) and a 4-thread, 8 GiB lab machine (Infra-E); the raw files agree on thread counts except Infra-D, listed with 64 threads but recorded with 32 or 40 per-thread CPU columns. There are 35 configurations (20 CPU, 5 memory, 10 disk). We use 4,759 runs: 2,790 CPU, 709 memory and 1,260 disk, in 159 server&times;configuration combinations. Infra-D lacks 12 configurations (it has only 60 disk runs, from 2 configurations) and Infra-E lacks 4.</p>
+<p><b>Cleaning.</b> Raw files are sampled every 0.17&ndash;0.32 s. We re-derived the 1 s series from the raw files with an adapted copy of the authors' script [1], removing one step: the authors pad short runs and incomplete final windows with &ldquo;last value + Gaussian noise&rdquo;. In their preprocessed files 148,586 of 1,917,120 rows (7.8%) are synthetic, and the fully padded runs come from a few configurations, so padding could act as a label proxy. We dropped 7 garbled rows (6 with corrupted bytes in one file, 1 line where two samples were merged) and interpolated 205 energy readings above 2,000 J/s (200 on Infra-C), which look like counter artifacts. On the 1,705 runs the authors did not pad, our series match theirs to within 1e-9 (largest spot-check difference 1.4e-14), except the one run with the merged line.</p>
+<p><b>Features.</b> Ten per-second columns: mean, max, min, std and median of CPU utilization across hardware threads, CPU frequency, memory use, energy per second, disk writes and disk reads. For each run we take the mean, max and std of each column, giving <b>30 features</b>. Run length, configuration, server and run number are never features. Runs last 1.6&ndash;3,180.7 s (median 299.7 s); the 67 runs shorter than 10 s are all memory runs. We kept them; excluding them changed results by less than the fold-to-fold noise.</p>
+
+<h2>3&nbsp; Methods</h2>
+<p><b>Baseline:</b> a majority-class predictor, which always answers &ldquo;CPU&rdquo;. <b>Models</b> (scikit-learn [3]): logistic regression (93 parameters), a decision tree, a random forest (200 trees) and a small MLP; logistic regression and the MLP have a <code>StandardScaler</code> inside the pipeline, fit on training data only. Each model has a small fixed grid (e.g. tree depth 3/5/10/unlimited, MLP hidden layers (32) or (64,&nbsp;32)); random seeds are fixed. Class weighting was tested and changed macro-F1 by less than the fold noise, so headline models are unweighted.</p>
+<p><b>Normalization.</b> Many features scale with the machine rather than the workload: for 23 of the 30 features the server explains more variance than the class (e.g. mean CPU use is 3.6% on the 128-thread Infra-B and 64.7% on Infra-E). We report <b>A</b>, no normalization, as the main result. Separately we report <b>C</b>: every server, including the unseen one, is standardized with the mean and std of its <i>own unlabeled</i> feature rows. C uses no labels, but it needs a batch of unlabeled runs from the new server before it can predict, so it is not comparable to A and is always labeled.</p>
+
+<h2>4&nbsp; Validation procedure</h2>
+<p>The unit is one run, identified by (server, configuration, run). <b>Leave-one-server-out (LOSO, primary):</b> train on four servers, test on the fifth; 5 folds. <b>Leave-config-out (LCO):</b> a configuration such as cpu-7 is removed from all servers; 5 folds, each holding out 4 CPU, 1 memory and 2 disk configurations. <b>Random grouped-run split:</b> 80/20 by run, 5 repeats; reported only as an optimistic upper bound because the 30 near-identical repetitions of a configuration fall on both sides. Hyperparameters are chosen only on the training part: by an inner leave-one-server-out loop over the four training servers for LOSO, and by an inner 5-fold split grouped by configuration for LCO. An earlier inner loop grouped by configuration overstated LOSO accuracy (MLP: inner 0.719 vs test 0.415); the server-grouped loop reduced this gap to 0.10 or less for every model. Thirteen unit tests check that no run, and for LOSO/LCO no server/configuration, appears in both train and test, and that all classes are in training. <b>Metrics:</b> macro-F1 and balanced accuracy, because 59% of runs are CPU (plain accuracy of the baseline is 0.595 under LOSO). With five servers the smallest possible exact sign-flip p-value for a paired comparison is 0.0625, so <b>every comparison below is descriptive</b>; none is statistically significant.</p>
+
+<h2>5&nbsp; Results</h2>
+<table>
+<thead><tr><th>Model</th><th>LOSO</th><th>LOSO bal. acc.</th><th>LOSO, C†</th><th>LCO</th><th>Random split*</th></tr></thead><tbody>
+<tr><td>Majority class</td><td>0.248 ± 0.021</td><td>0.333 ± 0.000</td><td>0.248 ± 0.021</td><td>0.246 ± 0.008</td><td>0.246 ± 0.000</td></tr>
+<tr><td>Logistic regression</td><td>0.452 ± 0.233</td><td>0.493 ± 0.192</td><td>0.636 ± 0.092</td><td>0.692 ± 0.159</td><td>0.793 ± 0.011</td></tr>
+<tr><td>Decision tree</td><td>0.543 ± 0.201</td><td>0.577 ± 0.153</td><td>0.573 ± 0.186</td><td>0.731 ± 0.119</td><td>0.975 ± 0.014</td></tr>
+<tr><td>Random forest</td><td>0.570 ± 0.197</td><td>0.620 ± 0.146</td><td>0.612 ± 0.241</td><td>0.753 ± 0.113</td><td>0.987 ± 0.020</td></tr>
+<tr><td>MLP</td><td>0.458 ± 0.188</td><td>0.526 ± 0.122</td><td>0.667 ± 0.064</td><td>0.713 ± 0.104</td><td>0.938 ± 0.022</td></tr>
+</tbody></table>
+<div class="cap"><b>Table 1.</b> Macro-F1 unless noted; mean &plusmn; std over 5 folds (seed 0). LOSO and LCO columns use the final (v2) protocol: hyperparameters chosen by an inner loop over the training servers (LOSO) or grouped by configuration (LCO). The random-split column comes from the first (v1) protocol, with the inner loop grouped by configuration. &dagger; C needs an unlabeled calibration batch from the new server. * Optimistic upper bound, not a result.</div>
+<ul>
+<li><b>The random split is not a valid headline.</b> It gives 0.987 for the forest, against 0.753 under LCO and 0.570 under LOSO. Most of that gap is the model recognizing repeated runs of configurations and servers it has already seen.</li>
+<li><b>Every model beats the baseline on average, but no ranking is supported under LOSO without normalization.</b> The spread across servers (std 0.19&ndash;0.23) is larger than the differences between models (Figure 1). Averaged over 5 seeds, the forest beats the MLP on all five servers (0.586 vs 0.452, mean difference 0.134, sign-flip p = 0.0625; descriptive, not significant), the most consistent model difference we found.</li>
+<li><b>Infra-D and Infra-E are the hardest servers.</b> On Infra-D, 74% of runs are CPU, and logistic regression and the MLP fall to macro-F1 0.124 and 0.148, below the baseline (0.283). On Infra-E the forest labels none of the 480 CPU runs correctly (macro-F1 0.385).</li>
+<li><b>Memory is the weakest class for most models.</b> Pooled over servers, memory has the lowest recall in every setting except the MLP under LOSO without normalization (CPU 0.497 is lower there). Under LCO memory recall is 0.25&ndash;0.43 while CPU and disk are 0.85 or higher; under LOSO the forest sends 39% of memory runs to CPU (Figure 2, right).</li>
+<li><b>Normalization C helps some models but not always.</b> Mean LOSO macro-F1 rises for logistic regression (0.452&rarr;0.636) and the MLP (0.458&rarr;0.667); for the tree and forest the change is small and both get worse on Infra-D (forest 0.330&rarr;0.201). The MLP improved on all five servers at seed 0, but averaged over seeds only on four (Infra-B: &minus;0.058). C needs about 30 or more unlabeled runs (Figure 2, left) and a representative class mix: a disk-only batch of 30 drops the MLP to 0.425, below no normalization.</li>
+<li><b>Seed noise is small next to server differences:</b> the std across seeds within a server is 0.03&ndash;0.06, against 0.08&ndash;0.23 across servers.</li>
+</ul>
+<figure><img src="figures/fig1_loso_per_server.png" alt="Macro-F1 per held-out server under A and C"></figure>
+<div class="cap"><b>Figure 1.</b> LOSO macro-F1 per held-out server (dots) and mean (bars), without normalization (A, blue) and with C (orange). &ldquo;D&rdquo; marks Infra-D.</div>
+<figure><img src="figures/fig2_calibration_and_confusion.png" alt="C versus calibration batch size; confusion matrix of the forest"></figure>
+<div class="cap"><b>Figure 2.</b> Left: LOSO macro-F1 under C when the new server's statistics come from k random unlabeled runs (mean &plusmn; std over 10 draws); hollow markers = no normalization. Right: random forest, no normalization, confusion matrix summed over the five held-out servers.</div>
+
+<h2>6&nbsp; Computation, memory and latency</h2>
+<table>
+<thead><tr><th>Model</th><th>Params</th><th>Nodes</th><th>Size (KB)</th><th>Train (s)</th><th>ms/pred. (model)</th><th>ms/pred. (pipeline)</th></tr></thead><tbody>
+<tr><td>Majority class</td><td></td><td></td><td>0.9</td><td>0.003</td><td>0.017</td><td>0.64</td></tr>
+<tr><td>Logistic regression</td><td>93</td><td></td><td>2.9</td><td>0.049</td><td>0.149</td><td>1.05</td></tr>
+<tr><td>Decision tree</td><td></td><td>16</td><td>3.0</td><td>0.033</td><td>0.131</td><td>0.77</td></tr>
+<tr><td>Random forest</td><td></td><td>21598</td><td>1937.5</td><td>3.137</td><td>13.763</td><td>14.76</td></tr>
+<tr><td>MLP</td><td>2320</td><td></td><td>89.7</td><td>4.783</td><td>0.268</td><td>1.14</td></tr>
+</tbody></table>
+<div class="cap"><b>Table 2.</b> LOSO, no normalization, mean over 5 folds; one desktop PC (Intel Core i7-4790, 4 cores / 8 threads), Python 3.13, scikit-learn 1.9.1. Size: whole pipeline saved with joblib. Latency: mean of 1,000 single-run <code>predict()</code> calls, for the fitted model on a ready feature vector, and for the full pipeline from a one-row table.</div>
+<p>All final models train in under 5 s. The forest is by far the most expensive: about 1.9 MB and 13.8 ms per single prediction (14.8 ms with the pipeline), against 3.0 KB and 0.13 ms for the tree and 90 KB and 0.27 ms for the MLP. Under LOSO its accuracy advantage over the tree is not reliable, so the extra cost buys little that we can demonstrate. End to end, computing the 30 features from a run's 1 s series takes 2.8&ndash;3.0 ms (median over 200 runs, 5 repeats) and features plus prediction 3.6&ndash;4.0 ms for logistic regression, the tree and the MLP and 17.5 ms for the forest (median, measured on an otherwise idle machine). Against a run of several minutes this is negligible. Most of the compute is in the experiments themselves (grid searches, seed reruns); the full reproduction takes several hours on this PC, and <code>run_all.py</code> records the time of each step.</p>
+
+<h2>7&nbsp; Limitations and next steps</h2>
+<ul>
+<li><b>Five servers.</b> No comparison can reach p &lt; 0.05 with an exact paired test, and one atypical server (Infra-D) drives most large effects.</li>
+<li><b>Benchmarks only.</b> All runs are synthetic stress benchmarks with a single dominant resource; real jobs are mixed and change over time.</li>
+<li><b>Normalization C is transductive.</b> It needs about 30 unlabeled runs from the new server with a realistic class mix.</li>
+<li><b>Whole-run decisions.</b> Features summarize the full run; we did not test early classification from the first seconds.</li>
+<li><b>Next steps:</b> more servers; normalization by known hardware specifications (core count, RAM) that needs no test data; early classification; the planned perf-counter runs; mixed workloads.</li>
+</ul>
+
+<h2>8&nbsp; Contributions</h2>
+<p>Fagan Fataliyev built the data pipeline (preprocessing without padding, features, splits and leakage tests) and set up the repository and README. Aysu Azammadova trained and evaluated the models (baselines, normalization experiments, seed and paired comparisons) and measured their cost. Ismayil Guliyev wrote the report, slides and video script, and analyzed the results and limitations.</p>
+
+<section id="refs-and-ai" class="pb refs">
+<h2>9&nbsp; References</h2>
+<p>[1] T. M. P. Nguyen, A. Noureddine, C. Pham. <i>SWEAT Dataset</i>, version 1.0 (raw and preprocessed data, preprocessing script <code>preprocess_time_series.py</code>, README). Zenodo, 2026. doi:10.5281/zenodo.20181490, https://zenodo.org/records/20181490. CC-BY-4.0.</p>
+<p>[2] T. M. P. Nguyen, A. Noureddine, C. Pham. &ldquo;SWEAT: Software Workload Classification Across Infrastructures.&rdquo; IFIP ICTSS 2026, 38th International Conference on Testing Software and Systems.</p>
+<p>[3] F. Pedregosa et al. &ldquo;Scikit-learn: Machine Learning in Python.&rdquo; <i>Journal of Machine Learning Research</i> 12, 2825&ndash;2830, 2011.</p>
+<p>[4] C. R. Harris et al. &ldquo;Array programming with NumPy.&rdquo; <i>Nature</i> 585, 357&ndash;362, 2020.</p>
+<p>[5] W. McKinney. &ldquo;Data Structures for Statistical Computing in Python.&rdquo; <i>Proc. 9th Python in Science Conference</i>, 56&ndash;61, 2010.</p>
+<p>[6] J. D. Hunter. &ldquo;Matplotlib: A 2D Graphics Environment.&rdquo; <i>Computing in Science &amp; Engineering</i> 9(3), 90&ndash;95, 2007.</p>
+
+<h2>10&nbsp; AI use disclosure</h2>
+<ul>
+<li><b>Claude (chat, Anthropic):</b> planning the project steps, reviewing our intermediate reports, and drafting text. Affected: the project plan, the wording of the working notes and of this report and the slides.</li>
+<li><b>Claude Code (Anthropic):</b> writing and running the code: data download and inspection, preprocessing, features, splits and their tests, all experiments, summary tables and figures, the reproduction script, and first drafts of the README, this report, the slides and the speaker notes. Affected: everything in <code>src/</code>, <code>scripts/</code>, <code>tests/</code>, <code>run_all.py</code>, <code>report/</code> and <code>slides/</code>, and all result files.</li>
+<li>No other AI tools were used.</li>
+</ul>
+<p>Every table and figure in this report is generated by code in the repository from the public SWEAT data, and <code>scripts/check_report_numbers.py</code> checks that every number in the text also appears in a result file produced by that code. The team is responsible for the final content.</p>
+</section>
+</body>
+</html>

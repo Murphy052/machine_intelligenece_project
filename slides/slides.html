@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ECE 6210 Group 8 - Workload classification across servers (slides)</title>
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+  html, body { margin: 0; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: #111; }
+  .slide { width: 13.333in; height: 7.5in; box-sizing: border-box; padding: 0.55in 0.7in 0.5in 0.7in;
+           position: relative; break-after: page; overflow: hidden; background: #fcfcfb; }
+  .slide:last-child { break-after: auto; }
+  h1 { font-size: 34pt; margin: 0 0 14pt 0; line-height: 1.1; }
+  h2 { font-size: 28pt; margin: 0 0 14pt 0; color: #0b0b0b; }
+  p, li { font-size: 19pt; line-height: 1.3; margin: 0 0 8pt 0; }
+  ul { margin: 0; padding-left: 26pt; }
+  .sub { font-size: 20pt; color: #52514e; }
+  .small { font-size: 15pt; color: #52514e; }
+  .foot { position: absolute; bottom: 0.22in; left: 0.7in; right: 0.7in; font-size: 12pt; color: #898781;
+          display: flex; justify-content: space-between; }
+  .cols { display: flex; gap: 0.4in; align-items: flex-start; }
+  .cols > div { flex: 1; }
+  img { max-width: 100%; }
+  table { border-collapse: collapse; font-size: 17pt; width: 100%; }
+  th, td { padding: 4pt 8pt; text-align: right; border-bottom: 1pt solid #e1e0d9; white-space: nowrap; }
+  th { border-bottom: 2pt solid #52514e; font-weight: 600; }
+  th:first-child, td:first-child { text-align: left; }
+  .box { border: 1.5pt solid #c3c2b7; border-radius: 8pt; padding: 10pt 14pt; background: #fff; }
+  .big { font-size: 40pt; font-weight: 700; }
+  .warn { color: #9a3412; }
+  .tag { color: #9a3412; }
+  b { font-weight: 650; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div style="margin-top:1.3in">
+    <h1>Is it CPU, memory or disk?<br>Classifying workloads on a server the model has never seen</h1>
+    <p class="sub">SWEAT dataset &middot; ECE 6210 Final Project, Group 8</p>
+    <p class="sub" style="margin-top:28pt">Aysu Azammadova &middot; Fagan Fataliyev &middot; Ismayil Guliyev</p>
+  </div>
+  <div class="foot"><span>December 2026</span><span>1</span></div>
+</section>
+
+<section class="slide">
+  <h2>Problem: does a workload classifier transfer to a new machine?</h2>
+  <div class="cols">
+    <div>
+      <ul>
+        <li>Schedulers need to know which resource a job stresses: <b>CPU</b>, <b>memory</b> or <b>disk I/O</b>.</li>
+        <li>Input: per-second system measurements of one benchmark run. Output: one of 3 classes.</li>
+        <li>Machines differ: 4 to 128 hardware threads, 8 to 512 GiB RAM (dataset description), different power draw.</li>
+        <li><b>Our question:</b> trained on 4 servers, how well does a model classify runs on the 5th?</li>
+      </ul>
+    </div>
+    <div class="box" style="flex:0.75">
+      <p><b>Changed since the midterm</b></p>
+      <p>Planned 5,250 runs; the published data has <b>4,759</b> usable runs.</p>
+      <p>Planned perf-counter backup runs were not needed: SWEAT already has labeled runs for all three classes.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Problem</span><span>2</span></div>
+</section>
+
+<section class="slide">
+  <h2>Data: SWEAT (Zenodo 20181490), re-processed without padding</h2>
+  <div class="cols">
+    <div style="flex:1.8"><img src="../report_assets/fig_runs_per_server.png" alt="runs per server and class"></div>
+    <div>
+      <ul>
+        <li><b>4,759 runs</b>: 2,790 CPU, 709 memory, 1,260 disk; 159 server &times; configuration combinations.</li>
+        <li>We <b>removed the authors' noise padding</b>: 7.8% of their rows are synthetic and tied to a few configurations.</li>
+        <li>Dropped 7 garbled rows, fixed 205 energy spikes.</li>
+        <li><b>30 features</b>: mean, max, std of 10 per-second columns.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Data</span><span>3</span></div>
+</section>
+
+<section class="slide">
+  <h2>Methods and baseline</h2>
+  <div class="cols">
+    <div>
+      <ul>
+        <li><b>Baseline:</b> majority class (always &ldquo;CPU&rdquo;).</li>
+        <li><b>Models</b> (scikit-learn): logistic regression (93 parameters), decision tree, random forest (200 trees), small MLP.</li>
+        <li>Small fixed hyperparameter grids, fixed seeds, scaling fit on training data only.</li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li>For 23 of 30 features the <b>server</b> explains more variance than the <b>class</b>.</li>
+        <li><b>A</b> &mdash; no normalization (main result).</li>
+        <li><b>C</b> &mdash; each server standardized with its own <i>unlabeled</i> statistics. Needs an unlabeled batch from the new server, so it is reported separately.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Methods</span><span>4</span></div>
+</section>
+
+<section class="slide">
+  <h2>Validation and leakage: the split decides the answer</h2>
+  <div class="cols" style="gap:0.3in">
+    <div class="box"><p><b>Random split</b> (by run)</p><p class="big">0.987</p><p class="small">forest macro-F1. Repeats of the same configuration on both sides: <b>upper bound, not a result</b>.</p></div>
+    <div class="box"><p><b>Leave-config-out</b></p><p class="big">0.753</p><p class="small">a configuration is held out on all servers (5 folds).</p></div>
+    <div class="box"><p><b>Leave-one-server-out</b></p><p class="big">0.570</p><p class="small">train on 4 servers, test on the 5th. <b>Primary.</b></p></div>
+  </div>
+  <ul style="margin-top:16pt">
+    <li>Hyperparameters chosen only on training data, by an inner leave-one-server-out loop (the earlier config-grouped loop overstated MLP accuracy: 0.719 inner vs 0.415 test).</li>
+    <li>13 unit tests: no run, server or configuration on both sides; metric macro-F1 (59% of runs are CPU).</li>
+  </ul>
+  <div class="foot"><span>Validation</span><span>5</span></div>
+</section>
+
+<section class="slide">
+  <h2>Results: macro-F1, mean &plusmn; std over 5 folds</h2>
+  <table><thead><tr><th>Model</th><th>LOSO (A)</th><th>LOSO, C†</th><th>Leave-config-out</th><th>Random split*</th></tr></thead><tbody>
+<tr><td>Majority class</td><td>0.248 ± 0.021</td><td>0.248 ± 0.021</td><td>0.246 ± 0.008</td><td>0.246 ± 0.000</td></tr>
+<tr><td>Logistic regression</td><td>0.452 ± 0.233</td><td>0.636 ± 0.092</td><td>0.692 ± 0.159</td><td>0.793 ± 0.011</td></tr>
+<tr><td>Decision tree</td><td>0.543 ± 0.201</td><td>0.573 ± 0.186</td><td>0.731 ± 0.119</td><td>0.975 ± 0.014</td></tr>
+<tr><td>Random forest</td><td>0.570 ± 0.197</td><td>0.612 ± 0.241</td><td>0.753 ± 0.113</td><td>0.987 ± 0.020</td></tr>
+<tr><td>MLP</td><td>0.458 ± 0.188</td><td>0.667 ± 0.064</td><td>0.713 ± 0.104</td><td>0.938 ± 0.022</td></tr>
+</tbody></table>
+  <p class="small" style="margin-top:10pt">LOSO/LCO: final (v2) protocol; random split: first (v1) protocol. &dagger; C needs an unlabeled calibration batch from the new server. * Optimistic upper bound, not a result.</p>
+  <ul>
+    <li>Every model beats the baseline on average, but under LOSO the spread across servers (std 0.19&ndash;0.23) is larger than the gaps: <b>no model ranking is supported</b>.</li>
+    <li>With 5 servers the smallest possible sign-flip p is 0.0625: all comparisons are descriptive.</li>
+  </ul>
+  <div class="foot"><span>Results</span><span>6</span></div>
+</section>
+
+<section class="slide">
+  <h2>Per server: Infra-D and Infra-E are the hardest</h2>
+  <div class="cols">
+    <div style="flex:1.8"><img src="../report/figures/fig1_loso_per_server.png" alt="macro-F1 per held-out server"></div>
+    <div>
+      <ul>
+        <li><b>Infra-D</b>: 74% CPU runs, only 60 disk runs; logistic regression 0.124, MLP 0.148, below the baseline (0.283).</li>
+        <li><b>Infra-E</b> (4 threads): the forest gets none of 480 CPU runs right.</li>
+        <li><b>Memory is the weakest class</b> for most models (forest: 39% of memory runs called CPU).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Results per server (seed 0; blue = A, orange = C)</span><span>7</span></div>
+</section>
+
+<section class="slide">
+  <h2>Normalization C helps some models &mdash; with conditions</h2>
+  <div class="cols">
+    <div style="flex:1.8"><img src="../report_assets/fig_calibration_k.png" alt="C versus calibration batch size"></div>
+    <div>
+      <ul>
+        <li>MLP 0.458 &rarr; 0.667, logistic regression 0.452 &rarr; 0.636; tree and forest change little.</li>
+        <li>MLP better on 4 of 5 servers when averaged over seeds (5 of 5 at seed 0).</li>
+        <li>Needs about <b>30 or more</b> unlabeled runs and a <b>representative class mix</b>: a disk-only batch drops the MLP to 0.425, below no normalization.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Normalization C</span><span>8</span></div>
+</section>
+
+<section class="slide">
+  <h2>Computation, memory and latency</h2>
+  <table><thead><tr><th>Model</th><th>Params</th><th>Nodes</th><th>Size (KB)</th><th>Train (s)</th><th>ms/pred. (model only)</th><th>ms/pred. (with pipeline)</th></tr></thead><tbody>
+<tr><td>Majority class</td><td></td><td></td><td>0.9</td><td>0.003</td><td>0.017</td><td>0.64</td></tr>
+<tr><td>Logistic regression</td><td>93</td><td></td><td>2.9</td><td>0.049</td><td>0.149</td><td>1.05</td></tr>
+<tr><td>Decision tree</td><td></td><td>16</td><td>3.0</td><td>0.033</td><td>0.131</td><td>0.77</td></tr>
+<tr><td>Random forest</td><td></td><td>21598</td><td>1937.5</td><td>3.137</td><td>13.763</td><td>14.76</td></tr>
+<tr><td>MLP</td><td>2320</td><td></td><td>89.7</td><td>4.783</td><td>0.268</td><td>1.14</td></tr>
+</tbody></table>
+  <ul style="margin-top:12pt">
+    <li>The forest costs about <b>1.9 MB</b> and <b>13.8 ms</b> per prediction (14.8 ms with the pipeline); the tree <b>3.0 KB / 0.13 ms</b>; the MLP <b>90 KB / 0.27 ms</b>.</li>
+    <li>All models train in under 5 s. For a 5-minute run, prediction time is negligible.</li>
+  </ul>
+  <p class="small">LOSO, no normalization, mean over 5 folds; one desktop PC (Intel i7-4790, 4 cores / 8 threads). Latency = mean of 1,000 single-row predictions.</p>
+  <div class="foot"><span>Cost</span><span>9</span></div>
+</section>
+
+<section class="slide">
+  <h2>Limitations and next steps</h2>
+  <div class="cols">
+    <div>
+      <p><b>Limitations</b></p>
+      <ul>
+        <li>Only 5 servers; one atypical server (Infra-D) drives most large effects.</li>
+        <li>Synthetic benchmarks with one dominant resource; real jobs are mixed.</li>
+        <li>C is transductive: needs unlabeled data from the new server.</li>
+        <li>Whole-run decisions only.</li>
+      </ul>
+    </div>
+    <div>
+      <p><b>Next steps</b></p>
+      <ul>
+        <li>More servers.</li>
+        <li>Normalize by known hardware specs (cores, RAM): no test data needed.</li>
+        <li>Early classification from the first seconds of a run.</li>
+        <li>Collect the planned perf-counter runs; mixed workloads.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Limitations</span><span>10</span></div>
+</section>
+
+<section class="slide">
+  <h2>Contributions</h2>
+  <ul>
+    <li><b>Fagan Fataliyev:</b> built the data pipeline (preprocessing without padding, features, splits and leakage tests) and set up the repository and README.</li>
+    <li><b>Aysu Azammadova:</b> trained and evaluated the models (baselines, normalization experiments, seed and paired comparisons) and measured their cost.</li>
+    <li><b>Ismayil Guliyev:</b> wrote the report, slides and video script, and analyzed the results and limitations.</li>
+  </ul>
+  <p class="small" style="margin-top:24pt">Code, data download and full reproduction: see the repository README (<code>run_all.py</code>).</p>
+  <div class="foot"><span>Contributions</span><span>11</span></div>
+</section>
+
+<section class="slide">
+  <h2>AI use disclosure</h2>
+  <ul>
+    <li><b>Claude (chat, Anthropic):</b> planning the project steps, reviewing our intermediate reports, drafting text. Affected: project plan; wording of the notes, report and slides.</li>
+    <li><b>Claude Code (Anthropic):</b> writing and running the code (download, preprocessing, features, splits and tests, all experiments, tables, figures, reproduction script) and first drafts of the README, report, slides and speaker notes. Affected: <code>src/</code>, <code>scripts/</code>, <code>tests/</code>, <code>run_all.py</code>, <code>report/</code>, <code>slides/</code>, all result files.</li>
+    <li>No other AI tools were used.</li>
+  </ul>
+  <p class="small" style="margin-top:14pt">All tables and figures are generated by code in the repository from the public SWEAT data. The team is responsible for the final content.</p>
+  <div class="foot"><span>AI use disclosure</span><span>12</span></div>
+</section>
+
+</body>
+</html>
